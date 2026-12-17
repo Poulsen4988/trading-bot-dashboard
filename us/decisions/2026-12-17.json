@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-17",
+  "market_summary": "Bredt risk-off med pullbacks i næsten alle beholdninger og oversolgte banker/energi. Vi realiserer tre svage/stoppede positioner (VRTX, PNR, SRE), beholder kvalitets-optrends og tilføjer én fundamentalt stærk scout (WAB) med halv størrelse; stor kontantbuffer bevares.",
+  "decisions": [
+    {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "action": "SELL",
+      "shares": 20,
+      "price": 519.85,
+      "confidence": 70,
+      "reasoning": "Trailing stop 533 er brudt (519,85); kort momentum negativt (RSI 33,8, under SMA50). Sælger efter plan og låser +8,9% gevinst.",
+      "bull": [
+        "Over SMA200 (+6%)",
+        "Nyre-pipeline og analytiker-upside"
+      ],
+      "bear": [
+        "Stop brudt, under SMA50",
+        "-3,7% på 5 dage"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Stop ramt — gevinst realiseres.",
+        "price_target": 0,
+        "stop_loss": 0,
+        "expected_return_pct": 0,
+        "timeframe": "Afsluttes nu",
+        "exit_conditions": "Stop-brud (533)"
+      }
+    },
+    {
+      "symbol": "PNR",
+      "name": "Pentair",
+      "action": "SELL",
+      "shares": 120,
+      "price": 65.32,
+      "confidence": 70,
+      "reasoning": "Stop 65,75 brudt; -7,5% under SMA200 og -39% fra 52w-high. Laveste overbevisning i porteføljen — sælger efter plan.",
+      "bull": [
+        "RSI 31 oversolgt",
+        "Dividend king-kvalitet"
+      ],
+      "bear": [
+        "Stop brudt",
+        "Under SMA200, svag langsigtet trend"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Stop ramt — recovery-thesis fejlet.",
+        "price_target": 0,
+        "stop_loss": 0,
+        "expected_return_pct": 0,
+        "timeframe": "Afsluttes nu",
+        "exit_conditions": "Stop-brud (65,75)"
+      }
+    },
+    {
+      "symbol": "SRE",
+      "name": "Sempra",
+      "action": "SELL",
+      "shares": 120,
+      "price": 77.32,
+      "confidence": 65,
+      "reasoning": "Exit-betingelsen (generobre SMA50 senest ~3. dec) er ikke opfyldt; kurs -10% under SMA200 nær 52w-low og Texas data-center-freeze rammer Oncor-pipeline. Sælger før stop rammes.",
+      "bull": [
+        "Reguleret forsyning, lav volatilitet",
+        "Q2 earnings beat"
+      ],
+      "bear": [
+        "Under SMA50/200, nær 52w-low",
+        "Texas data-center-freeze"
+      ],
+      "investment_plan": {
+        "term": "short",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Mean-reversion udeblev inden deadline.",
+        "price_target": 0,
+        "stop_loss": 0,
+        "expected_return_pct": 0,
+        "timeframe": "Afsluttes nu",
+        "exit_conditions": "Tidsfrist for SMA50-generobring overskredet"
+      }
+    },
+    {
+      "symbol": "MCK",
+      "name": "McKesson Corporation",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 1043.31,
+      "confidence": 62,
+      "reasoning": "Dagens verdict BULL; +17,6% over SMA200, MACD positiv. Pullback til nedre BB (stoch 4,9) men over stop 1026,28 — thesis intakt.",
+      "bull": [
+        "Langsigtet optrend intakt",
+        "Defensiv indtjeningsvækst"
+      ],
+      "bear": [
+        "-5,5% på 20 dage",
+        "Tæt på stop"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Defensiv trend-følge i sundhedsdistribution.",
+        "price_target": 1180,
+        "stop_loss": 1026.28,
+        "expected_return_pct": 13.1,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (1026,28) eller lukning under SMA50; tag gevinst nær 1180."
+      }
+    },
+    {
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 104.67,
+      "confidence": 55,
+      "reasoning": "Optrend intakt (+12% over SMA200, over SMA50); kun normal pullback. Hold.",
+      "bull": [
+        "Relativ styrke +3% på 20d",
+        "Værdiprissat medtech"
+      ],
+      "bear": [
+        "Pullback seneste 5 dage",
+        "Lav vækst"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Defensiv rotation ind i medtech.",
+        "price_target": 120,
+        "stop_loss": 99.9,
+        "expected_return_pct": 14.6,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (99,90) eller lukning under SMA50; tag gevinst nær 120."
+      }
+    },
+    {
+      "symbol": "LDOS",
+      "name": "Leidos",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 134.86,
+      "confidence": 65,
+      "reasoning": "BULL; rekordomsætning, hævet guidance, over SMA50/200. Bedste relative momentum blandt beholdninger.",
+      "bull": [
+        "Defense book-to-bill 2,2",
+        "Over SMA50/200"
+      ],
+      "bear": [
+        "-4,9% på 5 dage",
+        "Budget-risiko"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Fundamentalt stærk statslig IT/forsvars-leverandør.",
+        "price_target": 141,
+        "stop_loss": 117.19,
+        "expected_return_pct": 4.6,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (117,19) eller budgetstop/kontrakt-tab; tag gevinst nær 141."
+      }
+    },
+    {
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 690.55,
+      "confidence": 62,
+      "reasoning": "BULL; +19% over SMA200, MACD positiv, rutinemæssig pullback nær nedre BB. Hold.",
+      "bull": [
+        "Stærk langsigtet optrend",
+        "Tilbagevendende diagnostik-indtægter"
+      ],
+      "bear": [
+        "-4,4% på 5 dage",
+        "Høj værdiansættelse"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Trend-følge i kvalitets-diagnostik.",
+        "price_target": 760,
+        "stop_loss": 639.71,
+        "expected_return_pct": 10.1,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (639,71); tag gevinst nær 760."
+      }
+    },
+    {
+      "symbol": "PM",
+      "name": "Philip Morris International",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 180.5,
+      "confidence": 50,
+      "reasoning": "Over stop 176 og tæt på SMA200; svagt momentum men thesis ikke brudt. Hold med stram stop.",
+      "bull": [
+        "Defensiv staple, smoke-free vækst",
+        "SMA200-support"
+      ],
+      "bear": [
+        "-7% under SMA50, MACD negativ",
+        "-7,9% på 20 dage"
+      ],
+      "investment_plan": {
+        "term": "short",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Mean-reversion i defensiv kvalitetsaktie.",
+        "price_target": 200,
+        "stop_loss": 176,
+        "expected_return_pct": 10.8,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg ved stop-brud (176); tag gevinst nær 200."
+      }
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 417.06,
+      "confidence": 62,
+      "reasoning": "BULL; +17% over SMA200, holder SMA50-support. Thesis intakt.",
+      "bull": [
+        "Kvalitets-optrend",
+        "Over SMA50"
+      ],
+      "bear": [
+        "-4,7% på 5 dage",
+        "Interchange-regulering"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Trend-følge i kvalitets-betalingsnetværk.",
+        "price_target": 467,
+        "stop_loss": 405,
+        "expected_return_pct": 12.0,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (405) eller negativ interchange-nyhed; tag gevinst nær 467."
+      }
+    },
+    {
+      "symbol": "WAB",
+      "name": "Wabtec",
+      "action": "BUY",
+      "shares": 40,
+      "price": 276.23,
+      "confidence": 62,
+      "reasoning": "Scout med bedste fundamentale momentum (rekord Q2, omsætning +17,5%, hævet guidance) i pullback til SMA200-support. Halv ATR-størrelse (40 af 92) pga. risk-off-marked og industri-eksponering (~25% efter køb).",
+      "bull": [
+        "Rekord Q2, hævet helårsguidance",
+        "Holder SMA200 med RSI 46,7"
+      ],
+      "bear": [
+        "-6% på 5 dage, under SMA50",
+        "Cyklisk industri i risk-off"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Kvalitets-industri med stærk fundamental momentum; pullback til SMA200 giver indgang før optrenden genoptages.",
+        "price_target": 310,
+        "stop_loss": 259.6,
+        "expected_return_pct": 12.2,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (259,60 ≈ 2x ATR) eller lukning tydeligt under SMA200; tag gevinst nær 310."
+      }
+    }
+  ]
+}
