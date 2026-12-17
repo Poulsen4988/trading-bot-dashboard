@@ -26,7 +26,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import json
-from datetime import date
+from datetime import date, timedelta
 from typing import Any
 
 from watchlist import SP500, YF_TO_NAME  # noqa: F401  (SP500 kept for parity / future use)
@@ -112,7 +112,14 @@ def main() -> None:
     prices = prices or {}
     stocks_data = prices.get("stocks", {})
 
-    screening, _ = github_store.get_json(f"us/screening/{date_str}.json", default={})
+    # GitHub-cron er forsinket 5-13 timer, saa screeningen (isaer mandag) kan vaere
+    # dateret en tidligere dag. Brug nyeste screening fra de seneste 4 dage.
+    screening = {}
+    for back in range(5):
+        day = (date.fromisoformat(date_str) - timedelta(days=back)).isoformat()
+        screening, _ = github_store.get_json(f"us/screening/{day}.json", default={})
+        if screening:
+            break
     screening = screening or {}
     top_syms = list(screening.get("top") or [])           # top 10
     scout_syms = list(screening.get("scouts") or [])      # >= 2 scouts
@@ -162,6 +169,7 @@ def main() -> None:
     payload = {
         "date": date_str,
         "prices_date": prices.get("date"),
+        "screening_date": screening.get("date"),
         "prices_fetched_at": prices.get("fetched_at"),
         "currency": "USD",
         "held_positions": sorted(held_syms),

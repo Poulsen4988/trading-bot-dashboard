@@ -1,0 +1,40 @@
+name: Land rutine-output paa main
+
+# Claude-rutinerne mistede GitHub MCP-vaerktoejet (mcp__github__*) 2026-11-30 og kan
+# derfor ikke laengere skrive direkte til main. De pusher nu dagens output til deres
+# egen claude/*-branch; dette workflow validerer filerne og lander dem paa main.
+# Pushet sker med DASHBOARD_PAT (ikke GITHUB_TOKEN), ellers ville
+# "Eksekver AI-beslutninger" ikke blive trigget af de landede decisions-filer.
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "screening/**"
+      - "analysis/**"
+      - "decisions/**"
+      - "knowledge_cleanup_reports/**"
+      - "us/analysis/**"
+      - "us/decisions/**"
+      - "us/knowledge_cleanup_reports/**"
+
+permissions:
+  contents: read
+
+jobs:
+  land:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.DASHBOARD_PAT }}
+      - name: Valider og land dagens filer
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          git config user.name "Trading Bot"
+          git config user.email "bot@github-actions"
+          git fetch -q origin "$SHA"
+          python3 scripts/land_output.py "$SHA"

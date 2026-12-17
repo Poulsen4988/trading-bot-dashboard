@@ -16,6 +16,13 @@
 - **Sikkerhed:** hardcode ALDRIG PAT i rutine-prompts (nogle gør det stadig —
   bør roteres og sættes som env/secret).
 
+## Skrivevej for rutiner (siden 2026-12-17)
+GitHub MCP-værktøjet (`mcp__github__*`) forsvandt fra rutine-sessionerne 2026-11-30,
+og alle rutiner stod stille. Rutiner pusher nu KUN dagens outputfiler til deres egen
+`claude/*`-branch; `land_routine_output.yml` + `scripts/land_output.py` validerer og
+lander dem på main (aldrig data.json eller kode). Landede decisions trigger
+`execute_decisions.yml`. Test: `python scripts/land_output.py --selftest`.
+
 ## VIGTIGT: Filstruktur
 Al kode ligger **udelukkende på GitHub** — den lokale mappe indeholder kun denne fil.
 
