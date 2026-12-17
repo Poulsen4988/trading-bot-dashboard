@@ -1,21 +1,21 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-17",
   "stats": {
-    "closed_trades": 59,
-    "wins": 31,
-    "losses": 27,
-    "win_rate_pct": 53.4,
-    "avg_win_pct": 10.37,
-    "avg_loss_pct": -4.81,
-    "avg_pnl_pct": 3.3,
-    "avg_holding_days": 31.1,
-    "total_realized_dkk": 11831.0,
+    "closed_trades": 61,
+    "wins": 32,
+    "losses": 28,
+    "win_rate_pct": 53.3,
+    "avg_win_pct": 10.42,
+    "avg_loss_pct": -4.83,
+    "avg_pnl_pct": 3.31,
+    "avg_holding_days": 31.8,
+    "total_realized_dkk": 12598.0,
     "target_hits": 7,
-    "stop_hits": 15,
+    "stop_hits": 16,
     "thesis_verdicts": {
       "UKENDT": 1,
-      "HOLDT IKKE": 27,
-      "DELVIST": 24,
+      "HOLDT IKKE": 28,
+      "DELVIST": 25,
       "HOLDT": 7
     },
     "by_sector": {
@@ -35,9 +35,9 @@
         "avg_pnl_pct": -2.04
       },
       "Financial Services": {
-        "n": 12,
+        "n": 13,
         "wins": 6,
-        "avg_pnl_pct": 3.14
+        "avg_pnl_pct": 2.49
       },
       "Consumer Cyclical": {
         "n": 4,
@@ -45,9 +45,9 @@
         "avg_pnl_pct": 8.16
       },
       "Healthcare": {
-        "n": 16,
-        "wins": 11,
-        "avg_pnl_pct": 7.36
+        "n": 17,
+        "wins": 12,
+        "avg_pnl_pct": 7.64
       },
       "Basic Materials": {
         "n": 2,
@@ -1477,6 +1477,54 @@
       "stop_hit": false,
       "thesis_verdict": "DELVIST",
       "lesson": "ISS.CO: +2.8% på 147 dage — antagelse DELVIST. Forventet +9.4%. Plan-horisont: 3-6 måneder."
+    },
+    {
+      "trade_key": "id:1194",
+      "date": "2026-12-17",
+      "symbol": "COLO-B.CO",
+      "name": "Coloplast",
+      "sector": "Healthcare",
+      "buy_date": "2026-09-29",
+      "holding_days": 79,
+      "shares": 30,
+      "buy_price": 420.8,
+      "sell_price": 472.1,
+      "realized_pnl_dkk": 1539.0,
+      "realized_pnl_pct": 12.19,
+      "expected_return_pct": 14.0,
+      "price_target": 480.0,
+      "stop_loss": 398.0,
+      "timeframe": "2-4 måneder",
+      "term": "medium",
+      "thesis": "Mean-reversion i kvalitets-medtech: stærk indtjeningsvækst og lav værdiansættelse mod sektorens de-rating; oversolgt teknik giver bounce-potentiale.",
+      "target_hit": false,
+      "stop_hit": false,
+      "thesis_verdict": "DELVIST",
+      "lesson": "COLO-B.CO: +12.2% på 79 dage — antagelse DELVIST. Forventet +14.0%. Plan-horisont: 2-4 måneder."
+    },
+    {
+      "trade_key": "id:1198",
+      "date": "2026-12-17",
+      "symbol": "DANSKE.CO",
+      "name": "Danske Bank",
+      "sector": "Financial Services",
+      "buy_date": "2026-11-24",
+      "holding_days": 23,
+      "shares": 40,
+      "buy_price": 363.2,
+      "sell_price": 343.9,
+      "realized_pnl_dkk": -772.0,
+      "realized_pnl_pct": -5.31,
+      "expected_return_pct": 8.8,
+      "price_target": 395.0,
+      "stop_loss": 350.7,
+      "timeframe": "1-3 måneder",
+      "term": "medium",
+      "thesis": "Billig storbank med indtjeningsvækst og højt udbytte genoptager optrenden efter sektor-tilbagefald; retur til og brud over 52-ugers top (ca. 382) giver +8-9%.",
+      "target_hit": false,
+      "stop_hit": true,
+      "thesis_verdict": "HOLDT IKKE",
+      "lesson": "DANSKE.CO: -5.3% på 23 dage — antagelse HOLDT IKKE. Forventet +8.8%. Plan-horisont: 1-3 måneder. Exit på/under stop-loss."
     }
   ]
 }
