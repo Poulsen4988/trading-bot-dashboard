@@ -5,17 +5,17 @@
    "tier": "deep",
    "scout": false,
    "verdict": "NEUTRAL",
-   "confidence": 4,
+   "confidence": 5,
    "bull": [
-    "RSI 13.6 and price ~6% below lower Bollinger band: extreme oversold, snap-back toward BB-mid ($59) would be +12%",
-    "Sitting exactly at 52w low with 1.7x volume — possible capitulation"
+    "RSI 13.6 and price at 52w low, 6% below lower Bollinger band — extreme oversold; a snap-back to SMA50 ($62) is +18%",
+    "Higher rates after Fed hike can lift net interest income over time"
    ],
    "bear": [
-    "-18% in 20d, below SMA50/SMA200 with deeply negative MACD: falling knife",
-    "Regional-bank selloff after Fed hike cycle; guidance cuts in the group (HBAN) signal NIM/credit pressure"
+    "Sector-wide regional-bank liquidation after first Fed hike since 2023; MACD -2.4 and no base formed",
+    "Falling-knife: -18% in 20 days on 1.6x volume signals institutional selling"
    ],
-   "summary": "Classic capitulation setup in a regional bank, but trend and sector news are hostile; a bounce is plausible yet no confirmation of a low.",
-   "key_risk": "Credit-quality/funding scare in regional banks extends the selloff to new lows",
+   "summary": "Deeply oversold regional bank caught in a rate-shock selloff; mean-reversion potential is large but no reversal signal yet.",
+   "key_risk": "Rate hike pressures deposit costs and credit quality, extending the regional-bank selloff",
    "screener_score": 81.0,
    "technical": {
     "method": "yfinance_historical",
@@ -39,7 +39,8 @@
     "momentum_divergence": 8.27,
     "pct_from_52w_high": -29.4,
     "pct_from_52w_low": 0.06
-   }
+   },
+   "recent_news": []
   },
   "BA": {
    "tier": "deep",
@@ -47,15 +48,15 @@
    "verdict": "NEUTRAL",
    "confidence": 4,
    "bull": [
-    "Near 52w low (-41% from high) and below lower BB; 737 production ramp is a real fundamental tailwind",
-    "+10% requires only a retrace toward SMA50 ($174 is +16%)"
+    "Production ramp of 737s is the fastest in years — operational recovery intact",
+    "Price at 52w low, stoch 2 — oversold bounce toward SMA50 ($174) is +16%"
    ],
    "bear": [
-    "Persistent downtrend: -27% below SMA200, negative MACD",
-    "Engineer strike risk/labor overhang and execution history"
+    "Engineer strike risk could halt the ramp; talks only just resumed",
+    "27% below SMA200 with negative MACD — strong downtrend, no fundamental valuation support (negative earnings)"
    ],
-   "summary": "Deeply oversold with an improving 737 production story, but trend is firmly down and no catalyst for a turn is visible yet.",
-   "key_risk": "Labor disruption or new quality/regulatory issue halting the production ramp",
+   "summary": "Operational ramp is improving but strike risk and a steep downtrend make the timing poor; wait for labour clarity.",
+   "key_risk": "Engineer strike disrupting production and cash flow",
    "screener_score": 77.0,
    "technical": {
     "method": "yfinance_historical",
@@ -79,7 +80,44 @@
     "momentum_divergence": 0.72,
     "pct_from_52w_high": -40.96,
     "pct_from_52w_low": 0.37
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-08-31",
+     "title": "Boeing resumes talks as engineer strike risk looms",
+     "source": "InvestorsHub",
+     "summary": "Key takeawaysBoeing and its largest white-collar union will resume contract negotiations on September 8. Approximately 17,000 engineers and technical workers previously rejected Boeing’s four-year offers and authorized potential strike acti",
+     "url": "https://investorshub.advfn.com/market-news/article/35326/boeing-engineers-union-contract-talks-strike"
+    },
+    {
+     "date": "2026-08-30",
+     "title": "Boeing Is Building 737s Faster Than It Has in Years. But Its Engineers Just Authorized an October Strike.",
+     "source": "Motley Fool",
+     "summary": "The 737 line is accelerating to its fastest pace in years. But what happens next?",
+     "url": "https://www.fool.com/investing/2026/08/30/boeing-is-building-737s-faster-than-it-has-in-years-but-its-engineers-just-authorized-an-october-strike/"
+    },
+    {
+     "date": "2026-08-30",
+     "title": "Boeing (BA) Names Ryan L Shedd Senior Vice President And Controller",
+     "source": "Simply Wall St.",
+     "summary": "Boeing (NYSE:BA) appoints Ryan L. Shedd as Senior Vice President and Controller, succeeding retiring executive Michael J. Cleary. The leadership change reshapes a key role within Boeing's finance organization and its oversight of financial ",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-names-ryan-l-030921433.html"
+    },
+    {
+     "date": "2026-08-29",
+     "title": "Top EV executive joins the AI boom. Now what?",
+     "source": "TheStreet",
+     "summary": "The leader guided the EV maker through its IPO and raised billions but her sudden exit signals a massive shift in where Wall Street’s top talent is heading.",
+     "url": "https://www.thestreet.com/automotive/rivian-cfo-resigns-ge-vernova-ai"
+    },
+    {
+     "date": "2026-08-29",
+     "title": "Boeing's Back in the Defense Business With a Big $131.2 Billion Order for New F-15 Fighters",
+     "source": "Motley Fool",
+     "summary": "Boeing's once-beleaguered defense business may drive future profits at the aerospace giant.",
+     "url": "https://www.fool.com/investing/2026/08/29/boeing-back-defense-business-billion-f-15/"
+    }
+   ]
   },
   "HAL": {
    "tier": "deep",
@@ -87,15 +125,15 @@
    "verdict": "NEUTRAL",
    "confidence": 4,
    "bull": [
-    "RSI 28.8, ~8% below lower band, 2x volume — washed-out oilfield services",
-    "Asset-management/AI partnerships support margins longer term"
+    "-14.5% in 5 days with RSI 28.8 — oversold, below lower Bollinger band",
+    "A failing Hormuz truce would lift oil and oilfield-service demand"
    ],
    "bear": [
-    "-14.5% in 5 days; oil price weakness after Hormuz reopening hurts upstream capex",
-    "Below both SMAs, no momentum reversal"
+    "A Hormuz deal lowering oil prices is the main driver of the selloff and may continue",
+    "23% below SMA200, heavy 2.1x volume selling"
    ],
-   "summary": "Oversold energy-services name riding oil weakness; bounce candidate but fundamentals tied to a falling crude price.",
-   "key_risk": "Further crude decline driving E&P capex cuts in 2027 budgets",
+   "summary": "Oilfield-services name sold hard on Hormuz-deal expectations; oversold but macro-driven and binary on geopolitics.",
+   "key_risk": "Hormuz peace deal pushing crude sharply lower",
    "screener_score": 77.0,
    "technical": {
     "method": "yfinance_historical",
@@ -119,23 +157,60 @@
     "momentum_divergence": 2.1,
     "pct_from_52w_high": -37.25,
     "pct_from_52w_low": 2.31
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-06-30",
+     "title": "Halliburton Teams Up With Shape Digital for AI Asset Management",
+     "source": "Zacks",
+     "summary": "HAL teams with Shape Digital to unify subsurface and operational data, helping operators improve production planning, reliability, safety and efficiency.",
+     "url": "https://finance.yahoo.com/energy/articles/halliburton-teams-shape-digital-ai-124800007.html"
+    },
+    {
+     "date": "2026-06-30",
+     "title": "Halliburton (HAL) Mourns Abdulaziz Al Khayyal As Board Oversight Shifts",
+     "source": "Simply Wall St.",
+     "summary": "Halliburton announced the passing of long-serving Board member Mr. Abdulaziz F. Al Khayyal. His death results in an immediate change to the Board of Directors and its committee composition. Mr. Al Khayyal had significant responsibilities on",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-mourns-abdulaziz-al-120751797.html"
+    },
+    {
+     "date": "2026-06-29",
+     "title": "Halliburton, Valero and 3 More Stocks Set Up for a Fragile Hormuz Truce",
+     "source": "Oilprice.com",
+     "summary": "Brent crude has crashed over 20% as Hormuz reopens. Here are 5 oil and gas stocks positioned to gain from a fragile, still-unfolding peace.",
+     "url": "https://finance.yahoo.com/energy/articles/halliburton-valero-3-more-stocks-150000805.html"
+    },
+    {
+     "date": "2026-06-29",
+     "title": "Halliburton's Q2 2026 Earnings: What to Expect",
+     "source": "Barchart",
+     "summary": "Halliburton will release its second-quarter earnings next month, and analysts anticipate a low single-digit profit dip.",
+     "url": "https://www.barchart.com/story/news/3028727/halliburton-s-q2-2026-earnings-what-to-expect"
+    },
+    {
+     "date": "2026-06-25",
+     "title": "Halliburton (HAL) Ascends While Market Falls: Some Facts to Note",
+     "source": "Zacks",
+     "summary": "Halliburton (HAL) concluded the recent trading session at $34.67, signifying a +2.27% move from its prior day's close.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-ascends-while-market-221503912.html"
+    }
+   ]
   },
   "MTB": {
    "tier": "deep",
    "scout": false,
    "verdict": "NEUTRAL",
-   "confidence": 4,
+   "confidence": 5,
    "bull": [
-    "RSI 12.0 — among the most oversold in the S&P; ~9% below lower BB",
-    "Higher-quality regional bank; rising estimates noted earlier in the year"
+    "RSI 12.0, 9% below lower Bollinger band — among the most oversold in the S&P 500",
+    "Rising analyst estimates per news; higher-for-longer rates support NII"
    ],
    "bear": [
-    "-15% in 20d, at 52w low, MACD deeply negative",
-    "Sector-wide regional-bank derating; index exits reduce passive demand"
+    "Index exit headline adds forced selling",
+    "Regional-bank group in capitulation after Fed hike; MACD -7.1 still falling"
    ],
-   "summary": "Extreme oversold reading in a quality regional lender, but sector momentum is sharply negative — mean-reversion trade only, not trend.",
-   "key_risk": "Contagion from regional-bank credit/deposit fears",
+   "summary": "High-quality regional bank at a 52w low with extreme oversold readings; a rebound is plausible but sector momentum is decisively negative.",
+   "key_risk": "Continued regional-bank outflows and index-exit selling",
    "screener_score": 77.0,
    "technical": {
     "method": "yfinance_historical",
@@ -159,7 +234,44 @@
     "momentum_divergence": 6.0,
     "pct_from_52w_high": -26.92,
     "pct_from_52w_low": 0.05
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-07-10",
+     "title": "Index Exit Versus Rising Estimates Might Change The Case For Investing In M&T Bank (MTB)",
+     "source": "Simply Wall St.",
+     "summary": "M&T Bank Corporation was removed from the Russell 1000 Dynamic Index on June 27, 2026, even as analysts anticipate higher year-over-year earnings and revenue in its upcoming July 15 quarterly report. The contrast between the index exclusion",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/index-exit-versus-rising-estimates-200914225.html"
+    },
+    {
+     "date": "2026-07-10",
+     "title": "Northern Trust Stock Hits All-Time High: Is Now the Right Time to Buy?",
+     "source": "Zacks",
+     "summary": "NTRS stock touches an all-time high and is outperforming the industry. Should investors buy at current levels or wait for a better opportunity? Let's find out.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/northern-trust-stock-hits-time-171200747.html"
+    },
+    {
+     "date": "2026-07-10",
+     "title": "Insights Into M&T Bank (MTB) Q2: Wall Street Projections for Key Metrics",
+     "source": "Zacks",
+     "summary": "Besides Wall Street's top-and-bottom-line estimates for M&T Bank (MTB), review projections for some of its key metrics to gain a deeper understanding of how the company might have fared during the quarter ended June 2026.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/insights-m-t-bank-mtb-131505062.html"
+    },
+    {
+     "date": "2026-07-09",
+     "title": "U.S. Bancorp (USB) Earnings Expected to Grow: Should You Buy?",
+     "source": "Zacks",
+     "summary": "U.S. Bancorp (USB) possesses the right combination of the two key ingredients for a likely earnings beat in its upcoming report. Get prepared with the key expectations.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-bancorp-usb-earnings-expected-140003047.html"
+    },
+    {
+     "date": "2026-07-08",
+     "title": "M&T Bank Corporation (MTB) Reports Next Week: Wall Street Expects Earnings Growth",
+     "source": "Zacks",
+     "summary": "M&T Bank (MTB) possesses the right combination of the two key ingredients for a likely earnings beat in its upcoming report. Get prepared with the key expectations.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/m-t-bank-corporation-mtb-140004134.html"
+    }
+   ]
   },
   "PNC": {
    "tier": "deep",
@@ -167,15 +279,15 @@
    "verdict": "NEUTRAL",
    "confidence": 5,
    "bull": [
-    "RSI 14, ~7% below lower BB; super-regional with more diversified fee income than peers",
-    "BB-mid at $212.5 is +12% upside on reversion"
+    "RSI 14.0 and stoch 0.7 — capitulation-level oversold; SMA50 is +15% away",
+    "Large, diversified bank benefits from higher prime rate"
    ],
    "bear": [
-    "-17% in 20d, at 52w low, below SMA50/200",
-    "Higher-rate environment compresses loan demand and raises credit costs"
+    "-17% in 20 days with no stabilisation; sector selling after Fed hike",
+    "Price 7% below lower Bollinger band — trend extremely strong to downside"
    ],
-   "summary": "Best-capitalized of the oversold bank cluster; strongest mean-reversion candidate among banks but still a falling trend.",
-   "key_risk": "Continued bank-sector liquidation before any stabilization",
+   "summary": "Large-cap bank in an oversold sector rout; better quality than smaller regionals, but needs a reversal confirmation before entry.",
+   "key_risk": "Credit-quality concerns intensifying as rates rise",
    "screener_score": 77.0,
    "technical": {
     "method": "yfinance_historical",
@@ -199,23 +311,24 @@
     "momentum_divergence": 7.92,
     "pct_from_52w_high": -25.8,
     "pct_from_52w_low": 0.14
-   }
+   },
+   "recent_news": []
   },
   "CI": {
    "tier": "deep",
    "scout": false,
    "verdict": "NEUTRAL",
-   "confidence": 4,
+   "confidence": 5,
    "bull": [
-    "RSI 21.7 at 52w low; managed-care/PBM valuation compressed",
-    "Reversion to SMA200 ($278) = +11.5%"
+    "RSI 21.7 at 52w low; healthcare defensive with SMA200 only 10% above",
+    "Elevated 2.3x volume may mark capitulation"
    ],
    "bear": [
-    "-16% in 20d on 2.3x volume — heavy institutional selling, likely news-driven (PBM/policy)",
-    "No recent news in feed to explain the move — unknown catalyst risk"
+    "-16% in 20 days and broke below SMA200 — trend change",
+    "Managed-care sector faces cost-trend and policy pressure"
    ],
-   "summary": "Sharp high-volume breakdown with unexplained cause; oversold but avoid catching until the driver is known.",
-   "key_risk": "Adverse PBM regulation or medical-cost trend surprise",
+   "summary": "Defensive health insurer sold off to a 52w low; oversold bounce possible but trend has turned negative.",
+   "key_risk": "Medical cost trend / policy headwinds hitting margins",
    "screener_score": 75.0,
    "technical": {
     "method": "yfinance_historical",
@@ -239,22 +352,24 @@
     "momentum_divergence": 9.63,
     "pct_from_52w_high": -21.09,
     "pct_from_52w_low": 0.01
-   }
+   },
+   "recent_news": []
   },
   "LEN": {
    "tier": "deep",
    "scout": false,
    "verdict": "BEAR",
-   "confidence": 4,
+   "confidence": 6,
    "bull": [
-    "RSI 22.4 at 52w low; homebuilders bounce hard when rate expectations ease"
+    "RSI 22.4 and 41% off 52w high — sentiment already very poor",
+    "New community openings show ongoing volume"
    ],
    "bear": [
-    "Fed hiked in September — higher mortgage rates directly hit demand and margins",
-    "-41% from 52w high, 2.7x volume breakdown, below all SMAs"
+    "Fed rate hike directly raises mortgage rates and hurts homebuilder demand",
+    "Post-earnings selling on 2.7x volume; margins under pressure from incentives"
    ],
-   "summary": "Rate-sensitive homebuilder in a hiking cycle with sustained downtrend; oversold, but fundamentals point the wrong way.",
-   "key_risk": "Further mortgage-rate rise and incentive-driven margin compression",
+   "summary": "Homebuilder directly hit by the Fed hike and higher mortgage rates; oversold but fundamentals are deteriorating.",
+   "key_risk": "Further mortgage-rate rises crushing orders and margins",
    "screener_score": 75.0,
    "technical": {
     "method": "yfinance_historical",
@@ -278,7 +393,44 @@
     "momentum_divergence": 8.35,
     "pct_from_52w_high": -41.42,
     "pct_from_52w_low": 0.42
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-09-16",
+     "title": "Fed rate decision, Lennar earnings, US retail sales: What to Watch",
+     "source": "Yahoo Finance Video",
+     "summary": "Market Domination Overtime Host Josh Lipton previews several of the biggest stories to come tomorrow, Wednesday, September 16, including the Federal Reserve's interest rate decision, earnings from Lennar (LEN), and the latest reading on US ",
+     "url": "https://finance.yahoo.com/video/fed-rate-decision-lennar-earnings-120000489.html"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Lennar Corporation Q3 2026 Earnings: Live Updates of $LEN Earnings Call, Forecast",
+     "source": "TheStreet",
+     "summary": "The homebuilding giant is set to report earnings just hours after the Federal Reserve hiked rates for the first time since 2023. It could have an impact.",
+     "url": "https://www.thestreet.com/latest-news/lennar-corporation-len-q3-2026-earnings-forecast-updates"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Lennar (LEN) Reports Q3 Earnings: What Key Metrics Have to Say",
+     "source": "Zacks",
+     "summary": "Although the revenue and EPS for Lennar (LEN) give a sense of how its business performed in the quarter ended August 2026, it might be worth considering how some key metrics compare with Wall Street estimates and the year-ago numbers.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-reports-q3-earnings-223001213.html"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Lennar (LEN) Opens Two New Communities In Alabama And California",
+     "source": "Simply Wall St.",
+     "summary": "Lennar (NYSE:LEN) has opened Cherokee Bend in Alabama and The Farm in California, adding two new planned communities to its portfolio. Both projects introduce new home designs with flexible layouts that can accommodate multigenerational hou",
+     "url": "https://finance.yahoo.com/real-estate/articles/lennar-len-opens-two-communities-221345344.html"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Lennar (LEN) Lags Q3 Earnings and Revenue Estimates",
+     "source": "Zacks",
+     "summary": "Lennar (LEN) delivered earnings and revenue surprises of -4.65% and -3.44%, respectively, for the quarter ended August 2026. Do the numbers hold clues to what lies ahead for the stock?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-lags-q3-earnings-214001622.html"
+    }
+   ]
   },
   "UBER": {
    "tier": "deep",
@@ -286,15 +438,15 @@
    "verdict": "NEUTRAL",
    "confidence": 4,
    "bull": [
-    "RSI 19.3 at 52w low; core operations profitable and FCF-positive",
-    "SMA50 at $67 implies +16% on reversion"
+    "RSI 19.3 and 35% off 52w high — valuation reset",
+    "Robotaxi strategy could be long-term growth driver"
    ],
    "bear": [
-    "-4.4% today and -17.7% in 20d on 2x volume — momentum still accelerating down",
-    "Bookings guidance disappointment and heavy robotaxi spending concerns"
+    "Bookings guidance disappointed; worst day in 8 months on robotaxi spending concerns",
+    "20% below SMA200 with negative MACD; no support"
    ],
-   "summary": "Quality franchise derated on growth/robotaxi worries; oversold but selling is still accelerating.",
-   "key_risk": "Autonomous-vehicle competition eroding the ride-hailing moat",
+   "summary": "Growth story hit a speed bump with weak bookings guidance and higher capex; oversold but needs new catalyst.",
+   "key_risk": "Further guidance cuts and rising robotaxi capex eroding margins",
    "screener_score": 75.0,
    "technical": {
     "method": "yfinance_historical",
@@ -318,22 +470,60 @@
     "momentum_divergence": 10.04,
     "pct_from_52w_high": -34.71,
     "pct_from_52w_low": 0.12
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-08-05",
+     "title": "Uber stock drops as bookings guidance disappoints; CEO bets on robotaxi push to grow overall business",
+     "source": "Yahoo Finance",
+     "summary": "Uber reported second-quarter results on Wednesday that beat on bookings and profit, but shares fell as the ride-hailing giant's bookings guidance missed analyst projections. Uber says its robotaxi push is still well underway, with investmen",
+     "url": "https://finance.yahoo.com/markets/stocks/article/uber-stock-drops-as-bookings-guidance-disappoints-ceo-bets-on-robotaxi-push-to-grow-overall-business-150729446.html"
+    },
+    {
+     "date": "2026-08-05",
+     "title": "Uber Growth Story Hits Speed Bump",
+     "source": "GuruFocus.com",
+     "summary": "One forecast overshadowed an otherwise impressive operating quarter",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/uber-growth-story-hits-speed-205719896.html"
+    },
+    {
+     "date": "2026-08-05",
+     "title": "Update: Dow Hits New High, S&P 500 Retreats as Traders Await Hormuz Deal",
+     "source": "MT Newswires",
+     "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-hits-high-p-500-203846437.html"
+    },
+    {
+     "date": "2026-08-05",
+     "title": "UBER Stock Eyes Worst Day In Over 8 Months Amid Robotaxi Spending Concerns, Cautious Q3 Forecast",
+     "source": "Stocktwits",
+     "summary": "Uber aims to deploy robotaxis in 28 cities in the long term and has committed to over $10 billion of capital over the coming years to scale autonomous vehicles.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-eyes-worst-day-in-over-8-months-amid-robotaxi-spending-concerns-cautious-q3-forecast/cZoIGXgRJe0"
+    },
+    {
+     "date": "2026-08-05",
+     "title": "Lucid Is Testing 100 Robotaxis With Uber and Nuro While Executing a $1.4 Billion Cash Overhaul. Here's Whether It's Enough to Turn the Stock Around.",
+     "source": "Motley Fool",
+     "summary": "Lucid shares are down 40% this year.",
+     "url": "https://www.fool.com/investing/2026/08/05/lucid-is-testing-100-robotaxis-with-uber-and-nuro-while-executing-a-usd1-4-billion-cash-overhaul-here-s-whether-it-s-enough-to-turn-the-stock-around/"
+    }
+   ]
   },
   "HBAN": {
    "tier": "deep",
    "scout": false,
-   "verdict": "BEAR",
+   "verdict": "NEUTRAL",
    "confidence": 4,
    "bull": [
-    "RSI 14.8, at 52w low — oversold bounce possible"
+    "RSI 14.8, at 52w low; SMA50 +19% away",
+    "Higher prime rate supports loan yields"
    ],
    "bear": [
-    "Management tempered outlook on higher rates and lower yields",
-    "-19% in 20d; weakest fundamentals in the regional-bank cluster"
+    "Management tempered outlook due to higher rates and lower yields — fundamental negative",
+    "-19% in 20 days, 21% below SMA200"
    ],
-   "summary": "Explicit guidance cut plus broken trend makes HBAN the least attractive of the oversold banks.",
-   "key_risk": "Further NIM compression and deposit competition",
+   "summary": "Regional bank with a fresh outlook cut amid the rate shock; deeply oversold but with negative fundamental news.",
+   "key_risk": "Further outlook cuts and deposit-cost pressure",
    "screener_score": 73.0,
    "technical": {
     "method": "yfinance_historical",
@@ -357,7 +547,44 @@
     "momentum_divergence": 9.21,
     "pct_from_52w_high": -33.17,
     "pct_from_52w_low": 0.32
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-09-16",
+     "title": "Major US banks raise prime rate after first Fed rate hike since 2023",
+     "source": "Reuters",
+     "summary": "Sept 16 (Reuters) - Top U.S. banks raised their prime lending rate on Wednesday after the Federal Reserve lifted its benchmark interest rate, a move that would increase borrowing costs for consumers",
+     "url": "https://finance.yahoo.com/economy/policy/articles/keycorp-raises-prime-rate-fed-192441357.html"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Huntington tempers outlook due to higher rates, lower yields",
+     "source": "American Banker",
+     "summary": "The Columbus, Ohio-based bank reevaluated its earnings guidance amid tough competition that hampered its production of commercial real estate and indirect auto loans.",
+     "url": "https://www.americanbanker.com/news/huntington-tempers-outlook-due-to-higher-rates-lower-yields"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Ahead of Fed's Rate Announcement",
+     "source": "MT Newswires",
+     "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.4%, and the actively tra",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131952643.html"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed Rate Decision",
+     "source": "MT Newswires",
+     "summary": "(Updates with economic data, recent oil price movements, world markets' overview and corporate stock",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125218529.html"
+    },
+    {
+     "date": "2026-09-16",
+     "title": "Huntington Bancshares Shares Fall 3% After Bank Lowers Earnings Guidance",
+     "source": "InvestorsHub",
+     "summary": "Huntington Bancshares (NASDAQ:HBAN) shares declined 3% on Monday after the regional bank reduced its fiscal 2027 earnings forecast and revised several elements of its 2026 outlook at the Barclays Global Financial Conference. The company cit",
+     "url": "https://investorshub.advfn.com/market-news/article/36401/huntington-bancshares-shares-fall-3-after-bank-lowers-earnings-guidance"
+    }
+   ]
   },
   "NOW": {
    "tier": "deep",
@@ -365,15 +592,15 @@
    "verdict": "NEUTRAL",
    "confidence": 4,
    "bull": [
-    "-52% from 52w high, RSI 23; bounce from lower BB (bb_position +5.6) underway",
-    "Leading enterprise workflow/AI platform at a far lower multiple"
+    "-52% from 52w high and 31% below both SMAs — massive de-rating",
+    "Price near lower Bollinger band, RSI 23"
    ],
    "bear": [
-    "Software sector selloff on AI-pricing fears; -30% below both SMAs",
-    "Seat-based pricing disruption risk from AI agents"
+    "Software sector selling over AI pricing disruption fears (Datadog/HubSpot)",
+    "MACD -8.7, momentum strongly negative with no catalyst"
    ],
-   "summary": "Heavily derated software leader starting to hold the lower band; speculative reversal candidate, trend still down.",
-   "key_risk": "AI agents eroding seat-based subscription economics",
+   "summary": "Quality software franchise in a sector-wide AI-disruption de-rating; cheap versus history but sentiment remains negative.",
+   "key_risk": "AI-pricing disruption compressing software multiples further",
    "screener_score": 73.0,
    "technical": {
     "method": "yfinance_historical",
@@ -397,7 +624,44 @@
     "momentum_divergence": 11.91,
     "pct_from_52w_high": -52.28,
     "pct_from_52w_low": 2.37
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-08-07",
+     "title": "Cloud AI Update - Fortude Revolutionizes ERP with AI-Driven Delivery Model",
+     "source": "Simply Wall St.",
+     "summary": "Fortude has launched an innovative AI-driven delivery model for ERP implementations using Infor CloudSuite. This model integrates industry accelerators with AI agents and human oversight to streamline and expedite the ERP implementation pro",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-fortude-revolutionizes-erp-124036380.html"
+    },
+    {
+     "date": "2026-08-06",
+     "title": "Software stocks sink, led by declines from Figma, Datadog",
+     "source": "Yahoo Finance",
+     "summary": "The software sector slumped on Thursday after quarterly results from Datadog, HubSpot, and Figma.",
+     "url": "https://finance.yahoo.com/markets/article/software-stocks-sink-led-by-declines-from-figma-datadog-144104020.html"
+    },
+    {
+     "date": "2026-08-06",
+     "title": "Is Accenture's AI-Focused Deal With India's Dabur a Growth Catalyst?",
+     "source": "Zacks",
+     "summary": "ACN's multi-year Dabur deal embeds AI across data, operations and decision-making to drive efficiency, agility and profitable long-term growth.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/accentures-ai-focused-deal-indias-150900696.html"
+    },
+    {
+     "date": "2026-08-06",
+     "title": "Software Stocks Fall As Datadog, HubSpot Earnings Raise Questions Over AI Pricing",
+     "source": "Investor's Business Daily",
+     "summary": "Software stocks, including Salesforce and Snowflake, sold off amid disappointing Q2 earnings reports and guidance from Datadog and HubSpot.",
+     "url": "https://www.investors.com/news/technology/software-stocks-fall-as-datadog-hubspot-earnings-raise-questions-over-ai-pricing/?src=A00220&yptr=yahoo"
+    },
+    {
+     "date": "2026-08-06",
+     "title": "CRM, NOW, INTU, ADBE: Software Stocks Slide After Figma Flags Surging AI Costs",
+     "source": "Stocktwits",
+     "summary": "Figma has been investing heavily in AI functionality across its products, which increased R&D and operating expenses two times in the last quarter.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crm-now-intu-adbe-software-stocks-slide-after-figma-flags-surging-ai-costs/cZoJKyERJeo"
+    }
+   ]
   },
   "KMI": {
    "tier": "deep",
@@ -405,15 +669,15 @@
    "verdict": "NEUTRAL",
    "confidence": 5,
    "bull": [
-    "Defensive midstream fee-based cash flows; RSI 48 neutral, only 3% below SMA200",
-    "+21% above 52w low — relative strength vs. market"
+    "Stable fee-based midstream; above 52w low by 22%, near SMA200",
+    "RSI 48 — not overextended; dividend support"
    ],
    "bear": [
-    "-7.3% in 5d; slipped below SMA50/200",
-    "Lower energy prices can weigh on sentiment/volumes"
+    "-7.3% in 5 days on Hormuz-related energy weakness",
+    "Below SMA50 and SMA200, slightly negative MACD"
    ],
-   "summary": "Scout: stable, fee-based midstream holding up better than the market; not an obvious hidden winner, decent defensive pick.",
-   "key_risk": "Pipeline volume/regulatory setbacks or rate-driven yield-stock derating",
+   "summary": "Defensive midstream pullback toward support; reasonable quality but no clear catalyst for +10% near term.",
+   "key_risk": "Energy-sector derating and higher rates hurting yield stocks",
    "screener_score": 33.8,
    "technical": {
     "method": "yfinance_historical",
@@ -437,7 +701,8 @@
     "momentum_divergence": -5.45,
     "pct_from_52w_high": -10.45,
     "pct_from_52w_low": 21.66
-   }
+   },
+   "recent_news": []
   },
   "RCL": {
    "tier": "deep",
@@ -445,15 +710,15 @@
    "verdict": "NEUTRAL",
    "confidence": 5,
    "bull": [
-    "Still above SMA200 (+8%) and at SMA50; MACD positive",
-    "Strong post-recovery demand, +39% from 52w low"
+    "Still above SMA200 (+8%) with positive MACD — uptrend intact",
+    "Pullback -6% in 5 days offers better entry; strong demand trends"
    ],
    "bear": [
-    "-6% in 5d, stoch 13 — short-term weakness; discretionary exposure in a risk-off tape",
-    "High ATR (~3.6%) makes it volatile"
+    "Consumer-discretionary exposed to rate hike and slowing consumer",
+    "Low volume 0.75x — no buying interest yet; ATR $11 is volatile"
    ],
-   "summary": "Scout: uptrend intact on long-term averages but short-term momentum fading; watch for SMA50 hold before buying.",
-   "key_risk": "Consumer slowdown hitting cruise bookings/pricing",
+   "summary": "Uptrend leader pulling back to SMA50; scout candidate with potential if support holds, but rate hike weighs on discretionary.",
+   "key_risk": "Consumer spending slowdown from tighter monetary policy",
    "screener_score": 33.6,
    "technical": {
     "method": "yfinance_historical",
@@ -477,7 +742,44 @@
     "momentum_divergence": -3.56,
     "pct_from_52w_high": -11.73,
     "pct_from_52w_low": 39.26
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-09-23",
+     "title": "AI magic sends markets higher, plus one-on-one with IBM vice chair",
+     "source": "Yahoo Finance Video",
+     "summary": "Today on Sozzi Unleashed, we dive into the market's reaction to Meta's (META) Muse AI, Ray Dalio’s latest warning on a potential AI bubble, and Sozzi’s one-on-one conversation with IBM (IBM) Vice Chair and former US National Economic Counci",
+     "url": "https://finance.yahoo.com/video/ai-magic-sends-markets-higher-143210140.html"
+    },
+    {
+     "date": "2026-09-23",
+     "title": "Is Carnival Stock Cheap, Or Is The Cash Already Spoken For?",
+     "source": "Trefis",
+     "summary": "Carnival Corporation (CCL) threw off free cash worth 9.7% of its market value over the last twelve months, more than twice the 4.4% median for an S&P 500 company. A yield that high usually means a bargain or a business the market expects to",
+     "url": "https://www.trefis.com/articles/616272/is-carnival-stock-cheap-or-is-the-cash-already-spoken-for/2026-09-23"
+    },
+    {
+     "date": "2026-09-23",
+     "title": "Should You Buy Royal Caribbean At A One-Year Low?",
+     "source": "Trefis",
+     "summary": "Royal Caribbean (RCL) trades near $235, at its 52-week low, and over the past year the stock returned about -27% against close to 18% for the S&P 500. The easy read on a cruise line down that far is that demand cracked. It did not. The comp",
+     "url": "https://www.trefis.com/articles/616310/should-you-buy-royal-caribbean-at-a-one-year-low/2026-09-23"
+    },
+    {
+     "date": "2026-09-23",
+     "title": "Palantir, IonQ, Royal Caribbean, Paychex, McDonald’s, and More Stocks That Explain Today’s Market",
+     "source": "Barrons.com",
+     "summary": "FEATURE  Stocks fell Wednesday as bond yields soared, oil prices rose, and investors faced uncertainty over the war in Iran.  IonQ gained 4.4% after the company said its latest quantum computer, Superion 256, will be the first system in Nvi",
+     "url": "https://www.barrons.com/articles/stock-movers-91bb194a?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+     "date": "2026-09-23",
+     "title": "Royal Caribbean-Sandals Deal Accretive in Year One, Truist Says",
+     "source": "MT Newswires",
+     "summary": "Royal Caribbean's (RCL) proposed acquisition of a 50% stake in Sandals Resorts is likely to be viewe",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/royal-caribbean-sandals-deal-accretive-185020471.html"
+    }
+   ]
   },
   "WAB": {
    "tier": "deep",
@@ -485,15 +787,15 @@
    "verdict": "BULL",
    "confidence": 6,
    "bull": [
-    "Record Q2 results, revenue +17.5% y/y and raised full-year guide",
-    "Holding SMA200 (+0.7%) with RSI 46.7 — healthy pullback in a long-term uptrend"
+    "Strong Q2 results with robust growth and recent record high",
+    "Above SMA200; pullback to lower Bollinger band area offers support"
    ],
    "bear": [
-    "-6% in 5d, below SMA50; industrial cyclicality",
-    "Market-wide risk-off could push it under SMA200"
+    "Below SMA50, MACD slightly negative",
+    "Industrial cyclicality if rate hike slows economy"
    ],
-   "summary": "Scout: best fundamental momentum in the set, pulling back to SMA200 support — potential emerging winner.",
-   "key_risk": "Break below SMA200 ($274) amid broader industrial selloff",
+   "summary": "Quality industrial with strong earnings momentum in a healthy pullback; hold.",
+   "key_risk": "Freight/rail cycle slowdown",
    "screener_score": 33.5,
    "technical": {
     "method": "yfinance_historical",
@@ -517,7 +819,44 @@
     "momentum_divergence": -0.77,
     "pct_from_52w_high": -10.21,
     "pct_from_52w_low": 31.78
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-07-22",
+     "title": "S&P 500 Stock Chugs Past Buy Point; CSX Rises Late On Earnings",
+     "source": "Investor's Business Daily",
+     "summary": "Wabtec was the No. 2 S&P 500 stock on Wednesday after the supplier of locomotives and railcars for freight and passenger service topped Q2 earnings estimates and raised its full-year outlook.  Strong international performance, backlog growt",
+     "url": "https://www.investors.com/news/sp-500-wabtec-earnings-q2-csx/?src=A00220&yptr=yahoo"
+    },
+    {
+     "date": "2026-07-22",
+     "title": "Westinghouse Air Brake Technologies Corp (WAB) Q2 2026 Earnings Call Highlights: Robust Growth ...",
+     "source": "GuruFocus.com",
+     "summary": "Westinghouse Air Brake Technologies Corp (WAB) reports a 17.5% revenue increase and raises 2026 guidance amid significant backlog growth and strategic international orders.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/westinghouse-air-brake-technologies-corp-210203075.html"
+    },
+    {
+     "date": "2026-07-22",
+     "title": "Wabtec Q2 Earnings Call Highlights",
+     "source": "MarketBeat",
+     "summary": "Wabtec (NYSE:WAB) reported stronger-than-expected second-quarter 2026 results and raised its full-year outlook, citing broad revenue growth, margin expansion, a large multiyear backlog and continued demand across freight, transit, digital a",
+     "url": "https://www.marketbeat.com/instant-alerts/wabtec-q2-earnings-call-highlights-2026-07-22/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+     "date": "2026-07-22",
+     "title": "Why Did WAB Stock Hit A Record High Today?",
+     "source": "Stocktwits",
+     "summary": "The rail equipment maker posted revenue of $3.18 billion, up 17.5% from a year earlier and above analysts' expectations of $3.07 billion, according to Fiscal.ai data.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/why-did-wab-stock-hit-a-record-high-today/cZZm8IpR7D0"
+    },
+    {
+     "date": "2026-07-22",
+     "title": "Westinghouse Air Brake Technologies Corporation Q2 2026 Earnings Call Summary",
+     "source": "Moby",
+     "summary": "Moby summary of Westinghouse Air Brake Technologies Corporation's Q2 2026 earnings call",
+     "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-westinghouse-air-brake-technologies-corporation-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss"
+    }
+   ]
   },
   "IDXX": {
    "tier": "deep",
@@ -525,15 +864,15 @@
    "verdict": "BULL",
    "confidence": 6,
    "bull": [
-    "Strong uptrend: +19% above SMA200, MACD positive, only -6% from 52w high",
-    "Recurring diagnostics/cloud software revenue"
+    "19% above SMA200 with positive MACD — long-term uptrend intact",
+    "Only 6% off 52w high; resilient vs. market"
    ],
    "bear": [
-    "-4.4% in 5d, stoch 9.9 — short-term pullback",
-    "Premium valuation, FX exposure"
+    "Down 7.8% since earnings; RSI 38.8 weakening",
+    "Premium valuation vulnerable to rate hike"
    ],
-   "summary": "Holding: long-term uptrend intact with a routine pullback near lower BB; keep.",
-   "key_risk": "Vet visit volume slowdown compressing growth multiple",
+   "summary": "High-quality animal-health compounder in a mild pullback within an uptrend; hold.",
+   "key_risk": "Multiple compression from higher rates",
    "screener_score": 26.4,
    "technical": {
     "method": "yfinance_historical",
@@ -557,7 +896,44 @@
     "momentum_divergence": -2.96,
     "pct_from_52w_high": -5.94,
     "pct_from_52w_low": 37.94
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-09-03",
+     "title": "Idexx (IDXX) Down 7.8% Since Last Earnings Report: Can It Rebound?",
+     "source": "Zacks",
+     "summary": "Idexx (IDXX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/idexx-idxx-down-7-8-153015551.html"
+    },
+    {
+     "date": "2026-08-26",
+     "title": "Are Wall Street Analysts Predicting IDEXX Laboratories Stock Will Climb or Sink?",
+     "source": "Barchart",
+     "summary": "IDEXX Laboratories has struggled to keep pace with the broader market over the past year, but Wall Street still sees plenty of room for the stock to recover, with analysts maintaining a moderately bullish outlook on its prospects.",
+     "url": "https://www.barchart.com/story/news/4096500/are-wall-street-analysts-predicting-idexx-laboratories-stock-will-climb-or-sink"
+    },
+    {
+     "date": "2026-08-21",
+     "title": "Is it a Prudent Move to Retain IDEXX Stock in Your Portfolio Now?",
+     "source": "Zacks",
+     "summary": "IDXX's CAG diagnostics and cloud software growth support recurring revenues, while FX exposure and distributor inventory swings remain key risks.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/prudent-move-retain-idexx-stock-135400978.html"
+    },
+    {
+     "date": "2026-08-20",
+     "title": "Rationale Behind Baron Focused Growth Fund’s IDEXX Laboratories (IDXX) Holding",
+     "source": "Insider Monkey",
+     "summary": "Baron Capital, an investment management company, released its Q2 2026 investor letter for the “Baron Focused Growth Fund”. A copy of the letter can be downloaded here. In the second quarter, the Baron Focused Growth Fund achieved a 13.26% g",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rationale-behind-baron-focused-growth-154228414.html"
+    },
+    {
+     "date": "2026-08-20",
+     "title": "IDXX Raises 2026 EPS Outlook as Diagnostic Growth and Margins Improve",
+     "source": "Zacks",
+     "summary": "IDEXX raises its 2026 EPS outlook as recurring diagnostics growth, wider margins and international expansion offset softer U.S. veterinary traffic.",
+     "url": "https://finance.yahoo.com/healthcare/articles/idxx-raises-2026-eps-outlook-153700412.html"
+    }
+   ]
   },
   "LDOS": {
    "tier": "deep",
@@ -565,15 +941,15 @@
    "verdict": "BULL",
    "confidence": 6,
    "bull": [
-    "Record revenue, raised guidance, defense book-to-bill 2.2",
-    "Above SMA50/200, RSI 60.5 — best relative momentum among holdings"
+    "Earnings beat, record revenue and raised guidance",
+    "Above SMA50 and SMA200 with positive MACD, RSI 60"
    ],
    "bear": [
-    "-3.4% today, -4.9% in 5d",
-    "Government budget/contract timing risk"
+    "-3.4% today and -4.9% 5d — some profit-taking",
+    "Still 33% below 52w high; government budget risk"
    ],
-   "summary": "Holding: fundamentally strong defense IT name with positive trend; dip is noise so far.",
-   "key_risk": "US government budget disruption delaying awards",
+   "summary": "Fundamentally strong after beat-and-raise; technicals constructive; hold.",
+   "key_risk": "Government contract/budget disruption",
    "screener_score": 35.0,
    "technical": {
     "method": "yfinance_historical",
@@ -597,7 +973,44 @@
     "momentum_divergence": -9.0,
     "pct_from_52w_high": -33.39,
     "pct_from_52w_low": 37.3
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-08-04",
+     "title": "Leidos Holdings Inc (LDOS) (Q2 2026) Earnings Call Highlights: Record Revenue and Raised ...",
+     "source": "GuruFocus.com",
+     "summary": "Defense segment surges with 2.2 book-to-bill ratio, while VA incentive suspension and MHS Genesis uncertainty temper overall growth outlook.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/leidos-holdings-inc-ldos-q2-190241577.html"
+    },
+    {
+     "date": "2026-08-04",
+     "title": "Is Leidos Holdings (LDOS) Cheap Following Its Earnings Beat And Higher Guidance?",
+     "source": "Simply Wall St.",
+     "summary": "Leidos Holdings (LDOS) reported second quarter 2026 results and updated its outlook, giving investors fresh data on revenue, earnings and guidance after a run of new contract wins and capital returns. See our latest analysis for Leidos Hold",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/leidos-holdings-ldos-cheap-following-161254956.html"
+    },
+    {
+     "date": "2026-08-04",
+     "title": "Leidos' Q2 Earnings Surpass Estimates, Revenues Improve Y/Y",
+     "source": "Zacks",
+     "summary": "LDOS beats Q2 earnings and revenue estimates as defense, homeland and intelligence demand fuel growth, prompting higher 2026 guidance.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/leidos-q2-earnings-surpass-estimates-142900964.html"
+    },
+    {
+     "date": "2026-08-04",
+     "title": "Compared to Estimates, Leidos (LDOS) Q2 Earnings: A Look at Key Metrics",
+     "source": "Zacks",
+     "summary": "The headline numbers for Leidos (LDOS) give insight into how the company performed in the quarter ended June 2026, but it may be worthwhile to compare some of its key metrics to Wall Street estimates and the year-ago actuals.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-leidos-ldos-q2-133004250.html"
+    },
+    {
+     "date": "2026-08-04",
+     "title": "Leidos Shares Jump After Strong Second-Quarter Results and Higher Full-Year Guidance",
+     "source": "InvestorsHub",
+     "summary": "Leidos Holdings Inc. (NYSE:LDOS) reported second-quarter 2026 results that comfortably exceeded Wall Street expectations, prompting the defence and technology contractor to raise its financial outlook for the full year.",
+     "url": "https://investorshub.advfn.com/market-news/article/33324/leidos-shares-jump-after-strong-second-quarter-results-and-higher-full-year-guidance"
+    }
+   ]
   },
   "MCK": {
    "tier": "deep",
@@ -605,15 +1018,15 @@
    "verdict": "BULL",
    "confidence": 6,
    "bull": [
-    "+17.6% above SMA200, MACD positive, near 52w high",
-    "Defensive drug-distribution earnings growth"
+    "18% above SMA200, near 52w high — strong long-term trend",
+    "Defensive drug distributor with steady growth"
    ],
    "bear": [
-    "Price at lower BB, stoch 4.9 — short-term weakness",
-    "-5.5% in 20d; momentum cooling"
+    "At lower Bollinger band, stoch 4.9 — short-term weakness",
+    "-5.5% in 20 days"
    ],
-   "summary": "Holding: defensive long-term uptrend with a pullback to lower band; hold.",
-   "key_risk": "Drug-pricing policy or customer-contract loss",
+   "summary": "Defensive leader pulling back to SMA50 support; hold.",
+   "key_risk": "Break below SMA50 support at ~$1032",
    "screener_score": 26.9,
    "technical": {
     "method": "yfinance_historical",
@@ -637,7 +1050,8 @@
     "momentum_divergence": 1.71,
     "pct_from_52w_high": -6.89,
     "pct_from_52w_low": 44.61
-   }
+   },
+   "recent_news": []
   },
   "PM": {
    "tier": "deep",
@@ -645,15 +1059,15 @@
    "verdict": "NEUTRAL",
    "confidence": 5,
    "bull": [
-    "Defensive staple; smoke-free growth story; near SMA200 support",
-    "RSI 45.5, not overextended"
+    "Defensive consumer staple near SMA200 support; dividend",
+    "Smoke-free growth story intact"
    ],
    "bear": [
-    "Below SMA50 by 7%, negative MACD; -8% in 20d on elevated volume",
-    "-16% from 52w high"
+    "7% below SMA50 with negative MACD; 2.2x volume selling",
+    "-8% in 20 days, momentum weakening"
    ],
-   "summary": "Holding: defensive but trend weakening; hold while SMA200 (~$182) area holds, reconsider on decisive break.",
-   "key_risk": "Break below SMA200 confirming a trend change",
+   "summary": "Defensive name under distribution pressure but holding SMA200; hold with watch on support.",
+   "key_risk": "Break below SMA200 (~$182) on continued selling",
    "screener_score": 39.0,
    "technical": {
     "method": "yfinance_historical",
@@ -677,87 +1091,8 @@
     "momentum_divergence": 3.63,
     "pct_from_52w_high": -15.79,
     "pct_from_52w_low": 21.06
-   }
-  },
-  "PNR": {
-   "tier": "deep",
-   "scout": false,
-   "verdict": "NEUTRAL",
-   "confidence": 4,
-   "bull": [
-    "RSI 31, below lower BB — oversold; just above SMA50",
-    "Dividend-king quality"
-   ],
-   "bear": [
-    "-3.3% today, below SMA200 by 7.5%; -39% from 52w high",
-    "Post-earnings weakness; residential pool demand soft in higher rates"
-   ],
-   "summary": "Holding: weak long-term trend with oversold short-term reading; lowest conviction holding, candidate for trimming if SMA50 breaks.",
-   "key_risk": "Housing/rate-sensitive end markets weakening further",
-   "screener_score": 44.3,
-   "technical": {
-    "method": "yfinance_historical",
-    "rsi": 31.0,
-    "rsi_proxy": 31.0,
-    "macd_line": 0.5504,
-    "bb_upper": 73.5652,
-    "bb_mid": 69.7055,
-    "bb_lower": 65.8458,
-    "bb_position": -6.8,
-    "atr": 1.9364,
-    "stoch": 3.8,
-    "stoch_proxy": 3.8,
-    "sma50": 64.25,
-    "sma200": 70.62,
-    "sma50_vs_price": 1.67,
-    "sma200_vs_price": -7.51,
-    "volume_ratio": 0.79,
-    "momentum_5d": -5.77,
-    "momentum_20d": -4.56,
-    "momentum_divergence": -1.21,
-    "pct_from_52w_high": -39.23,
-    "pct_from_52w_low": 28.38
-   }
-  },
-  "SRE": {
-   "tier": "deep",
-   "scout": false,
-   "verdict": "NEUTRAL",
-   "confidence": 5,
-   "bull": [
-    "Utility with data-center load pipeline at Oncor; RSI 46.8 neutral",
-    "Earnings beat in Q2"
-   ],
-   "bear": [
-    "-10% below SMA200, near 52w low",
-    "Texas data-center freeze; higher rates pressure utility valuations"
-   ],
-   "summary": "Holding: defensive but in a downtrend near 52w low; hold with tight risk control.",
-   "key_risk": "Rising rates and Texas load-growth delays",
-   "screener_score": 52.0,
-   "technical": {
-    "method": "yfinance_historical",
-    "rsi": 46.8,
-    "rsi_proxy": 46.8,
-    "macd_line": -0.3473,
-    "bb_upper": 82.1173,
-    "bb_mid": 78.5202,
-    "bb_lower": 74.9231,
-    "bb_position": 33.3,
-    "atr": 1.6976,
-    "stoch": 18.7,
-    "stoch_proxy": 18.7,
-    "sma50": 80.22,
-    "sma200": 86.3,
-    "sma50_vs_price": -3.61,
-    "sma200_vs_price": -10.41,
-    "volume_ratio": 1.02,
-    "momentum_5d": -3.62,
-    "momentum_20d": -0.75,
-    "momentum_divergence": -2.87,
-    "pct_from_52w_high": -21.65,
-    "pct_from_52w_low": 2.6
-   }
+   },
+   "recent_news": []
   },
   "V": {
    "tier": "deep",
@@ -765,14 +1100,15 @@
    "verdict": "BULL",
    "confidence": 6,
    "bull": [
-    "+17% above SMA200, MACD positive, -5.5% from 52w high",
-    "High-quality payments franchise"
+    "17% above SMA200, positive MACD, only 5.5% off 52w high",
+    "Payment volumes resilient; quality compounder"
    ],
    "bear": [
-    "-2.7% today; short-term softness, stoch 12.8"
+    "-2.7% today; financials sector weakness",
+    "Regulatory/interchange risk"
    ],
-   "summary": "Holding: quality uptrend intact, near SMA50 support; keep.",
-   "key_risk": "Regulatory action on interchange fees or consumer spending slowdown",
+   "summary": "Quality financial compounder with uptrend intact despite sector pressure; hold.",
+   "key_risk": "Regulatory pressure on interchange fees",
    "screener_score": 31.0,
    "technical": {
     "method": "yfinance_historical",
@@ -796,47 +1132,8 @@
     "momentum_divergence": -2.47,
     "pct_from_52w_high": -5.53,
     "pct_from_52w_low": 42.73
-   }
-  },
-  "VRTX": {
-   "tier": "deep",
-   "scout": false,
-   "verdict": "NEUTRAL",
-   "confidence": 5,
-   "bull": [
-    "Above SMA200 (+6%); pipeline catalysts (kidney program) and analyst upside targets",
-    "Durable CF franchise"
-   ],
-   "bear": [
-    "Below SMA50, RSI 33.8, negative MACD — short-term downtrend",
-    "High ATR (~3.5%)"
-   ],
-   "summary": "Holding: long-term trend intact but short-term momentum negative; hold, watch SMA200 ($490).",
-   "key_risk": "Pipeline setback or competitive CF entrant",
-   "screener_score": 22.7,
-   "technical": {
-    "method": "yfinance_historical",
-    "rsi": 33.8,
-    "rsi_proxy": 33.8,
-    "macd_line": -1.7585,
-    "bb_upper": 561.7413,
-    "bb_mid": 534.3665,
-    "bb_lower": 506.9917,
-    "bb_position": 23.5,
-    "atr": 18.4329,
-    "stoch": 24.6,
-    "stoch_proxy": 24.6,
-    "sma50": 529.25,
-    "sma200": 489.59,
-    "sma50_vs_price": -1.78,
-    "sma200_vs_price": 6.18,
-    "volume_ratio": 0.96,
-    "momentum_5d": -3.73,
-    "momentum_20d": -3.34,
-    "momentum_divergence": -0.39,
-    "pct_from_52w_high": -9.08,
-    "pct_from_52w_low": 26.09
-   }
+   },
+   "recent_news": []
   },
   "ZBH": {
    "tier": "deep",
@@ -844,15 +1141,15 @@
    "verdict": "NEUTRAL",
    "confidence": 5,
    "bull": [
-    "+12% above SMA200, +3% in 20d — relative strength",
-    "Value-ish valuation in medtech"
+    "Above SMA50 and SMA200, positive MACD; +3% in 20 days",
+    "Reasonable value per news"
    ],
    "bear": [
-    "Pullback last 5d; stoch 18.8",
-    "Low growth orthopedic franchise"
+    "RSI 38.7 weakening; -2.5% 5d",
+    "Low growth medtech"
    ],
-   "summary": "Holding: steady uptrend, nothing broken; hold.",
-   "key_risk": "Procedure-volume slowdown or pricing pressure",
+   "summary": "Steady medtech in an uptrend with a mild pullback; hold, limited upside catalyst.",
+   "key_risk": "Procedure-volume slowdown",
    "screener_score": 27.0,
    "technical": {
     "method": "yfinance_historical",
@@ -876,7 +1173,44 @@
     "momentum_divergence": -5.68,
     "pct_from_52w_high": -7.0,
     "pct_from_52w_low": 33.0
-   }
+   },
+   "recent_news": [
+    {
+     "date": "2026-09-04",
+     "title": "Why Is Zimmer (ZBH) Up 1.8% Since Last Earnings Report?",
+     "source": "Zacks",
+     "summary": "Zimmer (ZBH) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-zimmer-zbh-1-8-153011940.html"
+    },
+    {
+     "date": "2026-09-03",
+     "title": "1 Profitable Stock to Keep an Eye On and 2 That Underwhelm",
+     "source": "StockStory",
+     "summary": "Not all profitable companies are built to last - some rely on outdated models or unsustainable advantages. Just because a business is in the green today doesn’t mean it will thrive tomorrow.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/1-profitable-stock-keep-eye-080718387.html"
+    },
+    {
+     "date": "2026-09-02",
+     "title": "1 Value Stock with Impressive Fundamentals and 2 We Question",
+     "source": "StockStory",
+     "summary": "The low valuation multiples for value stocks provide a margin of safety that growth stocks rarely offer. However, the challenge lies in determining whether these cheap assets are genuinely undervalued or simply on sale due to their potentia",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/1-value-stock-impressive-fundamentals-231623685.html"
+    },
+    {
+     "date": "2026-09-02",
+     "title": "ISRG Stock: The Best House On The Block Costs The Most",
+     "source": "Trefis",
+     "summary": "In the world of robotic surgery, one company is both the undisputed leader and the most expensive option, forcing investors to ask if operational excellence is worth the premium.",
+     "url": "https://www.trefis.com/articles/613955/isrg-stock-the-best-house-on-the-block-costs-the-most/2026-09-02"
+    },
+    {
+     "date": "2026-08-28",
+     "title": "Can ISRG Stock Defend Its $131B Valuation?",
+     "source": "Trefis",
+     "summary": "This is a market-broadening year for Intuitive Surgical. The company is expanding beyond its core da Vinci systems to serve a wider continuum of hospitals and surgery centers.",
+     "url": "https://www.trefis.com/articles/613275/can-isrg-stock-defend-its-131b-valuation/2026-08-27"
+    }
+   ]
   }
  }
 }
