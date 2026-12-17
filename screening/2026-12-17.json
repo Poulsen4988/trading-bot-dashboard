@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-17",
+  "screened_at": "2026-12-17T07:39:00Z",
+  "price_data_date": "2026-12-16",
+  "universe_size": 25,
+  "indicator_method": "yfinance_historical",
+  "selected": [
+    {
+      "priority": 1,
+      "symbol": "NDA-DK.CO",
+      "name": "Nordea Bank",
+      "score": 71.0,
+      "price": 113.85,
+      "pct_1d": -1.64,
+      "pct_5d": -6.57,
+      "pct_20d": -8.63,
+      "volume_ratio": 1.65,
+      "rsi_proxy": 32.4,
+      "stoch_proxy": 2.2,
+      "bb_position": -15.0,
+      "sma50_vs_price": -6.01,
+      "sma200_vs_price": -7.43,
+      "macd_line": -1.6884,
+      "atr": 2.0107,
+      "momentum_divergence": 2.06,
+      "pe_forward": 11.25,
+      "pct_from_52w_high": -15.88,
+      "pct_from_52w_low": 7.56,
+      "sector": "Financial Services",
+      "earnings_growth": -0.028,
+      "revenue_growth": -0.014,
+      "div_yield": 8.39,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "VOLUME ELEVATED: 1.65x avg \u2014 above-normal interest",
+        "NEAR 52W LOW: +7.6% above annual support \u2014 critical level",
+        "MOMENTUM: -6.6% in 5 days \u2014 continued SELLING pressure",
+        "STOCHASTIC OVERSOLD: Stoch proxy 2 \u2014 price near annual support floor (RSI proxy 32)",
+        "HIGH YIELD: 8.39% dividend provides downside cushion"
+      ],
+      "screening_rationale": "NDA-DK.CO: volume running at 1.6x the daily average signals institutional-scale activity; a 6.6% five-day selloff (20d: -8.6%) reveals strong directional pressure; price sits just +7.6% above the 52-week low (105.85) \u2014 a key decision zone; RSI proxy (32) and stochastic (2) in oversold territory support a bounce thesis; price is -6.0% vs SMA50."
+    },
+    {
+      "priority": 2,
+      "symbol": "DANSKE.CO",
+      "name": "Danske Bank",
+      "score": 59.0,
+      "price": 343.9,
+      "pct_1d": -2.13,
+      "pct_5d": -7.95,
+      "pct_20d": -5.47,
+      "volume_ratio": 1.99,
+      "rsi_proxy": 34.7,
+      "stoch_proxy": 1.6,
+      "bb_position": -13.7,
+      "sma50_vs_price": -4.2,
+      "sma200_vs_price": -1.02,
+      "macd_line": -1.2688,
+      "atr": 6.6357,
+      "momentum_divergence": -2.48,
+      "pe_forward": 10.2892475,
+      "pct_from_52w_high": -10.37,
+      "pct_from_52w_low": 16.97,
+      "sector": "Financial Services",
+      "earnings_growth": 0.179,
+      "revenue_growth": 0.09,
+      "div_yield": 4.82,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "VOLUME ELEVATED: 1.99x avg \u2014 above-normal interest",
+        "MOMENTUM: -8.0% in 5 days \u2014 continued SELLING pressure",
+        "STOCHASTIC OVERSOLD: Stoch proxy 2 \u2014 price near annual support floor (RSI proxy 35)",
+        "MODEST DISCOUNT: Fwd PE 10.3x vs sector norm 12x",
+        "EARNINGS GROWTH: +18% YoY"
+      ],
+      "screening_rationale": "DANSKE.CO: volume running at 2.0x the daily average signals institutional-scale activity; a 8.0% five-day selloff (20d: -5.5%) reveals strong directional pressure; RSI proxy (35) and stochastic (2) in oversold territory support a bounce thesis; price is -4.2% vs SMA50."
+    },
+    {
+      "priority": 3,
+      "symbol": "FLS.CO",
+      "name": "FLSmidth",
+      "score": 58.2,
+      "price": 462.4,
+      "pct_1d": -0.26,
+      "pct_5d": -6.43,
+      "pct_20d": -4.66,
+      "volume_ratio": 0.9,
+      "rsi_proxy": 47.0,
+      "stoch_proxy": 11.2,
+      "bb_position": 15.8,
+      "sma50_vs_price": -13.51,
+      "sma200_vs_price": -10.81,
+      "macd_line": -15.2897,
+      "atr": 13.1286,
+      "momentum_divergence": -1.77,
+      "pe_forward": 13.700359,
+      "pct_from_52w_high": -25.36,
+      "pct_from_52w_low": 8.8,
+      "sector": "Industrials",
+      "earnings_growth": 0.043,
+      "revenue_growth": 0.1,
+      "div_yield": 0.86,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "NEAR 52W LOW: +8.8% above annual support \u2014 critical level",
+        "MOMENTUM: -6.4% in 5 days \u2014 continued SELLING pressure",
+        "STOCHASTIC OVERSOLD: Stoch proxy 11 \u2014 price near annual support floor (RSI proxy 47)",
+        "MODEST DISCOUNT: Fwd PE 13.7x vs sector norm 18x"
+      ],
+      "screening_rationale": "FLS.CO: a 6.4% five-day selloff (20d: -4.7%) reveals strong directional pressure; price sits just +8.8% above the 52-week low (425.0) \u2014 a key decision zone; forward PE 13.7x represents a 24% discount to Industrials sector norm (18x); price is -13.5% vs SMA50."
+    },
+    {
+      "priority": 4,
+      "symbol": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "score": 56.0,
+      "price": 278.0,
+      "pct_1d": 1.33,
+      "pct_5d": -2.51,
+      "pct_20d": 2.41,
+      "volume_ratio": 1.23,
+      "rsi_proxy": 50.9,
+      "stoch_proxy": 24.2,
+      "bb_position": 46.6,
+      "sma50_vs_price": 2.57,
+      "sma200_vs_price": 0.59,
+      "macd_line": 2.4006,
+      "atr": 6.7821,
+      "momentum_divergence": -4.92,
+      "pe_forward": 12.221043,
+      "pct_from_52w_high": -32.19,
+      "pct_from_52w_low": 23.97,
+      "sector": "Healthcare",
+      "earnings_growth": -0.158,
+      "revenue_growth": 0.056,
+      "div_yield": 4.26,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "VOLUME NORMAL-HIGH: 1.23x avg",
+        "SIGNIFICANT DRAWDOWN: -32.2% from 52w high",
+        "MOMENTUM: -2.5% in 5 days",
+        "STOCHASTIC LOW: Stoch proxy 24 \u2014 lower range of annual band; RSI proxy 51 (momentum not yet oversold)",
+        "DEEP VALUE: Fwd PE 12.2x vs sector norm 25x \u2014 51% discount"
+      ],
+      "screening_rationale": "NOVO-B.CO: forward PE 12.2x represents a 51% discount to Healthcare sector norm (25x); price is +2.6% vs SMA50."
+    },
+    {
+      "priority": 5,
+      "symbol": "VWS.CO",
+      "name": "Vestas Wind Systems",
+      "score": 49.0,
+      "price": 164.45,
+      "pct_1d": 5.01,
+      "pct_5d": 7.62,
+      "pct_20d": -9.62,
+      "volume_ratio": 1.28,
+      "rsi_proxy": 48.2,
+      "stoch_proxy": 40.8,
+      "bb_position": 44.1,
+      "sma50_vs_price": -9.67,
+      "sma200_vs_price": -11.29,
+      "macd_line": -7.8972,
+      "atr": 9.8679,
+      "momentum_divergence": 17.24,
+      "pe_forward": 13.412465,
+      "pct_from_52w_high": -25.32,
+      "pct_from_52w_low": 10.93,
+      "sector": "Industrials",
+      "earnings_growth": 0.1,
+      "revenue_growth": 0.063,
+      "div_yield": 0.47,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "VOLUME NORMAL-HIGH: 1.28x avg",
+        "MOMENTUM: +7.6% in 5 days \u2014 continued BUYING pressure",
+        "MOMENTUM DIVERGENCE: 5d/20d gap +17.2pp \u2014 strong trend change signal",
+        "UNDERVALUED: Fwd PE 13.4x vs sector norm 18x \u2014 25% discount",
+        "EARNINGS GROWTH: +10% YoY"
+      ],
+      "screening_rationale": "VWS.CO: a 7.6% five-day rally (20d: -9.6%) reveals strong directional pressure; forward PE 13.4x represents a 25% discount to Industrials sector norm (18x); price is -9.7% vs SMA50."
+    }
+  ],
+  "all_scores": [
+    {
+      "symbol": "NDA-DK.CO",
+      "name": "Nordea Bank",
+      "score": 71.0
+    },
+    {
+      "symbol": "DANSKE.CO",
+      "name": "Danske Bank",
+      "score": 59.0
+    },
+    {
+      "symbol": "FLS.CO",
+      "name": "FLSmidth",
+      "score": 58.2
+    },
+    {
+      "symbol": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "score": 56.0
+    },
+    {
+      "symbol": "VWS.CO",
+      "name": "Vestas Wind Systems",
+      "score": 49.0
+    },
+    {
+      "symbol": "ROCK-B.CO",
+      "name": "Rockwool B",
+      "score": 49.0
+    },
+    {
+      "symbol": "COLO-B.CO",
+      "name": "Coloplast B",
+      "score": 48.5
+    },
+    {
+      "symbol": "NSIS-B.CO",
+      "name": "Novonesis B",
+      "score": 44.0
+    },
+    {
+      "symbol": "DSV.CO",
+      "name": "DSV",
+      "score": 42.5
+    },
+    {
+      "symbol": "GN.CO",
+      "name": "GN Store Nord",
+      "score": 40.9
+    },
+    {
+      "symbol": "ORSTED.CO",
+      "name": "\u00d8rsted",
+      "score": 40.0
+    },
+    {
+      "symbol": "MAERSK-B.CO",
+      "name": "A.P. M\u00f8ller-M\u00e6rsk B",
+      "score": 39.2
+    },
+    {
+      "symbol": "JYSK.CO",
+      "name": "Jyske Bank",
+      "score": 38.8
+    },
+    {
+      "symbol": "ALSYDB.CO",
+      "name": "Sydbank",
+      "score": 37.3
+    },
+    {
+      "symbol": "MAERSK-A.CO",
+      "name": "A.P. M\u00f8ller-M\u00e6rsk A",
+      "score": 37.0
+    },
+    {
+      "symbol": "GMAB.CO",
+      "name": "Genmab",
+      "score": 35.9
+    },
+    {
+      "symbol": "ISS.CO",
+      "name": "ISS",
+      "score": 33.9
+    },
+    {
+      "symbol": "DEMANT.CO",
+      "name": "Demant",
+      "score": 33.6
+    },
+    {
+      "symbol": "CARL-B.CO",
+      "name": "Carlsberg B",
+      "score": 33.0
+    },
+    {
+      "symbol": "NNIT.CO",
+      "name": "NNIT",
+      "score": 30.0
+    },
+    {
+      "symbol": "TRYG.CO",
+      "name": "Tryg",
+      "score": 28.9
+    },
+    {
+      "symbol": "BAVA.CO",
+      "name": "Bavarian Nordic",
+      "score": 28.9
+    },
+    {
+      "symbol": "AMBU-B.CO",
+      "name": "Ambu B",
+      "score": 25.4
+    },
+    {
+      "symbol": "RBREW.CO",
+      "name": "Royal Unibrew",
+      "score": 19.6
+    },
+    {
+      "symbol": "PNDORA.CO",
+      "name": "Pandora",
+      "score": 5.3
+    }
+  ]
+}
