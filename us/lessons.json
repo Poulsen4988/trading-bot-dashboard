@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-17",
   "stats": {
-    "closed_trades": 32,
-    "wins": 16,
-    "losses": 16,
-    "win_rate_pct": 50.0,
-    "avg_win_pct": 16.51,
-    "avg_loss_pct": -6.07,
-    "avg_pnl_pct": 5.22,
-    "avg_holding_days": 35.8,
-    "total_realized_usd": 2358.25,
+    "closed_trades": 35,
+    "wins": 17,
+    "losses": 18,
+    "win_rate_pct": 48.6,
+    "avg_win_pct": 16.06,
+    "avg_loss_pct": -5.84,
+    "avg_pnl_pct": 4.8,
+    "avg_holding_days": 38.5,
+    "total_realized_usd": 2526.45,
     "target_hits": 7,
-    "stop_hits": 10,
+    "stop_hits": 11,
     "thesis_verdicts": {
-      "FAILED": 16,
-      "PARTIAL": 9,
+      "FAILED": 18,
+      "PARTIAL": 10,
       "HELD": 7
     },
     "by_sector": {
@@ -44,14 +44,24 @@
         "avg_pnl_pct": 9.55
       },
       "Industrials": {
-        "n": 3,
+        "n": 4,
         "wins": 1,
-        "avg_pnl_pct": -3.35
+        "avg_pnl_pct": -4.17
       },
       "Consumer Discretionary": {
         "n": 5,
         "wins": 0,
         "avg_pnl_pct": -4.94
+      },
+      "Health Care": {
+        "n": 1,
+        "wins": 1,
+        "avg_pnl_pct": 8.9
+      },
+      "Utilities": {
+        "n": 1,
+        "wins": 0,
+        "avg_pnl_pct": -1.35
       }
     }
   },
@@ -823,6 +833,78 @@
       "stop_hit": false,
       "thesis_verdict": "PARTIAL",
       "lesson": "ZBRA: +0.2% over 14 days — assumption PARTIAL. Expected +12.6%. Plan horizon: 1-3 måneder."
+    },
+    {
+      "trade_key": "id:607",
+      "date": "2026-12-17",
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Health Care",
+      "buy_date": "2026-07-24",
+      "holding_days": 146,
+      "shares": 20,
+      "buy_price": 477.36,
+      "sell_price": 519.85,
+      "realized_pnl_usd": 849.8,
+      "realized_pnl_pct": 8.9,
+      "expected_return_pct": 14.2,
+      "price_target": 545.0,
+      "stop_loss": 448.95,
+      "timeframe": "3-6 måneder",
+      "term": "medium",
+      "thesis": "Dybt oversolgt (RSI 19) i en teknisk intakt opadgående trend (over både 50- og 200-dages SMA), med et forfølgende Crinetics-opkøb som eneste byder der signalerer offensiv pipeline-udvidelse. Moderat positionsstørrelse (under fuld ATR-anbefaling) for at bevare kontantbuffer efter dagens ORCL-salg.",
+      "target_hit": false,
+      "stop_hit": false,
+      "thesis_verdict": "PARTIAL",
+      "lesson": "VRTX: +8.9% over 146 days — assumption PARTIAL. Expected +14.2%. Plan horizon: 3-6 måneder."
+    },
+    {
+      "trade_key": "id:608",
+      "date": "2026-12-17",
+      "symbol": "PNR",
+      "name": "Pentair",
+      "sector": "Industrials",
+      "buy_date": "2026-11-24",
+      "holding_days": 23,
+      "shares": 120,
+      "buy_price": 69.94,
+      "sell_price": 65.32,
+      "realized_pnl_usd": -554.4,
+      "realized_pnl_pct": -6.61,
+      "expected_return_pct": 10.8,
+      "price_target": 77.5,
+      "stop_loss": 65.75,
+      "timeframe": "1-3 måneder",
+      "term": "medium",
+      "thesis": "Lavvolatil recovery i kvalitets-industri (vandteknologi) presser mod SMA200; et brud over ~72,8 bekræfter trendskifte og åbner for fortsættelse mod 77-78.",
+      "target_hit": false,
+      "stop_hit": true,
+      "thesis_verdict": "FAILED",
+      "lesson": "PNR: -6.6% over 23 days — assumption FAILED. Expected +10.8%. Plan horizon: 1-3 måneder. Exited at/below stop-loss."
+    },
+    {
+      "trade_key": "id:609",
+      "date": "2026-12-17",
+      "symbol": "SRE",
+      "name": "Sempra",
+      "sector": "Utilities",
+      "buy_date": "2026-11-12",
+      "holding_days": 35,
+      "shares": 120,
+      "buy_price": 78.38,
+      "sell_price": 77.32,
+      "realized_pnl_usd": -127.2,
+      "realized_pnl_pct": -1.35,
+      "expected_return_pct": 12.27,
+      "price_target": 88.0,
+      "stop_loss": 74.92,
+      "timeframe": "3-6 måneder",
+      "term": "medium",
+      "thesis": "Mean-reversion i oversolgt, lavvolatil reguleret forsyning tilbage mod SMA200 (~88), understøttet af defensiv rotation og reguleret indtjening.",
+      "target_hit": false,
+      "stop_hit": false,
+      "thesis_verdict": "FAILED",
+      "lesson": "SRE: -1.4% over 35 days — assumption FAILED. Expected +12.3%. Plan horizon: 3-6 måneder."
     }
   ]
 }
