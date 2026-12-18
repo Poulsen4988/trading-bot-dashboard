@@ -1,41 +1,15 @@
 {
   "portfolio": {
     "initial_cash": 100000,
-    "cash": 19218.12,
+    "cash": 19506.27,
     "currency": "USD",
     "positions": [
-      {
-        "symbol": "MCK",
-        "name": "McKesson Corporation",
-        "shares": 15,
-        "purchase_price": 1082.59,
-        "current_price": 1043.31,
-        "purchase_date": "2026-11-11",
-        "investment_plan": {
-          "term": "medium",
-          "basis": [
-            "technical",
-            "fundamental"
-          ],
-          "thesis": "Defensiv trend-følge i sundhedsdistribution.",
-          "price_target": 1180,
-          "stop_loss": 1026.28,
-          "expected_return_pct": 13.1,
-          "timeframe": "3-6 måneder",
-          "exit_conditions": "Sælg ved stop-brud (1026,28) eller lukning under SMA50; tag gevinst nær 1180."
-        },
-        "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "Dagens verdict BULL; +17,6% over SMA200, MACD positiv. Pullback til nedre BB (stoch 4,9) men over stop 1026,28 — thesis intakt.",
-          "confidence": 62
-        }
-      },
       {
         "symbol": "ZBH",
         "name": "Zimmer Biomet",
         "shares": 80,
         "purchase_price": 107.32,
-        "current_price": 104.67,
+        "current_price": 104.14,
         "purchase_date": "2026-11-11",
         "investment_plan": {
           "term": "medium",
@@ -43,16 +17,16 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Defensiv rotation ind i medtech.",
+          "thesis": "Defensiv ortopædi i stabil optrend.",
           "price_target": 120,
           "stop_loss": 99.9,
-          "expected_return_pct": 14.6,
+          "expected_return_pct": 15.2,
           "timeframe": "3-6 måneder",
-          "exit_conditions": "Sælg ved stop-brud (99,90) eller lukning under SMA50; tag gevinst nær 120."
+          "exit_conditions": "Sælg ved stop-brud (99,90) eller lukning under SMA50 ($101.8); tag gevinst nær 120."
         },
         "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "Optrend intakt (+12% over SMA200, over SMA50); kun normal pullback. Hold.",
+          "date": "2026-12-18",
+          "reasoning": "Over SMA50 ($101.8) og 11% over SMA200; ingen exit-betingelse udløst. Lavt momentum (RSI 32.7), men stop 99,90 definerer risikoen.",
           "confidence": 55
         }
       },
@@ -61,7 +35,7 @@
         "name": "Leidos",
         "shares": 110,
         "purchase_price": 128.25,
-        "current_price": 134.86,
+        "current_price": 134.74,
         "purchase_date": "2026-11-19",
         "investment_plan": {
           "term": "medium",
@@ -69,17 +43,17 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Fundamentalt stærk statslig IT/forsvars-leverandør.",
+          "thesis": "Forsvars-/IT-kontraktør med stabil vækst.",
           "price_target": 141,
           "stop_loss": 117.19,
           "expected_return_pct": 4.6,
-          "timeframe": "3-6 måneder",
-          "exit_conditions": "Sælg ved stop-brud (117,19) eller budgetstop/kontrakt-tab; tag gevinst nær 141."
+          "timeframe": "1-3 måneder",
+          "exit_conditions": "Sælg ved stop-brud (117,19) eller budgetstop/kontrakt-tab; tag gevinst nær 141; overvej trim ved lukning under SMA200 ($132)."
         },
         "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "BULL; rekordomsætning, hævet guidance, over SMA50/200. Bedste relative momentum blandt beholdninger.",
-          "confidence": 65
+          "date": "2026-12-18",
+          "reasoning": "+5% i gevinst, over SMA50/SMA200 med rekordomsætning og hævet guidance; momentum afkølet efter -5.7% på 5 dage, men thesis intakt.",
+          "confidence": 62
         }
       },
       {
@@ -87,7 +61,7 @@
         "name": "Idexx Laboratories",
         "shares": 10,
         "purchase_price": 687.02,
-        "current_price": 690.55,
+        "current_price": 706.9,
         "purchase_date": "2026-11-24",
         "investment_plan": {
           "term": "medium",
@@ -95,17 +69,17 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Trend-følge i kvalitets-diagnostik.",
+          "thesis": "Kvalitets-compounder i dyresundhed i sund optrend.",
           "price_target": 760,
           "stop_loss": 639.71,
-          "expected_return_pct": 10.1,
+          "expected_return_pct": 7.5,
           "timeframe": "3-6 måneder",
           "exit_conditions": "Sælg ved stop-brud (639,71); tag gevinst nær 760."
         },
         "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "BULL; +19% over SMA200, MACD positiv, rutinemæssig pullback nær nedre BB. Hold.",
-          "confidence": 62
+          "date": "2026-12-18",
+          "reasoning": "Dagens verdict BULL 7: 22% over SMA200, 9% over SMA50, MACD positiv, -3.7% fra top. Thesis fuldt intakt.",
+          "confidence": 70
         }
       },
       {
@@ -113,25 +87,25 @@
         "name": "Philip Morris International",
         "shares": 70,
         "purchase_price": 183.95,
-        "current_price": 180.5,
+        "current_price": 178.92,
         "purchase_date": "2026-11-25",
         "investment_plan": {
-          "term": "short",
+          "term": "medium",
           "basis": [
             "technical",
             "fundamental"
           ],
-          "thesis": "Mean-reversion i defensiv kvalitetsaktie.",
+          "thesis": "Defensiv kvalitet med vækst i røgfri produkter.",
           "price_target": 200,
           "stop_loss": 176,
-          "expected_return_pct": 10.8,
-          "timeframe": "1-3 måneder",
+          "expected_return_pct": 11.8,
+          "timeframe": "3-6 måneder",
           "exit_conditions": "Sælg ved stop-brud (176); tag gevinst nær 200."
         },
         "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "Over stop 176 og tæt på SMA200; svagt momentum men thesis ikke brudt. Hold med stram stop.",
-          "confidence": 50
+          "date": "2026-12-18",
+          "reasoning": "Under SMA50 og nær SMA200 ($181.7), men stop 176 er ikke brudt; defensiv udbytteaktie med ZYN/IQOS-vækst. Hold med stramt stop.",
+          "confidence": 52
         }
       },
       {
@@ -139,7 +113,7 @@
         "name": "Visa Inc.",
         "shares": 32,
         "purchase_price": 424.39,
-        "current_price": 417.06,
+        "current_price": 423.64,
         "purchase_date": "2026-11-27",
         "investment_plan": {
           "term": "medium",
@@ -147,17 +121,17 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Trend-følge i kvalitets-betalingsnetværk.",
+          "thesis": "Betalingsnetværk-compounder i optrend.",
           "price_target": 467,
           "stop_loss": 405,
-          "expected_return_pct": 12.0,
+          "expected_return_pct": 10.2,
           "timeframe": "3-6 måneder",
           "exit_conditions": "Sælg ved stop-brud (405) eller negativ interchange-nyhed; tag gevinst nær 467."
         },
         "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "BULL; +17% over SMA200, holder SMA50-support. Thesis intakt.",
-          "confidence": 62
+          "date": "2026-12-18",
+          "reasoning": "Dagens verdict BULL 7: 18% over SMA200, over SMA50, robust optrend nær top. Thesis intakt.",
+          "confidence": 70
         }
       },
       {
@@ -165,7 +139,7 @@
         "name": "Wabtec",
         "shares": 40,
         "purchase_price": 276.23,
-        "current_price": 276.23,
+        "current_price": 282.92,
         "purchase_date": "2026-12-17",
         "investment_plan": {
           "term": "medium",
@@ -173,21 +147,47 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Kvalitets-industri med stærk fundamental momentum; pullback til SMA200 giver indgang før optrenden genoptages.",
+          "thesis": "Kvalitets-industrial med flerårig ordrebog.",
           "price_target": 310,
           "stop_loss": 259.6,
-          "expected_return_pct": 12.2,
+          "expected_return_pct": 9.6,
           "timeframe": "3-6 måneder",
-          "exit_conditions": "Sælg ved stop-brud (259,60 ≈ 2x ATR) eller lukning tydeligt under SMA200; tag gevinst nær 310."
+          "exit_conditions": "Sælg ved stop-brud (259,60) eller lukning tydeligt under SMA200; tag gevinst nær 310."
         },
         "last_review": {
-          "date": "2026-12-17",
-          "reasoning": "Scout med bedste fundamentale momentum (rekord Q2, omsætning +17,5%, hævet guidance) i pullback til SMA200-support. Halv ATR-størrelse (40 af 92) pga. risk-off-marked og industri-eksponering (~25% efter køb).",
-          "confidence": 62
+          "date": "2026-12-18",
+          "reasoning": "Købt i går; over SMA200 med stærk ordrebog, mild konsolidering under SMA50. Ingen exit-betingelse udløst.",
+          "confidence": 60
+        }
+      },
+      {
+        "symbol": "JNJ",
+        "name": "Johnson & Johnson",
+        "shares": 60,
+        "purchase_price": 252.92,
+        "current_price": 252.92,
+        "purchase_date": "2026-12-18",
+        "investment_plan": {
+          "term": "medium",
+          "basis": [
+            "technical",
+            "fundamental"
+          ],
+          "thesis": "Mean-reversion i defensiv kvalitets-optrend: oversolgt ved SMA200-støtte, rebound mod SMA50 og senere ny top.",
+          "price_target": 278,
+          "stop_loss": 241,
+          "expected_return_pct": 9.9,
+          "timeframe": "2-4 måneder",
+          "exit_conditions": "Sælg ved stop-brud (241 ≈ 2x ATR) eller lukning tydeligt under SMA200; delgevinst ved SMA50 ($266), fuld gevinst nær 278."
+        },
+        "last_review": {
+          "date": "2026-12-18",
+          "reasoning": "Scout-kandidat (BULL 6): defensiv AAA-kvalitet i oversolgt pullback (RSI 20.7, ved nedre bånd) lige over SMA200 ($250.5) — klart defineret risiko med stop under SMA200. Størrelse reduceret fra ATR-forslag (130) til 60 stk (~15%) for at holde Health Care-eksponering ~30% efter MCK-salg.",
+          "confidence": 64
         }
       }
     ],
-    "last_updated": "2026-12-17 15:01 UTC"
+    "last_updated": "2026-12-18 22:47 UTC"
   },
   "history": [
     {
@@ -525,137 +525,13 @@
     {
       "date": "2026-12-17",
       "portfolio_value": 102011.59
+    },
+    {
+      "date": "2026-12-18",
+      "portfolio_value": 102300.75
     }
   ],
   "trades": [
-    {
-      "date": "2026-07-21",
-      "action": "HOLD",
-      "symbol": "TDG",
-      "name": "TransDigm Group",
-      "shares": null,
-      "price": 1205.49,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 5,
-        "summary": "Makro-/oliedrevet (ikke selskabsspecifik) industriselloff-tese uændret; Morgan Stanleys aerospace-opbakning og oversolgt RSI 23.7 understøtter hold, men Co-COO'ens 46%-stakenedsalg er et mindre advarselssignal at holde øje med frem mod Q3-r"
-      },
-      "id": 17,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-21",
-      "action": "HOLD",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "shares": null,
-      "price": 207.96,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 6,
-        "summary": "Bred semis-rally i dag (Intel, KLA, Lam, Micron m.fl.) bekræfter den sektordrevne (ikke MRVL-specifikke) oversolgt-bounce-tese; stadig 58.8% over SMA200 på langt sigt — tesen styrkes af dagens bevægelse, hold."
-      },
-      "id": 18,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-21",
-      "action": "BUY",
-      "symbol": "MMM",
-      "name": "3M Company",
-      "shares": 90,
-      "price": 170.76,
-      "value": 15368.4,
-      "reasoning": {
-        "verdict": "BUY",
-        "confidence": 6,
-        "summary": "Ægte beat-and-raise (5.4% organisk vækst, opjusteret EPS-guidance) bekræfter frisk teknisk vending over SMA50/200 — positionsstørrelse skåret til ca. 55% af ATR-forslaget (162→90 stk) pga. overkøbt RSI 63.9/BB 113% efter det kraftige enkelt"
-      },
-      "id": 19,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-23",
-      "action": "HOLD",
-      "symbol": "NUE",
-      "name": "Nucor",
-      "shares": null,
-      "price": 241.15,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 6,
-        "summary": "RSI 72.8/stoch 89.2 er stærkt overkøbt efter opturen, men frisk Section 301-tarif på brasiliansk stål styrker prisunderstøttelsen og stop ($222.14) er langt fra udløst — ingen fundamentalt brud, behold uændret."
-      },
-      "id": 20,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-23",
-      "action": "HOLD",
-      "symbol": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "shares": null,
-      "price": 90.42,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 6,
-        "summary": "Ægte Q2-beat med rekordomsætning og AI-initiativer bekræfter tesen; teknikken er intakt over både SMA50/200 trods en generelt svag eftermiddag for finanssektoren. Stop ($84) sikrer allerede gevinsten og er uberørt."
-      },
-      "id": 21,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-23",
-      "action": "HOLD",
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "shares": null,
-      "price": 120.04,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 5,
-        "summary": "Pentagon-aftalen (~$7 mia.) og hævet fair-value-estimat er reelt positive, men aktien er i et stærkt nedtrend (-30%/-36% under SMA50/200) drevet af sektorbred bekymring om AI-capex-gæld. Stop ($116.78) uberørt, og de konkrete exit-betingels"
-      },
-      "id": 22,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-23",
-      "action": "HOLD",
-      "symbol": "TDG",
-      "name": "TransDigm Group",
-      "shares": null,
-      "price": 1213.83,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 5,
-        "summary": "RSI 17.6 er det mest oversolgte niveau i hele analysesættet, og Morgan Stanley forbliver konstruktiv på aerospace/defense — men insider-salget (co-COO, -46% i beholdning) og det endnu urapporterede Q3-regnskab tilføjer begivenhedsrisiko. St"
-      },
-      "id": 23,
-      "is_new": false
-    },
-    {
-      "date": "2026-07-23",
-      "action": "HOLD",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "shares": null,
-      "price": 209.32,
-      "value": null,
-      "reasoning": {
-        "verdict": "HOLD",
-        "confidence": 5,
-        "summary": "5-dages momentum er vendt kraftigt positivt (+11.2%) og divergerer fra det svage 20-dages tab, men Motley Fools fremhævelse af det voksende omsætningsgab til Nvidia holder det langsigtede konkurrencebillede usikkert. Stop ($162.53) langt fr"
-      },
-      "id": 24,
-      "is_new": false
-    },
     {
       "date": "2026-07-23",
       "action": "HOLD",
@@ -10266,6 +10142,138 @@
         "summary": "Scout med bedste fundamentale momentum (rekord Q2, omsætning +17,5%, hævet guidance) i pullback til SMA200-support. Halv ATR-størrelse (40 af 92) pga. risk-off-marked og industri-eksponering (~25% efter køb)."
       },
       "id": 616,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "SELL",
+      "symbol": "MCK",
+      "name": "McKesson Corporation",
+      "shares": 15,
+      "price": 1030.89,
+      "value": 15463.35,
+      "reasoning": {
+        "verdict": "SELL",
+        "confidence": 68,
+        "summary": "Planens exit-betingelse er opfyldt: kurs under SMA50 ($1037), -4,7% på 5 dage og kun 0,45% over stop (1026,28). Dagens verdict er kun NEUTRAL 6. Disciplineret exit nu frem for at vente på stop-brud; frigør kapital og sænker Health Care-konc"
+      },
+      "cost_basis_usd": 16238.85,
+      "realized_pnl_usd": -775.5,
+      "realized_pnl_pct": -4.78,
+      "holding_days": 37,
+      "id": 617,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "HOLD",
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet",
+      "shares": null,
+      "price": 104.14,
+      "value": null,
+      "reasoning": {
+        "verdict": "HOLD",
+        "confidence": 55,
+        "summary": "Over SMA50 ($101.8) og 11% over SMA200; ingen exit-betingelse udløst. Lavt momentum (RSI 32.7), men stop 99,90 definerer risikoen."
+      },
+      "id": 618,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "HOLD",
+      "symbol": "LDOS",
+      "name": "Leidos",
+      "shares": null,
+      "price": 134.74,
+      "value": null,
+      "reasoning": {
+        "verdict": "HOLD",
+        "confidence": 62,
+        "summary": "+5% i gevinst, over SMA50/SMA200 med rekordomsætning og hævet guidance; momentum afkølet efter -5.7% på 5 dage, men thesis intakt."
+      },
+      "id": 619,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "HOLD",
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "shares": null,
+      "price": 706.9,
+      "value": null,
+      "reasoning": {
+        "verdict": "HOLD",
+        "confidence": 70,
+        "summary": "Dagens verdict BULL 7: 22% over SMA200, 9% over SMA50, MACD positiv, -3.7% fra top. Thesis fuldt intakt."
+      },
+      "id": 620,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "HOLD",
+      "symbol": "PM",
+      "name": "Philip Morris International",
+      "shares": null,
+      "price": 178.92,
+      "value": null,
+      "reasoning": {
+        "verdict": "HOLD",
+        "confidence": 52,
+        "summary": "Under SMA50 og nær SMA200 ($181.7), men stop 176 er ikke brudt; defensiv udbytteaktie med ZYN/IQOS-vækst. Hold med stramt stop."
+      },
+      "id": 621,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "HOLD",
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "shares": null,
+      "price": 423.64,
+      "value": null,
+      "reasoning": {
+        "verdict": "HOLD",
+        "confidence": 70,
+        "summary": "Dagens verdict BULL 7: 18% over SMA200, over SMA50, robust optrend nær top. Thesis intakt."
+      },
+      "id": 622,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "HOLD",
+      "symbol": "WAB",
+      "name": "Wabtec",
+      "shares": null,
+      "price": 282.92,
+      "value": null,
+      "reasoning": {
+        "verdict": "HOLD",
+        "confidence": 60,
+        "summary": "Købt i går; over SMA200 med stærk ordrebog, mild konsolidering under SMA50. Ingen exit-betingelse udløst."
+      },
+      "id": 623,
+      "is_new": false
+    },
+    {
+      "date": "2026-12-18",
+      "action": "BUY",
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "shares": 60,
+      "price": 252.92,
+      "value": 15175.2,
+      "reasoning": {
+        "verdict": "BUY",
+        "confidence": 64,
+        "summary": "Scout-kandidat (BULL 6): defensiv AAA-kvalitet i oversolgt pullback (RSI 20.7, ved nedre bånd) lige over SMA200 ($250.5) — klart defineret risiko med stop under SMA200. Størrelse reduceret fra ATR-forslag (130) til 60 stk (~15%) for at hold"
+      },
+      "id": 624,
       "is_new": true
     }
   ],
@@ -14994,5 +15002,5 @@
     "Consumer Staples": 15.3,
     "Financials": 16.1
   },
-  "last_executed_decisions": "2026-12-17"
+  "last_executed_decisions": "2026-12-18"
 }
