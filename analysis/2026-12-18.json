@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-18",
+  "stocks": {
+    "ROCK-B.CO": {
+      "tier": "deep",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Kraftigt oversolgt: -18,8% på 20 dage, Stoch 14 og kun 1,7% over 52-ugers lav — klassisk mean-reversion-set-up",
+        "Fwd P/E 12,6 og 2,4% udbytte er historisk billigt for Rockwool; insidertransaktion 16/12 kan signalere ledelsens tillid",
+        "Bollinger-position 31 og RSI 42 giver plads til rebound mod SMA50 (191,8) ≈ +13%"
+      ],
+      "bear": [
+        "Margin-nedjustering 25/11 pga. højere energiomkostninger — indtjening -33% YoY, og estimaterne kan falde yderligere",
+        "Under både SMA50 og SMA200 med negativ MACD — faldende kniv uden bekræftet bund; -3,2% i går på 1,6x volumen"
+      ],
+      "summary": "Højeste screener-score (66) drevet af oversold-signaler og lav værdiansættelse, men tendensen er klart negativ efter profit warning om energiomkostninger. +10% kræver stabilisering i energipriser og at kursen genvinder ~185; indtil teknisk vending bekræftes er risiko/afkast balanceret.",
+      "key_risk": "Yderligere estimatnedjusteringer pga. energiomkostninger og svag europæisk byggeaktivitet kan sende aktien under 52-ugers lav."
+    },
+    "GN.CO": {
+      "tier": "deep",
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Stærk momentum: +16% på 20 dage, over SMA50 (+16%) og SMA200 (+35%) med positiv MACD",
+        "Nyt aktietilbagekøb igangsat 1/12 giver løbende købspres",
+        "Q3: produktlanceringer driver organisk vækst og marginudvidelse; Demant-opjustering 17/12 er positiv sektorsmitte for høreapparater"
+      ],
+      "bear": [
+        "RSI 79 og BB-position 89 — overkøbt, risiko for tilbagetrækning",
+        "Fwd P/E 30,6 er højt givet kun 2% organisk vækst"
+      ],
+      "summary": "Teknisk stærk trend nær 52-ugers high, understøttet af tilbagekøb og positiv sektor-news fra Demant. Kortsigtet overkøbt, så bedste indgang er ved et pullback mod ~130.",
+      "key_risk": "Overkøbt niveau (RSI 79) kombineret med høj værdiansættelse gør aktien sårbar over for profit-taking."
+    },
+    "DEMANT.CO": {
+      "tier": "deep",
+      "verdict": "BULL",
+      "confidence": 7,
+      "bull": [
+        "Opjusterede forventninger til 2026 (17/12, intern viden) — fundamental katalysator",
+        "Udbrud til nyt 52-ugers niveau: +8% på 5 dage, +14,7% på 20 dage, langt over SMA200 (+41%)",
+        "Kapitalmarkedsdag i november satte nye mål, som opjusteringen nu understøtter"
+      ],
+      "bear": [
+        "RSI 95 og pris over øvre Bollinger-bånd (102) — ekstremt overkøbt, kortsigtet pullback sandsynligt",
+        "Fwd P/E 22,6 prissætter allerede en del af opjusteringen"
+      ],
+      "summary": "Klar fundamental katalysator (opjustering) bekræftet af kraftig pris- og volumenreaktion. Trend og nyheder er stærke, men teknisk ekstremt strakt — +10% kræver at analytikerne løfter estimater markant; jagt ikke toppen.",
+      "key_risk": "Mean reversion efter ekstrem overkøbt tilstand (RSI 95) kan give 5–8% tilbagefald selv med intakt fundament."
+    },
+    "DANSKE.CO": {
+      "tier": "deep",
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Billig: Fwd P/E 10,6 vs sektor ~12 og indtjeningsvækst +18% YoY",
+        "Løbende ugentligt aktietilbagekøb støtter kursen; +2,1% i går kan være start på rebound",
+        "Oversolgt kortsigtet: Stoch 24, BB-position 13, stadig over SMA200"
+      ],
+      "bear": [
+        "-5,3% på 5 dage og under SMA50 med negativ MACD — salgspresset er ikke bekræftet vendt",
+        "Faldende renter/rentemarginal-pres er sektorrisiko for nordiske banker (også set i Nordea)"
+      ],
+      "summary": "Solid værdi-case med tilbagekøb og indtjeningsvækst; kortsigtet oversolgt tæt på SMA200-støtte. +10% kræver sektorrotation tilbage til banker og at SMA50 (~359) genvindes.",
+      "key_risk": "Fortsat sektor-salg i nordiske banker pga. renteforventninger kan bryde SMA200-støtten."
+    },
+    "RBREW.CO": {
+      "tier": "deep",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Fwd P/E 12,7 — ca. 25% rabat til Consumer Defensive-norm, indtjeningsvækst +11%",
+        "Q3 'Continued Profitable Growth' og igangværende tilbagekøb",
+        "Pris tæt på nedre Bollinger-bånd (BB 7) — potentielt rebound"
+      ],
+      "bear": [
+        "-4% i går på 2x volumen — institutionelt salg uden synlig nyhed i datasættet",
+        "27% under 52-ugers high; langsigtet trend svag"
+      ],
+      "summary": "Billig og fundamentalt stabil, men gårsdagens kraftige fald på dobbelt volumen uden forklarende nyhed er et advarselssignal. Afvent at salget aftager før positionering.",
+      "key_risk": "Ukendt årsag til det højvolumen-salg kan dække over negativ information (fx analytikernedgradering eller guidance-bekymring)."
+    },
+    "BAVA.CO": {
+      "tier": "deep",
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Positive toplinjeresultater 11/12 for ny produktionsproces til mpox-/koppevaccine — styrker kapacitet og marginer",
+        "Stabil optrend: over SMA50 (+4%) og SMA200 (+26%), positiv MACD, kun 3% fra 52-ugers high",
+        "Igangværende aktietilbagekøb og ny CFO udnævnt"
+      ],
+      "bear": [
+        "Indtjening -61% YoY — værdiansættelse (fwd P/E 19) hviler på fremtidige ordrer",
+        "Ordreflow fra regeringer er uforudsigeligt og klumpet"
+      ],
+      "summary": "Beholdning med intakt optrend og frisk positiv nyhed fra produktionsforsøget. +10% kræver nye regeringsordrer eller stærk 2027-guidance; trend og nyheder taler for at holde.",
+      "key_risk": "Skuffende 2027-guidance eller udeblevne vaccineordrer kan udløse skarp nedjustering."
+    },
+    "CARL-B.CO": {
+      "tier": "deep",
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Stabil optrend: over SMA50 og SMA200 (+13,5%), positiv MACD, 2% fra 52-ugers high",
+        "Defensiv profil med fwd P/E 14,5 og indtjeningsvækst +13%"
+      ],
+      "bear": [
+        "Russisk eksponering/beslaglæggelsesrisiko holder en rabat på aktien",
+        "Ingen ny katalysator før årsregnskab i februar; begrænset opside på kort sigt"
+      ],
+      "summary": "Rolig, defensiv beholdning i stabil optrend uden nye negative nyheder. +10% kræver stærke volumental i årsregnskabet eller multipelekspansion; holdbar position.",
+      "key_risk": "Svag ølvolumen i Europa/Asien eller valutamodvind i FY-regnskabet."
+    },
+    "NOVO-B.CO": {
+      "tier": "deep",
+      "verdict": "NEUTRAL",
+      "confidence": 6,
+      "bull": [
+        "Opjusteret helårsforventning i Q3 (justeret EBIT +27% CER) og FDA-godkendelse af 25 mg oral Ozempic (3/12)",
+        "Fwd P/E 12,4 er meget lavt for en global pharmaleder; aktietilbagekøb igangværende"
+      ],
+      "bear": [
+        "32% under 52-ugers high — markedet tvivler stadig på GLP-1-konkurrencepositionen og prispres i USA",
+        "Indtjening -16% YoY og -2,5% på 5 dage; ligger kun lige over SMA200"
+      ],
+      "summary": "Fundamentalt bedre nyhedsflow (opjustering, FDA-godkendelse) og billig værdiansættelse, men kursen sidder fast omkring SMA200 uden momentum. +10% kræver fx positive CagriSema/oral-data eller amerikansk prisafklaring.",
+      "key_risk": "Yderligere prispres på GLP-1 i USA og konkurrence fra Lilly kan holde multiplen nede."
+    },
+    "PNDORA.CO": {
+      "tier": "deep",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Q3: 6% organisk vækst og guidance indsnævret mod øvre ende",
+        "Langsigtet trend intakt (+25% over SMA200), fwd P/E 19 rimelig for kvalitetsvækst"
+      ],
+      "bear": [
+        "Kortsigtet svaghed: RSI 37, BB-position 6, -2,4% på 20 dage — tester SMA50",
+        "Sølvpriser og forbrugerefterspørgsel i julesæsonen er usikre"
+      ],
+      "summary": "Fundamental case intakt, men kursen er under kortsigtet pres og tæt på nedre Bollinger-bånd. Julehandelsdata (trading update i januar) er næste katalysator; hold men overvåg SMA50.",
+      "key_risk": "Svag julesæson eller stigende sølvpriser kan presse marginerne og bryde trenden."
+    },
+    "TRYG.CO": {
+      "tier": "deep",
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Stabil optrend tæt på 52-ugers high, over SMA50 og SMA200 med positiv MACD",
+        "Defensiv forsikringscase med fwd P/E 15,6, indtjeningsvækst +11% og høj udbytteprofil"
+      ],
+      "bear": [
+        "Lav volatilitet (ATR 2) betyder begrænset opside på kort sigt",
+        "Vejrrelaterede skader i Q4 kan påvirke combined ratio (pre-silent newsletter 17/12)"
+      ],
+      "summary": "Defensiv kerneposition med jævn optrend og intet negativt nyhedsflow. +10% er usandsynligt på kort sigt; aktien er en stabilisator mere end en vækstmotor.",
+      "key_risk": "Store vejrskader eller reserveudløsninger i Q4 kan skuffe på combined ratio."
+    },
+    "NDA-DK.CO": {
+      "tier": "scan",
+      "verdict": "BEAR",
+      "confidence": 5,
+      "bull": [
+        "Stærkt oversolgt (RSI 34, BB 4) og billig ved fwd P/E 11,4"
+      ],
+      "bear": [
+        "Under SMA50 og SMA200 med negativ MACD og -7,4% på 20 dage"
+      ],
+      "summary": "Nedtrend i banksektoren med oversold-signaler, men ingen teknisk vending endnu.",
+      "key_risk": "Fortsat rentemarginal-pres trækker kursen mod 52-ugers lav."
+    },
+    "GMAB.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Langsigtet stærk trend: +60% over SMA200 og positiv MACD"
+      ],
+      "bear": [
+        "-8,1% på 5 dage — momentum er vendt kortsigtet, fwd P/E 31,9 er højt"
+      ],
+      "summary": "Konsolidering efter stort rally; trend intakt men kortsigtet svaghed.",
+      "key_risk": "Yderligere profit-taking efter stærkt år kan trække kursen mod SMA50."
+    },
+    "COLO-B.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "Under nedre Bollinger-bånd og RSI 34 — oversolgt, indtjeningsvækst +36%"
+      ],
+      "bear": [
+        "Under SMA50, 20% fra 52-ugers high med svag momentum"
+      ],
+      "summary": "Oversolgt nær SMA50 men uden reversal-signal.",
+      "key_risk": "Fortsat lav tillid til væksten holder aktien under pres."
+    },
+    "DSV.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Stærk indtjeningsvækst +45% og let positiv MACD"
+      ],
+      "bear": [
+        "Under SMA200 og -4,8% på 5 dage, 27% fra 52-ugers high"
+      ],
+      "summary": "Fundamentalt stærk, men teknisk sidelæns under SMA200.",
+      "key_risk": "Svag global fragtvolumen kan forsinke synergierne fra Schenker-integrationen."
+    },
+    "ISS.CO": {
+      "tier": "scan",
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Over SMA50 og SMA200, RSI 66 og tæt på 52-ugers high"
+      ],
+      "bear": [
+        "Fladt de seneste 20 dage — momentum er bremset"
+      ],
+      "summary": "Stabil optrend med rimelig værdiansættelse (fwd P/E 13,5).",
+      "key_risk": "Kontrakttab eller marginpres kan bryde konsolideringen."
+    },
+    "VWS.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "+3,8% på 5 dage — muligt rebound fra lav"
+      ],
+      "bear": [
+        "Under SMA50 og SMA200 med klart negativ MACD"
+      ],
+      "summary": "Svag trend med spæd kortsigtet rebound.",
+      "key_risk": "Ordreusikkerhed og renteniveau holder vindsektoren presset."
+    },
+    "JYSK.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "Billig ved fwd P/E 10,4 og tæt på nedre Bollinger-bånd"
+      ],
+      "bear": [
+        "Under SMA50 med negativ MACD, faldende indtjening"
+      ],
+      "summary": "Billig bank i kortsigtet nedtrend.",
+      "key_risk": "Faldende rentemarginal fortsætter indtjeningsfaldet."
+    },
+    "NSIS-B.CO": {
+      "tier": "scan",
+      "verdict": "BULL",
+      "confidence": 5,
+      "bull": [
+        "+3,5% på 5 dage, over SMA50 og SMA200, indtjeningsvækst +36%"
+      ],
+      "bear": [
+        "Fwd P/E 25,5 begrænser opsiden"
+      ],
+      "summary": "Moderat optrend med solid vækst.",
+      "key_risk": "Høj værdiansættelse gør aktien sårbar over for skuffelser."
+    },
+    "ORSTED.CO": {
+      "tier": "scan",
+      "verdict": "BULL",
+      "confidence": 5,
+      "bull": [
+        "+11,7% på 20 dage, over SMA50 og SMA200 med positiv MACD"
+      ],
+      "bear": [
+        "RSI 68 — nærmer sig overkøbt, høj volatilitet"
+      ],
+      "summary": "Momentum-rebound i gang efter lang nedtur.",
+      "key_risk": "Projekt-nedskrivninger eller kapitalbehov kan vende trenden brat."
+    },
+    "MAERSK-B.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "+4,3% i går og indtjeningsvækst stærk, over SMA200"
+      ],
+      "bear": [
+        "Under SMA50 med negativ MACD; fragtrater er cykliske"
+      ],
+      "summary": "Volatil cyklisk aktie med kortsigtet rebound men uklar trend.",
+      "key_risk": "Faldende fragtrater ved genåbning af Rødehavet presser indtjeningen."
+    },
+    "FLS.CO": {
+      "tier": "scan",
+      "verdict": "BEAR",
+      "confidence": 4,
+      "bull": [
+        "+3,3% i går — muligt rebound"
+      ],
+      "bear": [
+        "10% under SMA50 og under SMA200 med klart negativ MACD"
+      ],
+      "summary": "Nedtrend med kun kortsigtet rebound.",
+      "key_risk": "Svag mine-/cementinvestering trækker ordreindgangen ned."
+    },
+    "MAERSK-A.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "+3,7% i går og over SMA200"
+      ],
+      "bear": [
+        "Under SMA50 med negativ MACD"
+      ],
+      "summary": "Følger B-aktien; cyklisk med uklar trend.",
+      "key_risk": "Fragtrate-normalisering presser indtjeningen."
+    },
+    "AMBU-B.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Over SMA50 og SMA200, indtjeningsvækst +117%"
+      ],
+      "bear": [
+        "RSI 44 og fladt momentum; fwd P/E 23"
+      ],
+      "summary": "Langsigtet optrend i konsolidering.",
+      "key_risk": "Høj værdiansættelse kræver fortsat stærk vækst i single-use endoskopi."
+    },
+    "ALSYDB.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "Billig ved fwd P/E 10,8 og over SMA200"
+      ],
+      "bear": [
+        "Under SMA50, negativ MACD og faldende indtjening"
+      ],
+      "summary": "Billig bank med kortsigtet svaghed.",
+      "key_risk": "Faldende renteindtægter fortsætter indtjeningspresset."
+    },
+    "NNIT.CO": {
+      "tier": "scan",
+      "verdict": "NEUTRAL",
+      "confidence": 2,
+      "bull": [
+        "Lav fwd P/E (9,9) ifølge tilgængelige nøgletal"
+      ],
+      "bear": [
+        "Ingen pris- eller tekniske data tilgængelige i dag"
+      ],
+      "summary": "Manglende prisdata — ingen vurdering mulig ud over neutral.",
+      "key_risk": "Datamangel gør enhver position ubegrundet."
+    }
+  }
+}
