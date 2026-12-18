@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-18",
+  "market_summary": "C25 er blandet: healthcare og høreapparater drives af Demants opjustering, mens nordiske banker er under rentepres og forbrugsaktier som Pandora er kortsigtet svage. Alle fem beholdninger holdes med intakte theses; to nye positioner (Demant på opjustering, Danske Bank på oversolgt værdi) tages i moderat størrelse, så kontantbufferen bevares.",
+  "decisions": [
+    {
+      "symbol": "CARL-B.CO",
+      "name": "Carlsberg",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 1021.0,
+      "confidence": 65,
+      "reasoning": "Stabil optrend over SMA50/SMA200, +5% på positionen og ingen nye negative Rusland-nyheder. Thesis intakt; stop 995 bevares.",
+      "bull": [
+        "Over SMA50 og SMA200 med positiv MACD, 2% fra 52-ugers high",
+        "Fwd P/E 14,5 og indtjeningsvækst +13%"
+      ],
+      "bear": [
+        "Rusland-eksponering",
+        "Ingen katalysator før årsregnskab 9/2"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Defensiv momentum-position med rimelig værdiansættelse; hold mod 1080 med strammet stop.",
+        "price_target": 1080,
+        "stop_loss": 995,
+        "expected_return_pct": 5.8,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg under 995, nær 1080, ved momentumbrud under SMA50 eller negative Rusland-/volumennyheder."
+      }
+    },
+    {
+      "symbol": "BAVA.CO",
+      "name": "Bavarian Nordic",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 260.6,
+      "confidence": 65,
+      "reasoning": "Optrend intakt (+4% over SMA50) og frisk positiv produktionsnyhed 11/12; +9,9% på positionen. Hold mod 285 med stop 250.",
+      "bull": [
+        "Positive toplinjeresultater for ny produktionsproces",
+        "Aktietilbagekøb og stabil optrend nær 52-ugers high"
+      ],
+      "bear": [
+        "Indtjening -61% YoY",
+        "Klumpet regeringsordreflow"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Momentum-fortsættelse efter stærkt Q3, buyback og positive produktionsdata; brud over 52-ugers high åbner for 285.",
+        "price_target": 285,
+        "stop_loss": 250,
+        "expected_return_pct": 9.4,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg under 250, nær 285, ved momentumbrud (RSI-divergens + brud under SMA50) eller negativ 2027-guidance."
+      }
+    },
+    {
+      "symbol": "TRYG.CO",
+      "name": "Tryg",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 170.4,
+      "confidence": 62,
+      "reasoning": "Defensiv stabilisator i jævn optrend; ingen negative nyheder. Stop hæves til 165,5 for at sikre break-even før Q4 22/1.",
+      "bull": [
+        "Optrend over SMA50/SMA200, tæt på 52-ugers high",
+        "Fwd P/E 15,6, høj udbytteprofil"
+      ],
+      "bear": [
+        "Lav volatilitet giver begrænset opside",
+        "Vejrskader i Q4 kan ramme combined ratio"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Defensiv kvalitetsforsikring i stabil optrend; brud over 52-ugers top giver fortsættelse mod 178.",
+        "price_target": 178,
+        "stop_loss": 165.5,
+        "expected_return_pct": 4.5,
+        "timeframe": "1-2 måneder",
+        "exit_conditions": "Sælg under 165,5, nær 178 eller ved storskade/negativ revision i Q4-rapporten 22/1."
+      }
+    },
+    {
+      "symbol": "PNDORA.CO",
+      "name": "Pandora",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 900.4,
+      "confidence": 52,
+      "reasoning": "Kortsigtet svag (RSI 37, nedre Bollinger-bånd) men stadig over SMA50 og et godt stykke over stop 870; fundamental case intakt frem mod januar-trading update. Holdes, men sælges ved lukning under 870/SMA50-brud.",
+      "bull": [
+        "Q3 6% organisk vækst, guidance mod øvre ende",
+        "+25% over SMA200, fwd P/E 19"
+      ],
+      "bear": [
+        "RSI 37, BB-position 6, tester SMA50",
+        "Usikker julehandel og sølvpriser"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Momentum-fortsættelse i kvalitets-smykkeselskab ind i julehandlen og Q4-rapporten.",
+        "price_target": 1010,
+        "stop_loss": 870,
+        "expected_return_pct": 12.2,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg under 870, nær 1010, ved svag julehandels-update eller lukning tydeligt under SMA50."
+      }
+    },
+    {
+      "symbol": "NOVO-B.CO",
+      "name": "Novo Nordisk",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 279.2,
+      "confidence": 60,
+      "reasoning": "Købt i går; thesis (opjusteret outlook, oral FDA-godkendelse, P/E 12) uændret. Holder sig over SMA200; stop 262 bevares.",
+      "bull": [
+        "Opjusteret outlook og FDA-godkendelse af 25 mg oral Ozempic",
+        "Fwd P/E 12,4 og aktietilbagekøb"
+      ],
+      "bear": [
+        "32% under 52-ugers high, GLP-1-prispres i USA",
+        "Svagt kortsigtet momentum"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "fundamental",
+          "technical"
+        ],
+        "thesis": "Trendvending i undervurderet GLP-1-leder: re-rating mod 306+ når vækstmomentum genprisses efter opjusteret outlook og ny oral godkendelse.",
+        "price_target": 310,
+        "stop_loss": 262,
+        "expected_return_pct": 11.0,
+        "timeframe": "2-4 måneder",
+        "exit_conditions": "Sælg under 262, nær 310, ved negative GLP-1-prisnyheder i USA eller svag 2027-guidance 3/2."
+      }
+    },
+    {
+      "symbol": "DEMANT.CO",
+      "name": "Demant",
+      "action": "BUY",
+      "shares": 30,
+      "price": 395.6,
+      "confidence": 68,
+      "reasoning": "Frisk opjustering 17/12 er en ægte fundamental katalysator (post-guidance drift); healthcare-setups har historisk været vores bedste (12/17 vindere). Pga. RSI 95 og healthcare-koncentration (~40% efter køb) tages kun en reduceret startposition (~10% af porteføljen) med stop under udbrudsniveauet.",
+      "bull": [
+        "Opjusterede 2026-forventninger 17/12",
+        "Udbrud til nyt 52-ugers niveau med +14,7% på 20 dage",
+        "Kapitalmarkedsmål understøttes af opjusteringen"
+      ],
+      "bear": [
+        "RSI 95 og over øvre Bollinger-bånd — pullback sandsynligt",
+        "Fwd P/E 22,6 og øget healthcare-koncentration"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "fundamental",
+          "technical"
+        ],
+        "thesis": "Post-opjusterings-drift: analytikere løfter estimater efter 2026-opjusteringen, hvilket driver re-rating mod 440 frem mod årsregnskabet 2/2.",
+        "price_target": 440,
+        "stop_loss": 372,
+        "expected_return_pct": 11.2,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg under 372, nær 440, ved lukning under SMA50 eller svag 2027-guidance 2/2."
+      }
+    },
+    {
+      "symbol": "DANSKE.CO",
+      "name": "Danske Bank",
+      "action": "BUY",
+      "shares": 30,
+      "price": 351.0,
+      "confidence": 60,
+      "reasoning": "Billig værdi-case (fwd P/E 10,6, indtjening +18%) med ugentligt tilbagekøb, kortsigtet oversolgt (Stoch 24, BB 13) lige over SMA200-støtte. Moderat størrelse og stramt stop under SMA200 pga. negativ MACD og rentepres.",
+      "bull": [
+        "Fwd P/E 10,6 og indtjeningsvækst +18%",
+        "Løbende aktietilbagekøb",
+        "Oversolgt tæt på SMA200-støtte"
+      ],
+      "bear": [
+        "Under SMA50 med negativ MACD",
+        "Faldende renter presser rentemarginalen"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "fundamental",
+          "technical"
+        ],
+        "thesis": "Mean-reversion i undervurderet bank med tilbagekøb: rebound fra SMA200-støtte tilbage over SMA50 (~359) mod 385 frem mod årsregnskabet 4/2.",
+        "price_target": 385,
+        "stop_loss": 336,
+        "expected_return_pct": 9.7,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg under 336 (brud på SMA200), nær 385, eller ved svag 2027-guidance/rentemarginalnedjustering 4/2."
+      }
+    }
+  ]
+}
