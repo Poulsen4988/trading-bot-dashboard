@@ -1,0 +1,805 @@
+{
+ "date": "2026-12-18",
+ "stocks": {
+  "LEN": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 4,
+   "bull": [
+    "RSI 13.6 og pris 9% under nedre Bollinger-bånd — ekstremt oversolgt, klassisk set-up for teknisk rebound mod $72-78",
+    "Kun 2.9% over 52-ugers lav; kapitulationsagtig volumen (4.9x) kan markere bund"
+   ],
+   "bear": [
+    "-1d -5.5% på 4.9x volumen ligner negativ reaktion på Q4-regnskab/guidance (marginpres, incitamenter)",
+    "Langt under SMA50 ($81) og SMA200 ($85), MACD -3.5 — stærk nedtrend"
+   ],
+   "summary": "Ekstremt oversolgt boligbygger efter tungt salg på høj volumen; rebound sandsynligt, men fundamental nedtrend (marginer) gør det til et spekulativt mean-reversion-trade frem for et kvalitetskøb.",
+   "key_risk": "Fortsat margin-erosion og svag ordreindgang i boligmarkedet trækker aktien til nye lavpunkter",
+   "screener_score": 87.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 13.6,
+    "rsi_proxy": 13.6,
+    "macd_line": -3.5358,
+    "bb_upper": 88.6925,
+    "bb_mid": 78.3605,
+    "bb_lower": 68.0285,
+    "bb_position": -9.4,
+    "atr": 3.1329,
+    "stoch": 8.8,
+    "stoch_proxy": 8.8,
+    "sma50": 81.12,
+    "sma200": 85.06,
+    "sma50_vs_price": -18.52,
+    "sma200_vs_price": -22.3,
+    "volume_ratio": 3.34,
+    "momentum_5d": -12.86,
+    "momentum_20d": -20.29,
+    "momentum_divergence": 7.43,
+    "pct_from_52w_high": -45.82,
+    "pct_from_52w_low": 2.93
+   }
+  },
+  "EQT": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "RSI 20.6, stoch 4.9 ved nedre bånd — oversolgt; naturgas-vinterefterspørgsel og LNG-eksport kan give +10% tilbage mod SMA50 ($51.8)",
+    "Lavomkostnings-producent med stærk position i Appalachia"
+   ],
+   "bear": [
+    "Kun 0.9% over 52-ugers lav, -32% fra top; under både SMA50 og SMA200",
+    "Gaspris-volatilitet; mild vinter kan presse yderligere"
+   ],
+   "summary": "Oversolgt gasproducent på 52-ugers lav; afhænger af naturgasprisen — rebound-potentiale men ingen bekræftet vending endnu.",
+   "key_risk": "Faldende Henry Hub-pris ved mild vinter / høje lagre",
+   "screener_score": 69.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 20.6,
+    "rsi_proxy": 20.6,
+    "macd_line": -1.3329,
+    "bb_upper": 53.9751,
+    "bb_mid": 49.821,
+    "bb_lower": 45.6669,
+    "bb_position": 0.9,
+    "atr": 1.4011,
+    "stoch": 4.9,
+    "stoch_proxy": 4.9,
+    "sma50": 51.81,
+    "sma200": 54.25,
+    "sma50_vs_price": -11.72,
+    "sma200_vs_price": -15.69,
+    "volume_ratio": 1.23,
+    "momentum_5d": -10.19,
+    "momentum_20d": -9.77,
+    "momentum_divergence": -0.42,
+    "pct_from_52w_high": -32.36,
+    "pct_from_52w_low": 0.86
+   }
+  },
+  "BLDR": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "BEAR",
+   "confidence": 4,
+   "bull": [
+    "RSI 19.5 nær nedre bånd; +2.2% i dag kan være start på teknisk bounce",
+    "Meget lav værdiansættelse efter -64% fra top"
+   ],
+   "bear": [
+    "Pris 33% under SMA200 — en af de stærkeste nedtrends i S&P 500",
+    "Afhængig af enfamiliehusbyggeri; LEN's svaghed i dag smitter direkte på BLDR"
+   ],
+   "summary": "Strukturel nedtrend i byggematerialer med svag boligcyklus; oversolgt men uden katalysator — undgå indtil trendskift.",
+   "key_risk": "Yderligere fald i housing starts og byggematerialepriser",
+   "screener_score": 68.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 19.5,
+    "rsi_proxy": 19.5,
+    "macd_line": -2.9018,
+    "bb_upper": 64.6536,
+    "bb_mid": 55.7865,
+    "bb_lower": 46.9194,
+    "bb_position": 4.5,
+    "atr": 2.8436,
+    "stoch": 13.9,
+    "stoch_proxy": 13.9,
+    "sma50": 57.49,
+    "sma200": 70.76,
+    "sma50_vs_price": -17.0,
+    "sma200_vs_price": -32.56,
+    "volume_ratio": 1.4,
+    "momentum_5d": -10.11,
+    "momentum_20d": -18.9,
+    "momentum_divergence": 8.79,
+    "pct_from_52w_high": -63.71,
+    "pct_from_52w_low": 4.99
+   }
+  },
+  "GL": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "RSI 14.4, stoch 3.3, under nedre bånd — dybt oversolgt; stabil livsforsikringsforretning med buybacks",
+    "Rebound til SMA50 ($158) = +13%"
+   ],
+   "bear": [
+    "Konsekvent nedtrend: under SMA50 og SMA200, MACD -4.6",
+    "Historisk short-seller/regulatorisk overhang kan genopstå"
+   ],
+   "summary": "Defensiv forsikrer i ekstrem oversolgt tilstand; god risk/reward for rebound, men trenden er klart nedadgående og årsagen til salget er uklar (ingen nyheder).",
+   "key_risk": "Ukendt nyhed/regulatorisk sag bag faldet eskalerer",
+   "screener_score": 66.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 14.4,
+    "rsi_proxy": 14.4,
+    "macd_line": -4.5764,
+    "bb_upper": 161.8871,
+    "bb_mid": 151.03,
+    "bb_lower": 140.1729,
+    "bb_position": -4.1,
+    "atr": 4.1679,
+    "stoch": 3.3,
+    "stoch_proxy": 3.3,
+    "sma50": 157.69,
+    "sma200": 161.3,
+    "sma50_vs_price": -11.67,
+    "sma200_vs_price": -13.65,
+    "volume_ratio": 1.64,
+    "momentum_5d": -5.78,
+    "momentum_20d": -10.23,
+    "momentum_divergence": 4.45,
+    "pct_from_52w_high": -27.14,
+    "pct_from_52w_low": 3.75
+   }
+  },
+  "BMY": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "Kraftigt fald -11.6% på 5 dage bringer RSI til 29 ved nedre bånd; høj udbytteprofil og lav P/E",
+    "Pipeline (Cobenfy, onkologi) kan give rebound mod SMA200 ($59.6) = +10%"
+   ],
+   "bear": [
+    "Pludseligt 5-dages fald tyder på negativ pipeline-/data-nyhed",
+    "Patentudløb (Eliquis, Opdivo) presser langsigtet vækst"
+   ],
+   "summary": "Pharma-værdiaktie efter skarpt fald; oversolgt med udbytte-støtte, men det nylige fald kræver afklaring af årsag før køb.",
+   "key_risk": "Klinisk fiasko eller svag 2027-guidance",
+   "screener_score": 64.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 29.0,
+    "rsi_proxy": 29.0,
+    "macd_line": -1.7531,
+    "bb_upper": 67.0935,
+    "bb_mid": 60.1185,
+    "bb_lower": 53.1435,
+    "bb_position": 5.6,
+    "atr": 1.9971,
+    "stoch": 10.4,
+    "stoch_proxy": 10.4,
+    "sma50": 60.81,
+    "sma200": 59.59,
+    "sma50_vs_price": -11.31,
+    "sma200_vs_price": -9.49,
+    "volume_ratio": 1.18,
+    "momentum_5d": -11.59,
+    "momentum_20d": -9.45,
+    "momentum_divergence": -2.14,
+    "pct_from_52w_high": -20.62,
+    "pct_from_52w_low": 6.94
+   }
+  },
+  "DHI": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "RSI 17 ved nedre Bollinger-bånd; største boligbygger med stærk balance",
+    "Berkshire-ejerskab giver langsigtet støtte; rebound til SMA50 ($144.7) = +9%"
+   ],
+   "bear": [
+    "Sektormodvind: LEN's regnskabsfald trækker hele homebuilder-gruppen",
+    "Under SMA50 og SMA200; 2.8% over 52-ugers lav"
+   ],
+   "summary": "Kvalitets-boligbygger i oversolgt zone; bedre balance end LEN men samme sektorrisiko — rebound-kandidat med lav-moderat overbevisning.",
+   "key_risk": "Højere boligrenter og stigende incitamenter presser marginer",
+   "screener_score": 63.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 17.0,
+    "rsi_proxy": 17.0,
+    "macd_line": -2.9912,
+    "bb_upper": 159.1369,
+    "bb_mid": 145.6625,
+    "bb_lower": 132.1881,
+    "bb_position": 0.6,
+    "atr": 4.5657,
+    "stoch": 12.7,
+    "stoch_proxy": 12.7,
+    "sma50": 144.66,
+    "sma200": 145.11,
+    "sma50_vs_price": -8.51,
+    "sma200_vs_price": -8.79,
+    "volume_ratio": 1.28,
+    "momentum_5d": -7.6,
+    "momentum_20d": -8.34,
+    "momentum_divergence": 0.74,
+    "pct_from_52w_high": -22.01,
+    "pct_from_52w_low": 2.76
+   }
+  },
+  "CIEN": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "BULL",
+   "confidence": 6,
+   "bull": [
+    "+27.6% på 5 dage, pris tilbage på SMA50 — momentumskift drevet af AI-netværksefterspørgsel (omsætning +37%)",
+    "Stadig -53% fra top: betydeligt opsidepotentiale hvis AI-optik-temaet genoptages"
+   ],
+   "bear": [
+    "Stoch 93 og nær øvre bånd — kortsigtet overkøbt; ATR $20.6 (~7%) = høj volatilitet",
+    "Langt under SMA200 ($402); rallyet kan være short-covering"
+   ],
+   "summary": "AI-optisk netværk i kraftig rebound; momentum og fundamental vækst støtter, men entry efter +27% er risikabel — køb på pullback foretrækkes.",
+   "key_risk": "Tilbagefald i AI-capex-sentiment eller profit-taking efter skarpt rally",
+   "screener_score": 62.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 61.5,
+    "rsi_proxy": 61.5,
+    "macd_line": -6.4927,
+    "bb_upper": 304.9639,
+    "bb_mid": 264.185,
+    "bb_lower": 223.4061,
+    "bb_position": 91.4,
+    "atr": 20.5989,
+    "stoch": 93.0,
+    "stoch_proxy": 93.0,
+    "sma50": 299.13,
+    "sma200": 401.58,
+    "sma50_vs_price": -0.4,
+    "sma200_vs_price": -25.81,
+    "volume_ratio": 1.16,
+    "momentum_5d": 27.55,
+    "momentum_20d": 11.77,
+    "momentum_divergence": 15.78,
+    "pct_from_52w_high": -53.27,
+    "pct_from_52w_low": 42.55
+   }
+  },
+  "ORCL": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "+24% på 5 dage og over SMA50 — sandsynligvis regnskabsdrevet; enorm RPO/AI-cloud-backlog",
+    "-52% fra top giver plads til yderligere genopretning"
+   ],
+   "bear": [
+    "Over øvre Bollinger-bånd (bb 105%), stoch 96 — overkøbt",
+    "Force majeure på Project Jupiter-datacenter og høj gæld til AI-capex er strukturel risiko"
+   ],
+   "summary": "Stærkt rebound men overkøbt og med betydelig finansierings-/eksekveringsrisiko i AI-datacentre; afvent konsolidering.",
+   "key_risk": "Gældsfinansieret AI-capex og projektforsinkelser rammer cash flow",
+   "screener_score": 62.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 62.8,
+    "rsi_proxy": 62.8,
+    "macd_line": -3.0079,
+    "bb_upper": 118.7007,
+    "bb_mid": 105.132,
+    "bb_lower": 91.5633,
+    "bb_position": 104.8,
+    "atr": 6.4739,
+    "stoch": 96.4,
+    "stoch_proxy": 96.4,
+    "sma50": 118.66,
+    "sma200": 148.14,
+    "sma50_vs_price": 1.14,
+    "sma200_vs_price": -18.99,
+    "volume_ratio": 1.16,
+    "momentum_5d": 24.03,
+    "momentum_20d": 5.37,
+    "momentum_divergence": 18.66,
+    "pct_from_52w_high": -51.7,
+    "pct_from_52w_low": 30.06
+   }
+  },
+  "CRM": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "RSI 12.6 — blandt de mest oversolgte; Agentforce-vækst og lav værdiansættelse efter -40%",
+    "Rebound mod BB-midt ($180) = +13%"
+   ],
+   "bear": [
+    "MACD -13.8, 24% under SMA50 — kraftig nedtrend (AI-disruption-frygt for SaaS)",
+    "Opkøbsappetit (Listen Labs $2B) kan skræmme investorer"
+   ],
+   "summary": "Dybt oversolgt SaaS-leder; værdi-case er der, men markedet straffer SaaS for AI-disruption — kontrarian rebound med moderat risiko.",
+   "key_risk": "Vedvarende multiple-kompression for SaaS pga. AI-agent-konkurrence",
+   "screener_score": 62.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 12.6,
+    "rsi_proxy": 12.6,
+    "macd_line": -13.8453,
+    "bb_upper": 205.6865,
+    "bb_mid": 179.777,
+    "bb_lower": 153.8675,
+    "bb_position": 10.4,
+    "atr": 7.8482,
+    "stoch": 12.9,
+    "stoch_proxy": 12.9,
+    "sma50": 209.14,
+    "sma200": 196.41,
+    "sma50_vs_price": -23.86,
+    "sma200_vs_price": -18.93,
+    "volume_ratio": 1.09,
+    "momentum_5d": -6.01,
+    "momentum_20d": -16.37,
+    "momentum_divergence": 10.36,
+    "pct_from_52w_high": -40.54,
+    "pct_from_52w_low": 9.02
+   }
+  },
+  "FLEX": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "BULL",
+   "confidence": 6,
+   "bull": [
+    "+30.9% på 5 dage, over SMA50 — AI-datacenter (strøm/køling) og reshoring-tema",
+    "+58% fra 52-ugers lav viser vedvarende momentum-recovery"
+   ],
+   "bear": [
+    "Over øvre bånd (bb 111%), stoch 97 — kraftigt overkøbt, pullback sandsynlig",
+    "EMS-marginer er tynde; under SMA200 ($105)"
+   ],
+   "summary": "Stærkt AI-infrastruktur-momentum, men teknisk overkøbt efter vertikalt rally — BULL på trend, købs-timing bør afvente konsolidering.",
+   "key_risk": "Mean-reversion efter vertikalt rally eller svag AI-ordreindgang",
+   "screener_score": 59.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 66.6,
+    "rsi_proxy": 66.6,
+    "macd_line": -0.6115,
+    "bb_upper": 84.7815,
+    "bb_mid": 73.5415,
+    "bb_lower": 62.3015,
+    "bb_position": 110.8,
+    "atr": 5.3279,
+    "stoch": 96.9,
+    "stoch_proxy": 96.9,
+    "sma50": 81.31,
+    "sma200": 104.83,
+    "sma50_vs_price": 7.25,
+    "sma200_vs_price": -16.82,
+    "volume_ratio": 1.37,
+    "momentum_5d": 30.87,
+    "momentum_20d": 16.52,
+    "momentum_divergence": 14.35,
+    "pct_from_52w_high": -47.74,
+    "pct_from_52w_low": 58.09
+   }
+  },
+  "SBUX": {
+   "tier": "deep",
+   "scout": true,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "Turnaround under Niccol, kun -8% fra top, over SMA200",
+    "RSI 31 nær nedre bånd — let oversolgt pullback i optrend"
+   ],
+   "bear": [
+    "Høj værdiansættelse for en turnaround; marginer stadig under pres",
+    "Svag forbruger i lav-indkomstsegmentet"
+   ],
+   "summary": "Scout: solid turnaround-historie i pullback nær nedre bånd; ikke en skjult vinder endnu, men interessant hvis den holder SMA200 ($100.7).",
+   "key_risk": "Turnaround-forsinkelse og vedvarende margin-pres",
+   "screener_score": 20.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 31.3,
+    "rsi_proxy": 31.3,
+    "macd_line": -0.5798,
+    "bb_upper": 112.1729,
+    "bb_mid": 106.3965,
+    "bb_lower": 100.6201,
+    "bb_position": 18.7,
+    "atr": 2.402,
+    "stoch": 22.2,
+    "stoch_proxy": 22.2,
+    "sma50": 103.68,
+    "sma200": 100.66,
+    "sma50_vs_price": -0.87,
+    "sma200_vs_price": 2.1,
+    "volume_ratio": 1.04,
+    "momentum_5d": -1.35,
+    "momentum_20d": -5.8,
+    "momentum_divergence": 4.45,
+    "pct_from_52w_high": -8.33,
+    "pct_from_52w_low": 26.79
+   }
+  },
+  "DVA": {
+   "tier": "deep",
+   "scout": true,
+   "verdict": "NEUTRAL",
+   "confidence": 4,
+   "bull": [
+    "+4.8% i dag, RSI 47 — stabiliserer sig; Berkshire-ejet",
+    "Lav værdiansættelse efter -34% fra top"
+   ],
+   "bear": [
+    "Under SMA50 og SMA200, MACD negativ",
+    "GLP-1-frygt og reguleringsrisiko (dialysebetaling)"
+   ],
+   "summary": "Scout: stabilisering efter stort fald, men ingen klar trendvending; ikke en overbevisende kommende vinder.",
+   "key_risk": "GLP-1-drevet volumenfald og CMS-betalingsændringer",
+   "screener_score": 19.6,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 47.5,
+    "rsi_proxy": 47.5,
+    "macd_line": -4.066,
+    "bb_upper": 166.4038,
+    "bb_mid": 161.067,
+    "bb_lower": 155.7302,
+    "bb_position": 66.9,
+    "atr": 4.5739,
+    "stoch": 65.2,
+    "stoch_proxy": 65.2,
+    "sma50": 173.81,
+    "sma200": 182.94,
+    "sma50_vs_price": -6.3,
+    "sma200_vs_price": -10.97,
+    "volume_ratio": 0.95,
+    "momentum_5d": 1.48,
+    "momentum_20d": 0.67,
+    "momentum_divergence": 0.81,
+    "pct_from_52w_high": -34.19,
+    "pct_from_52w_low": 61.26
+   }
+  },
+  "JNJ": {
+   "tier": "deep",
+   "scout": true,
+   "verdict": "BULL",
+   "confidence": 6,
+   "bull": [
+    "Defensiv kvalitet over SMA200 ($250.5), RSI 20.7 ved nedre bånd = attraktivt pullback-entry i optrend",
+    "Stærk pharma-/MedTech-pipeline, AAA-balance; rebound til SMA50 ($266) = +5%, +10% kræver ny top"
+   ],
+   "bear": [
+    "Talc-retssager kan give overskrifts-risiko",
+    "Kort-sigtet momentum negativt (MACD -4.1)"
+   ],
+   "summary": "Scout: kvalitets-defensiv i oversolgt pullback ved SMA200 — attraktiv lav-risiko kandidat, men +10% upside er begrænset på kort sigt.",
+   "key_risk": "Brud under SMA200 eller negativ talc-dom",
+   "screener_score": 19.6,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 20.7,
+    "rsi_proxy": 20.7,
+    "macd_line": -4.1229,
+    "bb_upper": 278.8923,
+    "bb_mid": 265.3081,
+    "bb_lower": 251.724,
+    "bb_position": 4.4,
+    "atr": 5.8893,
+    "stoch": 11.3,
+    "stoch_proxy": 11.3,
+    "sma50": 266.48,
+    "sma200": 250.5,
+    "sma50_vs_price": -5.09,
+    "sma200_vs_price": 0.96,
+    "volume_ratio": 0.95,
+    "momentum_5d": -1.66,
+    "momentum_20d": -6.79,
+    "momentum_divergence": 5.13,
+    "pct_from_52w_high": -12.43,
+    "pct_from_52w_low": 28.55
+   }
+  },
+  "IDXX": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "BULL",
+   "confidence": 7,
+   "bull": [
+    "Stærk optrend: 22% over SMA200, 9% over SMA50, MACD +12.4",
+    "Kun -3.7% fra 52-ugers top; RSI 44 giver plads til ny top"
+   ],
+   "bear": [
+    "Høj værdiansættelse — følsom for skuffende vækst i dyrlægebesøg",
+    "ATR $16.8 kræver bred stop"
+   ],
+   "summary": "Holding: kvalitets-compounder i sund optrend med konsolidering ved BB-midt; behold.",
+   "key_risk": "Fald i veterinær-besøgsvolumen rammer premium-multiple",
+   "screener_score": 17.8,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 43.8,
+    "rsi_proxy": 43.8,
+    "macd_line": 12.4089,
+    "bb_upper": 732.5226,
+    "bb_mid": 706.7055,
+    "bb_lower": 680.8885,
+    "bb_position": 50.4,
+    "atr": 16.8318,
+    "stoch": 45.7,
+    "stoch_proxy": 45.7,
+    "sma50": 648.97,
+    "sma200": 579.71,
+    "sma50_vs_price": 8.93,
+    "sma200_vs_price": 21.94,
+    "volume_ratio": 0.98,
+    "momentum_5d": -0.1,
+    "momentum_20d": 1.21,
+    "momentum_divergence": -1.31,
+    "pct_from_52w_high": -3.71,
+    "pct_from_52w_low": 41.21
+   }
+  },
+  "LDOS": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 6,
+   "bull": [
+    "Over SMA50/SMA200, +7.5% på 20 dage; rekordomsætning og hævet guidance",
+    "Forsvars-/IT-budgetter stabile"
+   ],
+   "bear": [
+    "-5.7% på 5 dage — momentum-divergens -13",
+    "Statsbudget-/DOGE-usikkerhed for kontraktører"
+   ],
+   "summary": "Holding: solid fundament og over nøgle-SMA'er, men momentum er afkølet; behold med stop under SMA200 ($132).",
+   "key_risk": "Budgetforsinkelser eller kontrakttab i føderal IT",
+   "screener_score": 36.2,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 55.2,
+    "rsi_proxy": 55.2,
+    "macd_line": 1.6964,
+    "bb_upper": 146.8637,
+    "bb_mid": 133.9193,
+    "bb_lower": 120.975,
+    "bb_position": 53.2,
+    "atr": 4.4418,
+    "stoch": 36.4,
+    "stoch_proxy": 36.4,
+    "sma50": 132.2,
+    "sma200": 132.18,
+    "sma50_vs_price": 1.92,
+    "sma200_vs_price": 1.94,
+    "volume_ratio": 0.78,
+    "momentum_5d": -5.67,
+    "momentum_20d": 7.53,
+    "momentum_divergence": -13.2,
+    "pct_from_52w_high": -33.45,
+    "pct_from_52w_low": 37.18
+   }
+  },
+  "MCK": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 6,
+   "bull": [
+    "16% over SMA200 — langsigtet optrend intakt; defensiv distributør med GLP-1-medvind",
+    "RSI 34.6 ved nedre bånd = pullback-støtte"
+   ],
+   "bear": [
+    "Under SMA50 ($1037) og -4.7% på 5 dage; kortsigtet svaghed",
+    "Lægemiddelpris-politik og margin-pres"
+   ],
+   "summary": "Holding: kvalitetsoptrend i pullback ved nedre bånd; behold, men overvåg brud under $1000.",
+   "key_risk": "Politisk prisregulering af lægemidler rammer distributionsmarginer",
+   "screener_score": 27.0,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 34.6,
+    "rsi_proxy": 34.6,
+    "macd_line": 2.0354,
+    "bb_upper": 1094.8655,
+    "bb_mid": 1063.2971,
+    "bb_lower": 1031.7288,
+    "bb_position": -1.3,
+    "atr": 20.8376,
+    "stoch": 21.7,
+    "stoch_proxy": 21.7,
+    "sma50": 1037.08,
+    "sma200": 887.82,
+    "sma50_vs_price": -0.6,
+    "sma200_vs_price": 16.12,
+    "volume_ratio": 1.07,
+    "momentum_5d": -4.69,
+    "momentum_20d": -4.85,
+    "momentum_divergence": 0.16,
+    "pct_from_52w_high": -8.0,
+    "pct_from_52w_low": 42.89
+   }
+  },
+  "PM": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "Udbytte ~3%+ og ZYN/IQOS-vækst; nær SMA200 ($181.7) som støtte",
+    "RSI 38.7 — ikke overkøbt"
+   ],
+   "bear": [
+    "Under SMA50 med -7% på 20 dage, MACD -3.8",
+    "Brud under SMA200 vil signalere trendskift"
+   ],
+   "summary": "Holding: defensiv kvalitet i korrektion ned mod SMA200; behold men overvej trim ved lukning under $176 (nedre bånd).",
+   "key_risk": "ZYN-vækstskuffelse eller FX-modvind",
+   "screener_score": 15.8,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 38.7,
+    "rsi_proxy": 38.7,
+    "macd_line": -3.8097,
+    "bb_upper": 191.4861,
+    "bb_mid": 184.0455,
+    "bb_lower": 176.6049,
+    "bb_position": 15.6,
+    "atr": 4.6661,
+    "stoch": 16.5,
+    "stoch_proxy": 16.5,
+    "sma50": 194.16,
+    "sma200": 181.72,
+    "sma50_vs_price": -7.85,
+    "sma200_vs_price": -1.54,
+    "volume_ratio": 0.98,
+    "momentum_5d": -1.64,
+    "momentum_20d": -7.17,
+    "momentum_divergence": 5.53,
+    "pct_from_52w_high": -16.53,
+    "pct_from_52w_low": 20.0
+   }
+  },
+  "V": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "BULL",
+   "confidence": 7,
+   "bull": [
+    "18% over SMA200, over SMA50, MACD positiv — robust optrend",
+    "Kun -4% fra top; stabil forbrugsvolumen og pricing power"
+   ],
+   "bear": [
+    "Regulatorisk risiko (interchange-lovgivning, DOJ)",
+    "Begrænset kortsigtet upside ved RSI 44"
+   ],
+   "summary": "Holding: kvalitets-compounder i optrend nær top; behold.",
+   "key_risk": "Credit Card Competition Act eller DOJ-sag",
+   "screener_score": 17.1,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 44.5,
+    "rsi_proxy": 44.5,
+    "macd_line": 2.9425,
+    "bb_upper": 445.2335,
+    "bb_mid": 424.5695,
+    "bb_lower": 403.9055,
+    "bb_position": 47.8,
+    "atr": 7.6485,
+    "stoch": 38.3,
+    "stoch_proxy": 38.3,
+    "sma50": 415.74,
+    "sma200": 357.77,
+    "sma50_vs_price": 1.9,
+    "sma200_vs_price": 18.41,
+    "volume_ratio": 0.89,
+    "momentum_5d": -1.6,
+    "momentum_20d": 2.03,
+    "momentum_divergence": -3.63,
+    "pct_from_52w_high": -4.04,
+    "pct_from_52w_low": 44.98
+   }
+  },
+  "WAB": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 6,
+   "bull": [
+    "Over SMA200, -8% fra rekordtop; stærk ordrebog i lokomotiver",
+    "+1.8% i dag, RSI 37.5 = rum opad"
+   ],
+   "bear": [
+    "Under SMA50 ($287) og lav volumen (0.67x)",
+    "Cyklisk industri-eksponering"
+   ],
+   "summary": "Holding: kvalitets-industrial i mild konsolidering over SMA200; behold.",
+   "key_risk": "Fald i nordamerikansk fragtvolumen",
+   "screener_score": 5.4,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 37.5,
+    "rsi_proxy": 37.5,
+    "macd_line": -2.1471,
+    "bb_upper": 305.6559,
+    "bb_mid": 287.793,
+    "bb_lower": 269.9301,
+    "bb_position": 36.4,
+    "atr": 7.2586,
+    "stoch": 29.0,
+    "stoch_proxy": 29.0,
+    "sma50": 287.43,
+    "sma200": 274.62,
+    "sma50_vs_price": -1.57,
+    "sma200_vs_price": 3.02,
+    "volume_ratio": 0.67,
+    "momentum_5d": 0.39,
+    "momentum_20d": -2.64,
+    "momentum_divergence": 3.03,
+    "pct_from_52w_high": -8.03,
+    "pct_from_52w_low": 33.99
+   }
+  },
+  "ZBH": {
+   "tier": "deep",
+   "scout": false,
+   "verdict": "NEUTRAL",
+   "confidence": 5,
+   "bull": [
+    "Over SMA50 og 11% over SMA200 — optrend intakt",
+    "Defensiv ortopædi med procedure-volumen-medvind"
+   ],
+   "bear": [
+    "RSI 32.7, svag momentum; lav vækstprofil",
+    "Konkurrence fra robotik (SYK, ISRG)"
+   ],
+   "summary": "Holding: stabil optrend, men lavt momentum; behold med stop under SMA50 ($101.8).",
+   "key_risk": "Skuffende procedurevolumen eller prispress",
+   "screener_score": 14.6,
+   "technical": {
+    "method": "yfinance_historical",
+    "rsi": 32.7,
+    "rsi_proxy": 32.7,
+    "macd_line": 0.6912,
+    "bb_upper": 111.4427,
+    "bb_mid": 106.3615,
+    "bb_lower": 101.2803,
+    "bb_position": 28.1,
+    "atr": 2.7696,
+    "stoch": 24.2,
+    "stoch_proxy": 24.2,
+    "sma50": 101.81,
+    "sma200": 93.52,
+    "sma50_vs_price": 2.29,
+    "sma200_vs_price": 11.36,
+    "volume_ratio": 0.82,
+    "momentum_5d": -0.41,
+    "momentum_20d": 0.79,
+    "momentum_divergence": -1.2,
+    "pct_from_52w_high": -7.47,
+    "pct_from_52w_low": 32.33
+   }
+  }
+ }
+}
