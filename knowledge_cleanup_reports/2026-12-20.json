@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-20",
+  "files_reviewed": 25,
+  "files_cleaned": 4,
+  "total_items_removed": 4,
+  "per_file": [
+    {
+      "path": "knowledge/GMAB_xcse.json",
+      "removed_count": 1,
+      "kept_count": 13,
+      "removed_items": [
+        {
+          "title": "Selskabsvedtægter for Genmab A/S",
+          "date": "2026-11-24",
+          "reason": "low_value"
+        }
+      ]
+    },
+    {
+      "path": "knowledge/COLOb_xcse.json",
+      "removed_count": 1,
+      "kept_count": 7,
+      "removed_items": [
+        {
+          "title": "Coloplast A/S Selskabsmeddelelse nr. 15/22026 - Vedtægter for Coloplast A/S",
+          "date": "2026-12-01",
+          "reason": "low_value"
+        }
+      ]
+    },
+    {
+      "path": "knowledge/PNDORA_xcse.json",
+      "removed_count": 1,
+      "kept_count": 3,
+      "removed_items": [
+        {
+          "title": "Major shareholder announcement",
+          "date": "2026-11-30",
+          "reason": "low_value"
+        }
+      ]
+    },
+    {
+      "path": "knowledge/DSV_xcse.json",
+      "removed_count": 1,
+      "kept_count": 13,
+      "removed_items": [
+        {
+          "title": "DSV, 1187 - MAJOR SHAREHOLDER ANNOUNCEMENT",
+          "date": "2026-12-18",
+          "reason": "low_value"
+        }
+      ]
+    }
+  ],
+  "summary": "kb_review fandt 55 kandidater i 18 filer, alle low_value (summary er kun en kategori-label). Ingen duplikater og ingen stale items. Materielle titler (regnskaber, opjusteringer, ledelsesskift, M&A, FDA-godkendelser, kliniske data, aktietilbagekøb, finanskalendere) blev bevaret. Fjernet: rutinemæssige vedtægtsmeddelelser (Genmab - genhentet efter sidste uges oprydning - og Coloplast) samt storaktionærmeddelelser med helt generisk titel uden navngiven aktionær (Pandora, DSV)."
+}
