@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-21",
+  "stocks": {
+    "NKE": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BEAR",
+      "confidence": 5,
+      "bull": [
+        "RSI 28 og kurs under nedre Bollinger-bånd ($32,11): teknisk rebound mod midterbåndet ($34,58) ville give ca. +9%",
+        "-52% fra 52-ugers top, så meget dårligt nyt er allerede indregnet"
+      ],
+      "bear": [
+        "-6,65% på én dag med 2,9x volumen til ny bund ($31,75, 0,4% over 52-ugers lav) — udbrud nedad, ikke stabilisering",
+        "Under SMA50 ($36,11) og SMA200 ($40,62), MACD -0,85",
+        "Seneste nyheder (aug.) advarede om endnu et svagt kvartal efter Dick's-kollapset"
+      ],
+      "summary": "+10% ($34,9) kræver tilbageerobring af midterbåndet og tegn på bedre ordrer/marginer. Faldet fredag er stort nok til at ligne en selskabsnyhed, men videnbasen har intet nyere end 26/8, så årsagen er ubekræftet. Høj screenerscore skyldes alene oversolgthed; vent på base over $32-33.",
+      "key_risk": "Fortsat fald uden støtte under 52-ugers lav; årsagen til fredagens salg er ukendt i vores data.",
+      "screener_score": 81.0
+    },
+    "DHI": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "RSI 18,7 ved nedre bånd ($130,11): stærkt oversolgt, rebound til SMA50 ($144,57) er ca. +11%",
+        "Mindre brudt trend end LEN og NVR (-10% mod SMA200)",
+        "Berkshire tog en mindre position i august"
+      ],
+      "bear": [
+        "-9,1% på 5 dage med 2x volumen, 1,4% over 52-ugers lav",
+        "Blødere helårsguidance og skimmelsvamp-søgsmål (nyheder fra aug.); Fed hævede renten i september"
+      ],
+      "summary": "Kvalitetsbygger, men hele sektoren sælges samtidig, hvilket peger på makro/rente frem for et enkelt selskab. +10% kræver lavere renter eller sektorstabilisering. Rebound er mulig, men uden vendingssignal er det for tidligt.",
+      "key_risk": "Højere renter og flere købsincitamenter presser marginerne og sender kursen under 52-ugers lav (~$128,8).",
+      "screener_score": 77.0
+    },
+    "LEN": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BEAR",
+      "confidence": 5,
+      "bull": [
+        "RSI 14,5 og kurs under nedre bånd ($65,53): kortvarig modreaktion er statistisk sandsynlig",
+        "Et rebound til midterbåndet ($77,57) ville være ca. +21%"
+      ],
+      "bear": [
+        "-15,7% på 5 dage og -19,9% på 20 dage med 3,3x volumen",
+        "25% under SMA200, MACD -4,11",
+        "Q3 missede på både EPS (-4,65%) og omsætning (-3,44%) i september"
+      ],
+      "summary": "Svageste af de store boligbyggere: et dokumenteret regnskabsmiss efterfulgt af accelererende salg. +10% ($70,4) kan komme teknisk, men trenden og sektoren taler imod. DHI og PHM er bedre måder at spille et boligrebound på. Nyheder stopper 16/9, så ugens fald er uforklaret.",
+      "key_risk": "Marginpres fra prisnedslag og incitamenter udløser nye estimatnedjusteringer.",
+      "screener_score": 77.0
+    },
+    "NVR": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "RSI 15,7 og 4,6% oppe i Bollinger-båndet: ekstremt oversolgt",
+        "Asset-light model med optioner på grunde giver lavere balancerisiko end andre byggere"
+      ],
+      "bear": [
+        "22% under SMA200, SMA50 under SMA200 og MACD -245",
+        "-11,6% på 20 dage, 1% over 52-ugers lav på 2,5x volumen",
+        "Ingen nyheder i videnbasen til at forklare faldet"
+      ],
+      "summary": "+10% ($5.343) kræver kun en tur mod midterbåndet ($5.489), men det forudsætter at salget i boligsektoren stopper. Forretningsmodellen er robust, trenden er det ikke. Kursen på ca. $4.857 pr. aktie gør desuden positionsstørrelsen grov.",
+      "key_risk": "Brud under 52-ugers lav (~$4.810) i et fortsat sektorsalg.",
+      "screener_score": 77.0
+    },
+    "GL": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "RSI 15,4, stokastik 1,7 og kurs ved nedre bånd ($138,18): en af de mest oversolgte i settet",
+        "Livs-/sundhedsforsikring er mindre konjunkturfølsom; rebound til midterbåndet ($150,27) giver ca. +9%"
+      ],
+      "bear": [
+        "Volumen 5x normalen på et fald kan være institutionelt salg",
+        "14% under SMA200 og 12% under SMA50; ingen nyheder forklarer faldet"
+      ],
+      "summary": "Defensiv aktie med attraktivt reboundpotentiale, og fredagens fald var kun -0,6%, så salgspresset kan være ved at blive absorberet. Høj volumen er delvist støj fra kvartalsudløbet 18/12. Uden kendt årsag bør man kræve en lukning tilbage over ca. $142 først.",
+      "key_risk": "Skjult selskabsspecifik årsag (skader, reserver, regulatorisk sag), som vi ikke kan se i data.",
+      "screener_score": 76.0
+    },
+    "PHM": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Relativt stærkeste bygger: 6,6% over 52-ugers lav og kun 6,9% under SMA200",
+        "RSI 23 ved nedre bånd ($112,79); SMA50 ($123,13) ligger ca. 8% oppe",
+        "SMA50 ligger stadig over SMA200"
+      ],
+      "bear": [
+        "-7,9% på 5 dage med 3,3x volumen, MACD -2,69",
+        "Samme rente- og efterspørgselsrisiko som resten af sektoren; ingen nyheder i videnbasen"
+      ],
+      "summary": "Det foretrukne navn, hvis man vil spille et boligrebound, fordi den relative styrke er bedst. +10% ($125,4) kræver genvinding af både SMA50 og SMA200. Endnu intet vendingssignal, så hold den på overvågning.",
+      "key_risk": "Sektorsalget når også den stærkeste bygger og bryder 52-ugers lav (~$107).",
+      "screener_score": 76.0
+    },
+    "GIS": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BEAR",
+      "confidence": 5,
+      "bull": [
+        "RSI 13,4: laveste i settet, så et kortvarigt opspring er sandsynligt",
+        "Ny CEO Dana McNabb fra 1/1-2027 kan give en turnaround-fortælling"
+      ],
+      "bear": [
+        "Lukkede præcis på 52-ugers lav ($29,93) uden fundet støtte, -13,2% på 20 dage",
+        "14% under SMA200 og MACD -1,07; vækstproblemer i emballerede fødevarer",
+        "CEO-skift giver risiko for, at forventninger nulstilles tidligt"
+      ],
+      "summary": "Et fald på 13% i en defensiv aktie er usædvanligt og tyder på fundamental skuffelse, ikke støj. +10% ($32,9) svarer til midterbåndet, men et CEO-skifte om få dage øger risikoen for lavere mål. Ingen nyheder efter 30/9, så årsagen er ubekræftet.",
+      "key_risk": "Ny ledelse sænker guidance eller udbytteambitioner i begyndelsen af 2027.",
+      "screener_score": 75.0
+    },
+    "ARE": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "+2,1% på 5 dage, mens de øvrige oversolgte kandidater falder: begyndende stabilisering",
+        "Q2 slog FFO-estimater (+4,85%) med over 1 mio. kvadratfod udlejet; guidance-midtpunkt $6,40 giver ca. 6x AFFO"
+      ],
+      "bear": [
+        "17% under SMA200, SMA50 under SMA200 og MACD -1,28",
+        "Svagt marked for laboratorieejendomme og faldende lejeniveauer ved genudlejning"
+      ],
+      "summary": "Billig på guidet AFFO, men multiplen afspejler tvivl om indtjeningen holder. Volumen på 19x er ekstrem, men faldt sammen med kvartalsudløb/indeksrebalancering 18/12 og bør ikke læses som akkumulering. +10% ($42,3) kræver lukning over SMA50 ($41,82).",
+      "key_risk": "Nye nedskrivninger eller lavere udlejning giver FFO-nedjustering; højere renter rammer REIT'er dobbelt.",
+      "screener_score": 74.0
+    },
+    "BLDR": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BEAR",
+      "confidence": 6,
+      "bull": [
+        "RSI 20,2: oversolgt med plads til teknisk rebound mod midterbåndet ($55,38)",
+        "-64% fra top, så cyklisk lavpunkt er delvist indregnet"
+      ],
+      "bear": [
+        "33% under SMA200 ($70,52) med SMA50 langt under SMA200: klar strukturel nedtrend",
+        "-12,6% på 5 dage; faldt fra $57,68 i midten af september til $47,27",
+        "Direkte eksponeret mod boligbyggerne, som alle falder samtidig"
+      ],
+      "summary": "Byggematerialer følger boligbyggernes aktivitet med forsinkelse, så svagheden i LEN/DHI/NVR er et dårligt ledende signal. +10% ($52) er muligt som rebound, men uden katalysator. Volumen (1,3x) er heller ikke udtryk for kapitulation. Undgå.",
+      "key_risk": "Længerevarende fald i boligbyggeri kombineret med gæld presser indtjeningen yderligere.",
+      "screener_score": 72.0
+    },
+    "CSCO": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "+38,3% på 20 dage og 1% fra 52-ugers top på 3,6x volumen: meget stærkt momentum",
+        "AI-infrastruktur-ordrer og en FY2027-outlook, som UBS kaldte konservativ (aug.)",
+        "MACD +6,32 og 25% over SMA200"
+      ],
+      "bear": [
+        "RSI 87,8 og stokastik 96: den mest overkøbte i settet",
+        "23% over SMA50 og ved øvre bånd ($132,57); midterbåndet ligger 16% nede"
+      ],
+      "summary": "Trenden og AI-tesen er positiv, men en stor, moden aktie bevæger sig sjældent 38% på en måned uden konsolidering. +10% ($144) kræver fortsat ekstremt momentum. Bedre risk/reward ved pullback til ca. $115-120. Rallyets konkrete årsag er ikke dækket af vores nyheder (senest 13/8).",
+      "key_risk": "Skarp tilbagevenden mod midterbåndet ($109) ved gevinsthjemtagning eller svækket AI-stemning.",
+      "screener_score": 72.0
+    },
+    "APP": {
+      "tier": "deep",
+      "scout": true,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "+9,25% på 2,4x volumen og tilbage over SMA200 ($403,94): bekræftet trendskifte",
+        "53% omsætningsvækst og rekordmarginer i Q2; forbrugervertikalen er ny vækstmotor",
+        "Stadig 33% under toppen, så der er plads opad ved fortsat eksekvering"
+      ],
+      "bear": [
+        "Kurs over øvre bånd ($482,79), RSI 71 og 39% over SMA50",
+        "ATR $28,5 (5,8% pr. dag) kræver et bredt stop",
+        "Analytikere stiller spørgsmål ved, hvor holdbar algoritme-fordelen er"
+      ],
+      "summary": "Scout: den kandidat med mest reel vækst, og en mulig kommende vinder. SMA50 er dog endnu under SMA200, og et køb efter +30% på 20 dage er dårlig timing. +10% ($541) er opnåeligt på momentum; et retest af $440-460 ville gøre den til BULL.",
+      "key_risk": "Høj beta: skuffende annonceefterspørgsel eller regulering kan give fald på 20%+.",
+      "screener_score": 64.0
+    },
+    "CHTR": {
+      "tier": "deep",
+      "scout": true,
+      "verdict": "NEUTRAL",
+      "confidence": 4,
+      "bull": [
+        "+38% på 20 dage og +6,2% fredag; over SMA50 og SMA200 ($152,80) med MACD +12,7",
+        "28% under toppen, og høj gearing forstærker opsiden, hvis driften stabiliseres"
+      ],
+      "bear": [
+        "UBS ventede større bredbåndstab i Q3; fiber- og prispres er strukturelt",
+        "RSI 75 og 37% over SMA50; den laveste screenerscore blandt scouts (31)"
+      ],
+      "summary": "Scout: voldsomt rebound, men intet i nyhederne (senest 28/9) viser en bedring i forretningen. Det kan være short-dækning eller en selskabsnyhed, vi mangler. +10% ($202) kræver brud over øvre bånd ($193,88). Mere gearet situation end kommende kvalitetsvinder.",
+      "key_risk": "Fortsat abonnenttab med høj gæld; rallyet kan falde helt tilbage mod SMA200.",
+      "screener_score": 31.0
+    },
+    "PANW": {
+      "tier": "deep",
+      "scout": true,
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "Sundeste trend blandt scouts: SMA50 ($381,98) langt over SMA200 ($307,11), 3,2% fra 52-ugers top",
+        "+10,8% på 5 dage med 1,9x volumen, MACD +27,6",
+        "AI-drevne trusler løfter efterspørgslen på cybersikkerhedsplatforme"
+      ],
+      "bear": [
+        "RSI 70,6 og 28% over SMA50: strakt efter +35% på 20 dage",
+        "Høj værdiansættelse og ambitiøs integrationsplan giver lille fejlmargin"
+      ],
+      "summary": "Scout: allerede en vinder, og momentum er mere etableret end i APP og CHTR. +10% ($536) kræver udbrud over toppen ved ca. $503. BULL på trend, men indgang bør ske delvist eller på pullback mod $445-460, da ATR er $27. Nyhederne er fra juli og kan ikke bekræfte det seneste ryk.",
+      "key_risk": "Multipelkontraktion eller svag guidance efter et næsten lodret rally.",
+      "screener_score": 62.0
+    },
+    "IDXX": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BULL",
+      "confidence": 7,
+      "bull": [
+        "22,5% over SMA200, 8,9% over SMA50 og kun 3,2% fra 52-ugers top",
+        "RSI 50,8: konsolidering uden at være overkøbt, MACD +11,96",
+        "Hævet 2026 EPS-outlook på tilbagevendende diagnostikindtægter og bedre marginer"
+      ],
+      "bear": [
+        "Færre dyrlægebesøg i USA begrænser volumenvæksten",
+        "Fladt 5-dages momentum (0,0%)"
+      ],
+      "summary": "Holding (købt 687,02, stop 639,71, mål 760): tesen er intakt, og risk/reward er blandt de bedste i settet. Målet på 760 ligger ca. 7% oppe; +10% ($782) kræver brud over toppen ved ca. $734. Behold.",
+      "key_risk": "Yderligere fald i dyrlægebesøg rammer en højt prissat aktie; SMA50 ($653) er første støtte.",
+      "screener_score": 40.0
+    },
+    "JNJ": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BULL",
+      "confidence": 6,
+      "bull": [
+        "RSI 26 tæt på SMA200 ($250,60): oversolgt defensiv kvalitet ved naturlig støtte",
+        "+0,5% fredag efter fald tyder på begyndende stabilisering",
+        "Defensiv medicinal- og medtech-indtjening med lav konjunkturfølsomhed"
+      ],
+      "bear": [
+        "MACD -4,33 og 4,6% under SMA50 ($266,46): kortsigtet trend er ned",
+        "Ingen nyheder i videnbasen til at forklare korrektionen"
+      ],
+      "summary": "Holding: pullback i en langsigtet optrend, så længe SMA200 holder. +10% ($279,5) svarer til øvre bånd og tager realistisk nogle måneder; SMA50 er første mål (+5%). Behold, men revurder ved lukning klart under $250.",
+      "key_risk": "Lukning under SMA200/nedre bånd ($250) ville bryde optrenden; retssager og patentudløb er de fundamentale risici.",
+      "screener_score": 28.0
+    },
+    "LDOS": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 6,
+      "bull": [
+        "+3,2% fredag på 3,6x volumen og over både SMA50 ($132,60) og SMA200 ($132,01)",
+        "RSI 62 med MACD +1,78: positivt momentum uden overkøb",
+        "Rekordomsætning, hævet guidance og book-to-bill på 2,2 i forsvarssegmentet (Q2)"
+      ],
+      "bear": [
+        "Kun ca. 1,4% til planens kursmål på $141, så resterende opside i planen er lille",
+        "Usikkerhed om VA-incitamenter og MHS Genesis; føderal budgetrisiko"
+      ],
+      "summary": "Holding (købt 128,25): i ca. 8% gevinst og tæt på målet. +10% ($153) kræver brud over øvre bånd ($147), hvilket forudsætter nye kontrakter. Handelsrutinen bør enten tage gevinst nær 141 eller hæve mål og stop bevidst, fx stop omkring SMA200.",
+      "key_risk": "Kontrakttab eller budgetstop i den føderale sektor.",
+      "screener_score": 46.0
+    },
+    "PM": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "+1,1% fredag og +0,8% på 5 dage: stabilisering over nedre bånd ($176,30)",
+        "Defensiv indtjening med vækst i røgfri produkter (IQOS/ZYN)"
+      ],
+      "bear": [
+        "Under SMA50 ($193,77) og marginalt under SMA200 ($181,80), MACD -3,67",
+        "Ingen nyheder i videnbasen; lav screenerscore (12)"
+      ],
+      "summary": "Holding (købt 183,95, stop 176, mål 200): kursen ligger lige ved SMA200, som er det afgørende niveau. +10% ($199) kræver genvinding af SMA50. Behold med uændret stop, da nedsiden til stop kun er ca. 3%; en lukning over $184 ville forbedre billedet.",
+      "key_risk": "Lukning under $176 bekræfter brud på SMA200; regulering af nikotinposer og valuta.",
+      "screener_score": 12.0
+    },
+    "V": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "BULL",
+      "confidence": 7,
+      "bull": [
+        "19,5% over SMA200 og 2,7% over SMA50, 3% fra 52-ugers top",
+        "RSI 49,5: momentum er nulstillet uden at trenden er brudt; MACD +2,91",
+        "Kapitallet betalingsnetværk med høje marginer"
+      ],
+      "bear": [
+        "Fladt på 5 dage (-0,3%), så udbruddet mangler",
+        "Regulering og alternative betalingsformer er vedvarende risici; ingen friske nyheder"
+      ],
+      "summary": "Holding (købt 424,39): stabil optrend med lav volatilitet (ATR 1,8%). Udbrud over ca. $441 åbner for ny top; +10% ($471) er realistisk på 3-6 måneder frem for uger. Behold.",
+      "key_risk": "Regulatorisk indgreb mod gebyrer eller tydeligt svagere forbrug; SMA50 ($417) er første støtte.",
+      "screener_score": 30.0
+    },
+    "WAB": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "Over SMA200 ($274,78), og kun 8% fra 52-ugers top",
+        "Q2-omsætning +17,5%, hævet guidance og stor flerårig ordrebeholdning"
+      ],
+      "bear": [
+        "Under SMA50 ($287,47) og midterbåndet, MACD -2,21, RSI 39,6",
+        "-1,2% på 5 dage: mangler købsinteresse på kort sigt"
+      ],
+      "summary": "Holding: fundamentet er stærkt, men aktien driver sidelæns til svagt ned. +10% ($311) kræver ny top over ca. $308 og sandsynligvis et nyt regnskab som katalysator. Behold, så længe SMA200 holder.",
+      "key_risk": "Lukning under SMA200 ($275) eller udskudte lokomotivordrer fra godsbanerne.",
+      "screener_score": 20.0
+    },
+    "ZBH": {
+      "tier": "deep",
+      "scout": false,
+      "verdict": "NEUTRAL",
+      "confidence": 5,
+      "bull": [
+        "10,8% over SMA200 ($93,57) og stadig over SMA50 ($102,11)",
+        "RSI 35 og stokastik 20 nær nedre bånd ($101,74): mulig støttezone"
+      ],
+      "bear": [
+        "-2,8% på 5 dage og kun 1,6% over SMA50, hvor planens exit-betingelse udløses",
+        "MACD næsten nul (0,48): momentum fader; konkurrence fra robotkirurgi"
+      ],
+      "summary": "Holding (købt 107,32, stop 99,90, mål 120): optrenden er intakt, men marginen er tynd. +10% ($114) kræver brud over øvre bånd ($111,21). Behold over SMA50; en lukning under ca. $102 udløser planens exit og bør respekteres.",
+      "key_risk": "Brud under SMA50 og derefter stop på $99,90; svagere procedurevolumen.",
+      "screener_score": 35.0
+    }
+  }
+}
