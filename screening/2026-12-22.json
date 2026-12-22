@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-22",
+  "screened_at": "2026-12-22T07:15:41Z",
+  "price_data_date": "2026-12-21",
+  "universe_size": 25,
+  "indicator_method": "yfinance_historical",
+  "selected": [
+    {
+      "priority": 1,
+      "symbol": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "score": 55.8,
+      "price": 269.6,
+      "pct_1d": -1.23,
+      "pct_5d": -3.33,
+      "pct_20d": 1.22,
+      "volume_ratio": 0.97,
+      "rsi_proxy": 32.9,
+      "stoch_proxy": 7.6,
+      "bb_position": -2.2,
+      "sma50_vs_price": -0.97,
+      "sma200_vs_price": -2.69,
+      "macd_line": 0.5047,
+      "atr": 7.9821,
+      "momentum_divergence": -4.55,
+      "pe_forward": 11.851774,
+      "pct_from_52w_high": -34.24,
+      "pct_from_52w_low": 20.22,
+      "sector": "Healthcare",
+      "earnings_growth": -0.158,
+      "revenue_growth": 0.056,
+      "div_yield": 4.29,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "SIGNIFICANT DRAWDOWN: -34.2% from 52w high",
+        "MOMENTUM: -3.3% in 5 days",
+        "STOCHASTIC OVERSOLD: Stoch proxy 8 \u2014 price near annual support floor (RSI proxy 33)",
+        "DEEP VALUE: Fwd PE 11.9x vs sector norm 25x \u2014 53% discount"
+      ],
+      "screening_rationale": "NOVO-B.CO: forward PE 11.9x represents a 53% discount to Healthcare sector norm (25x); RSI proxy (33) and stochastic (8) in oversold territory support a bounce thesis; price is -1.0% vs SMA50."
+    },
+    {
+      "priority": 2,
+      "symbol": "GN.CO",
+      "name": "GN Store Nord",
+      "score": 48.5,
+      "price": 141.0,
+      "pct_1d": 1.92,
+      "pct_5d": 6.05,
+      "pct_20d": 21.03,
+      "volume_ratio": 0.69,
+      "rsi_proxy": 75.1,
+      "stoch_proxy": 100.0,
+      "bb_position": 91.5,
+      "sma50_vs_price": 17.83,
+      "sma200_vs_price": 37.85,
+      "macd_line": 5.6499,
+      "atr": 3.2893,
+      "momentum_divergence": -14.98,
+      "pe_forward": 29.790138,
+      "pct_from_52w_high": 0.0,
+      "pct_from_52w_low": 65.65,
+      "sector": "Technology",
+      "earnings_growth": 3.832,
+      "revenue_growth": 0.025,
+      "div_yield": 0.0,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "NEAR 52W HIGH: 0.0% \u2014 breakout territory",
+        "MOMENTUM: +6.0% in 5 days \u2014 continued BUYING pressure",
+        "MOMENTUM DIVERGENCE: 5d/20d gap -15.0pp \u2014 emerging trend shift",
+        "OVERBOUGHT: RSI proxy 75, Stoch proxy 100 \u2014 stretched, potential pullback",
+        "STRONG EARNINGS GROWTH: +383% YoY \u2014 fundamental tailwind"
+      ],
+      "screening_rationale": "GN.CO: a 6.0% five-day rally (20d: +21.0%) reveals strong directional pressure; stock is pressing against its 52-week high at 0.0% \u2014 breakout watch; forward PE 29.8x represents a 35% premium to Technology sector norm (22x); +383% earnings growth underpins the fundamental case; price is +17.8% vs SMA50."
+    },
+    {
+      "priority": 3,
+      "symbol": "ROCK-B.CO",
+      "name": "Rockwool B",
+      "score": 44.8,
+      "price": 171.2,
+      "pct_1d": 0.47,
+      "pct_5d": -3.77,
+      "pct_20d": -18.71,
+      "volume_ratio": 0.48,
+      "rsi_proxy": 49.4,
+      "stoch_proxy": 33.1,
+      "bb_position": 39.0,
+      "sma50_vs_price": -10.49,
+      "sma200_vs_price": -12.2,
+      "macd_line": -6.3956,
+      "atr": 4.6857,
+      "momentum_divergence": 14.94,
+      "pe_forward": 12.94909,
+      "pct_from_52w_high": -27.21,
+      "pct_from_52w_low": 3.16,
+      "sector": "Industrials",
+      "earnings_growth": -0.333,
+      "revenue_growth": 0.028,
+      "div_yield": 2.44,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "NEAR 52W LOW: +3.2% above annual support \u2014 critical level",
+        "MOMENTUM: -3.8% in 5 days",
+        "MOMENTUM DIVERGENCE: 5d/20d gap +14.9pp \u2014 emerging trend shift",
+        "UNDERVALUED: Fwd PE 12.9x vs sector norm 18x \u2014 28% discount"
+      ],
+      "screening_rationale": "ROCK-B.CO: price sits just +3.2% above the 52-week low (165.96) \u2014 a key decision zone; forward PE 12.9x represents a 28% discount to Industrials sector norm (18x); -33% earnings decline warrants caution but may create a contrarian entry; price is -10.5% vs SMA50."
+    },
+    {
+      "priority": 4,
+      "symbol": "COLO-B.CO",
+      "name": "Coloplast B",
+      "score": 44.2,
+      "price": 470.1,
+      "pct_1d": -0.3,
+      "pct_5d": -2.16,
+      "pct_20d": -2.52,
+      "volume_ratio": 0.9,
+      "rsi_proxy": 42.0,
+      "stoch_proxy": 19.7,
+      "bb_position": 13.8,
+      "sma50_vs_price": -1.2,
+      "sma200_vs_price": 11.75,
+      "macd_line": -1.4047,
+      "atr": 9.2714,
+      "momentum_divergence": 0.36,
+      "pe_forward": 17.546787,
+      "pct_from_52w_high": -19.53,
+      "pct_from_52w_low": 27.16,
+      "sector": "Healthcare",
+      "earnings_growth": 0.356,
+      "revenue_growth": 0.072,
+      "div_yield": 4.88,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "MOMENTUM: -2.2% in 5 days",
+        "OVERSOLD: RSI proxy 42, Stoch proxy 20 \u2014 watch for reversal",
+        "UNDERVALUED: Fwd PE 17.5x vs sector norm 25x \u2014 30% discount",
+        "STRONG EARNINGS GROWTH: +36% YoY \u2014 fundamental tailwind"
+      ],
+      "screening_rationale": "COLO-B.CO: forward PE 17.5x represents a 30% discount to Healthcare sector norm (25x); +36% earnings growth underpins the fundamental case; price is -1.2% vs SMA50."
+    },
+    {
+      "priority": 5,
+      "symbol": "NNIT.CO",
+      "name": "NNIT",
+      "score": 43.0,
+      "price": 36.8,
+      "pct_1d": -0.94,
+      "pct_5d": -1.47,
+      "pct_20d": -4.04,
+      "volume_ratio": 1.53,
+      "rsi_proxy": 43.8,
+      "stoch_proxy": 21.4,
+      "bb_position": 5.5,
+      "sma50_vs_price": -6.83,
+      "sma200_vs_price": -7.97,
+      "macd_line": -0.5135,
+      "atr": 1.0143,
+      "momentum_divergence": 2.57,
+      "pe_forward": 9.484535,
+      "pct_from_52w_high": -28.4,
+      "pct_from_52w_low": 11.35,
+      "sector": "Technology",
+      "earnings_growth": null,
+      "revenue_growth": -0.067,
+      "div_yield": 0.0,
+      "indicator_method": "yfinance_historical",
+      "screening_signals": [
+        "VOLUME ELEVATED: 1.53x avg \u2014 above-normal interest",
+        "OVERSOLD: RSI proxy 44, Stoch proxy 21 \u2014 watch for reversal",
+        "DEEP VALUE: Fwd PE 9.5x vs sector norm 22x \u2014 57% discount"
+      ],
+      "screening_rationale": "NNIT.CO: volume running at 1.5x the daily average signals institutional-scale activity; forward PE 9.5x represents a 57% discount to Technology sector norm (22x); price is -6.8% vs SMA50."
+    }
+  ],
+  "all_scores": [
+    {
+      "symbol": "NOVO-B.CO",
+      "name": "Novo Nordisk B",
+      "score": 55.8
+    },
+    {
+      "symbol": "GN.CO",
+      "name": "GN Store Nord",
+      "score": 48.5
+    },
+    {
+      "symbol": "ROCK-B.CO",
+      "name": "Rockwool B",
+      "score": 44.8
+    },
+    {
+      "symbol": "COLO-B.CO",
+      "name": "Coloplast B",
+      "score": 44.2
+    },
+    {
+      "symbol": "NNIT.CO",
+      "name": "NNIT",
+      "score": 43.0
+    },
+    {
+      "symbol": "VWS.CO",
+      "name": "Vestas Wind Systems",
+      "score": 37.8
+    },
+    {
+      "symbol": "NSIS-B.CO",
+      "name": "Novonesis B",
+      "score": 35.9
+    },
+    {
+      "symbol": "DEMANT.CO",
+      "name": "Demant",
+      "score": 35.3
+    },
+    {
+      "symbol": "MAERSK-B.CO",
+      "name": "A.P. M\u00f8ller-M\u00e6rsk B",
+      "score": 33.6
+    },
+    {
+      "symbol": "ISS.CO",
+      "name": "ISS",
+      "score": 32.6
+    },
+    {
+      "symbol": "PNDORA.CO",
+      "name": "Pandora",
+      "score": 30.6
+    },
+    {
+      "symbol": "RBREW.CO",
+      "name": "Royal Unibrew",
+      "score": 29.2
+    },
+    {
+      "symbol": "TRYG.CO",
+      "name": "Tryg",
+      "score": 28.7
+    },
+    {
+      "symbol": "MAERSK-A.CO",
+      "name": "A.P. M\u00f8ller-M\u00e6rsk A",
+      "score": 28.0
+    },
+    {
+      "symbol": "DSV.CO",
+      "name": "DSV",
+      "score": 27.2
+    },
+    {
+      "symbol": "CARL-B.CO",
+      "name": "Carlsberg B",
+      "score": 26.3
+    },
+    {
+      "symbol": "DANSKE.CO",
+      "name": "Danske Bank",
+      "score": 25.7
+    },
+    {
+      "symbol": "BAVA.CO",
+      "name": "Bavarian Nordic",
+      "score": 24.7
+    },
+    {
+      "symbol": "ORSTED.CO",
+      "name": "\u00d8rsted",
+      "score": 17.2
+    },
+    {
+      "symbol": "FLS.CO",
+      "name": "FLSmidth",
+      "score": 17.0
+    },
+    {
+      "symbol": "AMBU-B.CO",
+      "name": "Ambu B",
+      "score": 14.2
+    },
+    {
+      "symbol": "ALSYDB.CO",
+      "name": "Sydbank",
+      "score": 12.1
+    },
+    {
+      "symbol": "GMAB.CO",
+      "name": "Genmab",
+      "score": 11.9
+    },
+    {
+      "symbol": "JYSK.CO",
+      "name": "Jyske Bank",
+      "score": 10.1
+    },
+    {
+      "symbol": "NDA-DK.CO",
+      "name": "Nordea Bank",
+      "score": 7.9
+    }
+  ]
+}
