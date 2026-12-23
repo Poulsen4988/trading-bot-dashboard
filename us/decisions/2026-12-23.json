@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-23",
+  "market_summary": "Kurserne er lukkekurser fra 22/12, så dagens handel 23/12 er ikke med. S&P 500 steg 0,7% den dag og 5,2% på 5 dage, mens chipudstyr og chipdesign faldt kraftigt af ukendt årsag. Alle syv positioner holdes, og stop hæves på IDXX (690) og V (415). Ingen nye køb: HLT er eneste nye BULL-kandidat, men vendingen er ikke bekræftet (under SMA50 på forhøjet salgsvolumen), og sektoren har 0 vindere i 5 lukkede handler.",
+  "decisions": [
+    {
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 103.71,
+      "confidence": 50,
+      "reasoning": "Kursen er 1,1% over SMA50 (ca. $102,6), så planens exit er ikke udløst på lukkekursen 22/12. Relativ svaghed mod sektoren gør marginen tynd; en bekræftet lukning under SMA50 betyder salg.",
+      "bull": [
+        "10,7% over SMA200 og fortsat over SMA50 ($102,6)",
+        "+0,8% seneste dag, og 7,9% fra 52-ugers top"
+      ],
+      "bear": [
+        "-0,9% på 5 dage, mens sundhedssektoren steg 3,1%",
+        "20% oppe i Bollinger-båndet; MACD er faldet til omkring nul"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Defensiv ortopædi i stabil optrend.",
+        "price_target": 120,
+        "stop_loss": 99.9,
+        "expected_return_pct": 15.7,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (99,90) eller lukning under SMA50 (ca. $102,6); tag gevinst nær 120."
+      }
+    },
+    {
+      "symbol": "LDOS",
+      "name": "Leidos",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 139.66,
+      "confidence": 64,
+      "reasoning": "+8,9% og opgraderet til BULL: over både SMA50 og SMA200 med positivt momentum. Stop 131 sikrer en lille gevinst ved stop-kursen; det hæves først ved lukning over ca. $146.",
+      "bull": [
+        "Over både SMA50 ($133,3) og SMA200 ($131,6), og SMA50 ligger nu øverst",
+        "+13,5% på 20 dage med positiv MACD og RSI 62",
+        "Rekordomsætning i Q2, hævet guidance og book-to-bill på 2,2 i forsvar"
+      ],
+      "bear": [
+        "Usikkerhed om VA-incitamenter og MHS Genesis (august)",
+        "31% under 52-ugers top og modstand ved øvre bånd ($145,9)"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Forsvars-/IT-kontraktør med stabil vækst.",
+        "price_target": 152,
+        "stop_loss": 131,
+        "expected_return_pct": 8.8,
+        "timeframe": "1-3 måneder",
+        "exit_conditions": "Sælg ved stop-brud (131), lukning under SMA200 ($132) eller budgetstop/kontrakttab; tag gevinst nær 152."
+      }
+    },
+    {
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 724.95,
+      "confidence": 66,
+      "reasoning": "Tesen er intakt, men der er kun 4,8% til målet mod 10,3% til det gamle stop. Stoppet hæves fra 650 til 690 (ca. 2,3x ATR under kursen), så det ligger lige over købskursen 687,02.",
+      "bull": [
+        "24,7% over SMA200 og 9,7% over SMA50, 1,3% fra 52-ugers top (ca. $734)",
+        "+5% på 5 dage med RSI 52: ikke overkøbt på RSI",
+        "EPS-outlook for 2026 hævet i august på tilbagevendende diagnostikvækst"
+      ],
+      "bear": [
+        "Stochastic 89 og 85% oppe i Bollinger-båndet på lav volumen (0,63x)",
+        "Svagere trafik hos amerikanske dyrlæger"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Kvalitets-compounder i dyresundhed i sund optrend.",
+        "price_target": 760,
+        "stop_loss": 690,
+        "expected_return_pct": 4.8,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (690); tag gevinst nær 760."
+      }
+    },
+    {
+      "symbol": "PM",
+      "name": "Philip Morris International",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 182.46,
+      "confidence": 50,
+      "reasoning": "Kursen har genvundet SMA200 (ca. $181,9) med lille margin og ligger 3,5% over stoppet. Forholdet mellem mål og stop er fortsat godt; hold uden at købe op, da vendingen ikke er bekræftet.",
+      "bull": [
+        "Tilbage over SMA200 ($181,9) med +1% seneste dag",
+        "9,6% til mål mod 3,5% til stop: ca. 2,7 gange",
+        "Vækst i røgfri produkter og defensiv indtjening"
+      ],
+      "bear": [
+        "5,5% under SMA50 ($193,0) og stadig under midterbåndet ($183,6)",
+        "MACD -3,2, og reboundet sker på lav volumen (0,65x)"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Defensiv kvalitet med vækst i røgfri produkter.",
+        "price_target": 200,
+        "stop_loss": 176,
+        "expected_return_pct": 9.6,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (176); tag gevinst nær 200."
+      }
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 438.72,
+      "confidence": 71,
+      "reasoning": "Stærkeste trend i porteføljen, 0,6% fra 52-ugers top og 22% over SMA200. Stoppet hæves fra 405 til 415 (ca. 3x ATR), så afstanden til stop (5,4%) er mindre end til målet (6,4%).",
+      "bull": [
+        "0,6% fra 52-ugers top (ca. $441,5), 22% over SMA200 og 4,8% over SMA50",
+        "+5,2% på 5 dage, og Mastercard bekræfter med +4,7%",
+        "RSI 55, positiv MACD og lav volatilitet (ATR 1,8%)"
+      ],
+      "bear": [
+        "Stochastic 90 og 89% oppe i båndet på kun 0,58x volumen: udbruddet er ikke bekræftet",
+        "Regulering af gebyrer og alternative betalingsformer"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Betalingsnetværk-compounder i optrend.",
+        "price_target": 467,
+        "stop_loss": 415,
+        "expected_return_pct": 6.4,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (415) eller negativ interchange-nyhed; tag gevinst nær 467."
+      }
+    },
+    {
+      "symbol": "WAB",
+      "name": "Wabtec",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 285.09,
+      "confidence": 56,
+      "reasoning": "3,6% over SMA200 med +3,2% på 5 dage, hævet guidance og stor ordrebog. Mangler stadig at genvinde SMA50 (ca. $287,4), men tesen er intakt.",
+      "bull": [
+        "+3,2% på 5 dage og 3,6% over SMA200 ($275,2)",
+        "Q2-omsætning +17,5%, hævet guidance og voksende ordrebeholdning",
+        "RSI 34,7 giver plads opad"
+      ],
+      "bear": [
+        "Stadig under SMA50 ($287,4) og midterbånd ($288,7); MACD -1,9",
+        "Halter lidt efter industrisektoren (+4,0% på 5 dage) på lav volumen"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Kvalitets-industrial med flerårig ordrebog.",
+        "price_target": 310,
+        "stop_loss": 259.6,
+        "expected_return_pct": 8.7,
+        "timeframe": "3-6 måneder",
+        "exit_conditions": "Sælg ved stop-brud (259,60) eller lukning tydeligt under SMA200; tag gevinst nær 310."
+      }
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "action": "HOLD",
+      "shares": 0,
+      "price": 254.42,
+      "confidence": 54,
+      "reasoning": "Holder SMA200 (ca. $250,8) med RSI 27, men følger ikke sektorens fremgang. Exit er ikke udløst; der købes ikke op, da Health Care allerede udgør ca. 30% af porteføljen.",
+      "bull": [
+        "1,5% over SMA200 ($250,8) med RSI 27: oversolgt ved langsigtet støtte",
+        "9,3% til mål mod 5,3% til stop: ca. 1,8 gange",
+        "Bred, defensiv indtjening"
+      ],
+      "bear": [
+        "-5,3% på 20 dage og -0,5% på 5 dage, mens sundhedssektoren steg 3,1%",
+        "MACD -4,4 og ingen friske nyheder"
+      ],
+      "investment_plan": {
+        "term": "medium",
+        "basis": [
+          "technical",
+          "fundamental"
+        ],
+        "thesis": "Mean-reversion i defensiv kvalitets-optrend: oversolgt ved SMA200-støtte, rebound mod SMA50 og senere ny top.",
+        "price_target": 278,
+        "stop_loss": 241,
+        "expected_return_pct": 9.3,
+        "timeframe": "2-4 måneder",
+        "exit_conditions": "Sælg ved stop-brud (241) eller lukning tydeligt under SMA200; delgevinst ved SMA50 ($266), fuld gevinst nær 278."
+      }
+    }
+  ]
+}
