@@ -24,7 +24,7 @@ lander dem på main (aldrig data.json eller kode). Landede decisions trigger
 `execute_decisions.yml`. Test: `python scripts/land_output.py --selftest`.
 
 ## VIGTIGT: Filstruktur
-Al kode ligger **udelukkende på GitHub** — den lokale mappe indeholder kun denne fil.
+Al kode ligger **udelukkende på GitHub** — også denne fil, som ikke findes i den lokale mappe.
 
 | Hvad | Hvor |
 |------|------|
