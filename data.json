@@ -10661,43 +10661,42 @@
         }
       ],
       "technical": {
-        "screening_date": "2026-12-22",
-        "score": 55.8,
-        "rsi_proxy": 32.9,
-        "stoch_proxy": 7.6,
-        "bb_position": -2.2,
-        "sma50_vs_price": -0.97,
-        "sma200_vs_price": -2.69,
-        "macd_line": 0.5047,
-        "atr": 7.9821,
-        "momentum_divergence": -4.55,
+        "screening_date": "2026-12-23",
+        "score": 42.4,
+        "rsi_proxy": 39.2,
+        "stoch_proxy": 21.1,
+        "bb_position": 17.4,
+        "sma50_vs_price": 0.32,
+        "sma200_vs_price": -1.37,
+        "macd_line": 0.127,
+        "atr": 7.8321,
+        "momentum_divergence": 0.11,
         "indicator_method": "yfinance_historical",
         "signals": [
-          "SIGNIFICANT DRAWDOWN: -34.2% from 52w high",
-          "MOMENTUM: -3.3% in 5 days",
-          "STOCHASTIC OVERSOLD: Stoch proxy 8 — price near annual support floor (RSI proxy 33)",
-          "DEEP VALUE: Fwd PE 11.9x vs sector norm 25x — 53% discount"
+          "SIGNIFICANT DRAWDOWN: -33.3% from 52w high",
+          "OVERSOLD: RSI proxy 39, Stoch proxy 21 — watch for reversal",
+          "DEEP VALUE: Fwd PE 12.0x vs sector norm 25x — 52% discount"
         ],
-        "rationale": "NOVO-B.CO: forward PE 11.9x represents a 53% discount to Healthcare sector norm (25x); RSI proxy (33) and stochastic (8) in oversold territory support a bounce thesis; price is -1.0% vs SMA50."
+        "rationale": "NOVO-B.CO: forward PE 12.0x represents a 52% discount to Healthcare sector norm (25x); price is +0.3% vs SMA50."
       },
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "BULL",
         "confidence": 5,
         "bull": [
-          "FDA-godkendelse af Glemway (CagriSema) 17/12 og højere dosis oral Ozempic 3/12 styrker pipeline og 2027-vækstcase",
-          "Forward P/E 11,9x mod sektornorm 25x og 4,3% direkte udbytte giver værdiansættelsesstøtte",
-          "Helårsforventningerne blev løftet 4/11 med Q3 justeret driftsresultat +27% i faste kurser",
-          "Teknisk oversolgt: RSI 33, stokastisk 8 og kurs under nedre Bollinger-bånd"
+          "FDA godkendte Glemway (CagriSema) 17/12, og Ozempic-pillen fik godkendt en højere dosis 3/12",
+          "Q3 gav opjusterede forventninger og 27% højere justeret driftsresultat ved faste kurser",
+          "Forward PE på 12,0x og udbytte på 4,3% giver værdistøtte",
+          "Kursen steg 1,4% og er netop tilbage over SMA50 (272,6)"
         ],
         "bear": [
-          "Kursen (269,6) er nu faldet under både SMA50 (272,2) og SMA200 (277,1) — 'sell the news' efter godkendelsen",
-          "Forventet indtjening er under pres: forward P/E er højere end trailing, og indtjeningsvæksten er -16%",
-          "Fortsat fald mod 262 (ca. 1 ATR væk) vil bekræfte et trendbrud"
+          "Aktien er ikke steget på 5 dage trods FDA-godkendelsen, et tegn på skepsis i markedet",
+          "Kursen ligger fortsat under SMA200 (277,2) og 33% under 52-ugers top",
+          "Rapporteret indtjeningsvækst er negativ (-15,8%)"
         ],
-        "summary": "Casen er fundamentalt billig og styrket af to FDA-godkendelser, men markedet sælger på nyhederne, og kursen har mistet både SMA50 og SMA200. Oversolgte indikatorer taler for et rebound, men confidence sænkes, indtil SMA50 er genvundet. +10% (ca. 297) kræver positive tidlige signaler om Glemway-lanceringen eller stærk 2027-guidance.",
-        "key_risk": "Prispres på GLP-1 i USA og svag 2027-guidance; teknisk er brud under 262 den nære risiko."
+        "summary": "Casen er fundamentalt billig med to nye FDA-godkendelser, og generobringen af SMA50 er et første, men spinkelt, tegn på stabilisering. En lukning over SMA200 omkring 277 vil styrke signalet. +10% (ca. 301) kræver gode tidlige signaler fra Glemway-lanceringen eller stærk 2027-guidance.",
+        "key_risk": "Prispres og konkurrence i GLP-1-markedet eller svag 2027-guidance; brud under nedre Bollinger-bånd ved 270 vil bekræfte ny svaghed."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -10770,18 +10769,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "+7% på 5 dage har bragt kursen tilbage over SMA50 og 14% over SMA200"
+          "Stigning på 6,4% på 5 dage har bragt kursen tilbage over SMA50"
         ],
         "bear": [
-          "Forward P/E 15,9x over trailing 11,5x signalerer ventet lavere indtjening"
+          "Kursen nærmer sig øvre Bollinger-bånd ved 22.467 efter +14,7% på 20 dage"
         ],
-        "summary": "Bedre kortsigtet momentum, men kursen er kun lige over SMA50, og volumen er lav.",
-        "key_risk": "Fald i fragtraterne kan hurtigt vende momentum."
+        "summary": "Stærkt kortsigtet momentum, men kun 1% over SMA50 og høj volatilitet taler for at afvente bekræftelse.",
+        "key_risk": "Faldende fragtrater kan hurtigt vende momentum."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -10854,18 +10853,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
-        "confidence": 4,
+        "confidence": 5,
         "bull": [
-          "+6% på 5 dage og kurs 15% over SMA200"
+          "Stigning på 5,9% på 5 dage og kurs over både SMA50 og SMA200"
         ],
         "bear": [
-          "Lav volumen (0,5x) og kurs kun marginalt over SMA50"
+          "Volumen på 0,53x normalen giver svag bekræftelse af stigningen"
         ],
-        "summary": "Samme billede som B-aktien: forbedret momentum uden volumenbekræftelse.",
-        "key_risk": "Fald i fragtraterne samt lavere likviditet end B-aktien."
+        "summary": "Følger B-aktien med positivt momentum, men lavere likviditet gør den mindre attraktiv end MAERSK-B.",
+        "key_risk": "Faldende fragtrater kombineret med lav likviditet kan forstærke kursfald."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -10952,18 +10951,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Oversolgt med RSI 26 og stokastisk 14, mens kursen holder SMA50 på 1.400"
+          "RSI på 22 er stærkt oversolgt, mens kursen holder sig over SMA50 (1.405)"
         ],
         "bear": [
-          "Kurs 4% under SMA200 og 27% under 52-ugers top"
+          "Kursen ligger 3,5% under SMA200, og MACD er negativ"
         ],
-        "summary": "Oversolgt ved SMA50-støtte, men uden bekræftet vending.",
-        "key_risk": "Lukning klart under 1.400 åbner for fortsat fald."
+        "summary": "Oversolgt aktie med rebound-potentiale, men der mangler et klart vendingssignal.",
+        "key_risk": "Brud under SMA50 og nedre Bollinger-bånd ved 1.360 vil bekræfte ny svaghed."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11043,18 +11042,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
-        "confidence": 4,
+        "confidence": 5,
         "bull": [
-          "+11% på 20 dage og kurs over både SMA50 og SMA200"
+          "Stærkt momentum med +13,3% på 20 dage og kurs over både SMA50 og SMA200"
         ],
         "bear": [
-          "RSI 73 og stokastisk 81 er overkøbt, og 5-dages momentum er vendt negativt"
+          "RSI på 67 og en flad uge (+0,1%) tyder på, at stigningen mister fart"
         ],
-        "summary": "Stærkt rally er ved at miste fart efter overkøbte niveauer.",
-        "key_risk": "Tilbagefald mod SMA200 på ca. 147, især ved negative politiske nyheder."
+        "summary": "Trenden er vendt positivt, men efter den hurtige stigning er en konsolidering sandsynlig.",
+        "key_risk": "Politiske eller projektmæssige tilbageslag kan sende kursen tilbage under SMA200 ved 147."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11141,22 +11140,22 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "BULL",
         "confidence": 5,
         "bull": [
-          "Kurs 2% over SMA50 og 13% over SMA200 med positiv MACD",
-          "Forward P/E 14,4x og 13% indtjeningsvækst er en rimelig pris for en defensiv aktie",
-          "Kun 3% under 52-ugers top med udbytte på 2,8%"
+          "Kursen steg 0,8% og ligger 2,6% over SMA50 og 13% over SMA200",
+          "Forward PE på 14,5x og indtjeningsvækst på 13%",
+          "Defensiv profil med udbytte på 2,8%"
         ],
         "bear": [
-          "Fald på 1,6% seneste handelsdag bringer kursen (1.013) tæt på 1.000-niveauet og porteføljens stop",
           "Omsætningsvæksten er kun 2,6%",
-          "Ingen selskabsnyheder siden periodemeddelelsen 29/10"
+          "Kursen er faldet 1,5% på 5 dage, og momentum er aftaget",
+          "Ingen kendt selskabskatalysator før årsregnskabet"
         ],
-        "summary": "Den defensive optrend er intakt, men momentum aftager, og kursen er mindre end 1 ATR (16,6) fra 1.000. RSI på 64 er ikke ekstremt, så positionen kan holdes, så længe SMA50 (ca. 993) holder. +10% kræver stærkt årsregnskab med pris- og synergieffekter.",
-        "key_risk": "Brud under 1.000/SMA50 vil svække den tekniske case; svage ølvolumener er den fundamentale risiko."
+        "summary": "Den defensive optrend er intakt, og gårsdagens stigning giver lidt mere luft ned til 1.000. Uden katalysator ventes kursudviklingen at være rolig. +10% (ca. 1.124) kræver et årsregnskab med tydelige pris- og synergieffekter.",
+        "key_risk": "Svage volumener eller brud under 1.000 og SMA50 (995), som kun ligger omkring 1,5 ATR under kursen."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11208,22 +11207,22 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Q3 viste 6% organisk vækst, og guidance blev indsnævret mod den øvre ende",
-          "Kurs 22% over SMA200, så den langsigtede optrend er intakt",
-          "Stokastisk 4 og kurs under nedre Bollinger-bånd peger på kortsigtet oversalg"
+          "Kursen steg 1,7% og er tilbage lige over SMA50 (896,8)",
+          "Q3 gav 6% organisk vækst, og guidance blev indsnævret mod den øvre ende",
+          "Langsigtet optrend er intakt med kursen 24% over SMA200"
         ],
         "bear": [
-          "Fald på 7% på 5 dage og 2,6% seneste dag har sendt kursen under SMA50 (895)",
-          "Forward P/E 19x er højere end trailing 13x, hvilket indikerer ventet lavere indtjening",
-          "Julehandlen er en binær risiko, og stop-niveauet 870 er under 1 ATR (29,9) væk"
+          "Forward PE på 19,4x mod 13,3x trailing tyder på forventning om lavere indtjening",
+          "Aktien er faldet 2,4% på 5 dage, og ATR på ca. 29 kr. viser høj volatilitet",
+          "Følsom over for forbrugertillid, metalpriser og julesalg"
         ],
-        "summary": "Pandora har mistet SMA50 midt i den vigtigste salgsperiode uden nye selskabsnyheder, der forklarer faldet. Oversalget kan give et rebound, men risk/reward er forringet og positionen kræver tæt opfølgning. +10% (ca. 977) kræver stærke julesalgstal.",
-        "key_risk": "Svagt julesalg samt højere råvarepriser på ædelmetaller; brud under 870 er det tekniske faresignal."
+        "summary": "Pandora har generobret SMA50, men med under 1% margin og på lav volumen, så vendingen er ikke bekræftet. Julesalget afgør retningen, og positionen kræver tæt opfølgning. +10% (ca. 994) kræver stærke julesalgstal.",
+        "key_risk": "Skuffende julesalg eller marginpres fra metalpriser; brud under nedre Bollinger-bånd ved 890 kan accelerere faldet."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11261,21 +11260,21 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "BULL",
         "confidence": 6,
         "bull": [
-          "Kurs 5% over SMA50 og 13% over SMA200, under 1% fra 52-ugers top",
-          "Direkte udbytte på 5,0% og indtjeningsvækst på 11%",
-          "Lav volatilitet (ATR 1,2% af kursen) og RSI 59 uden overkøb"
+          "Ny 52-ugers top efter +1,2% i går og +3,6% på 5 dage",
+          "Stabil optrend 5,9% over SMA50 og 14% over SMA200, og RSI på 61 er ikke ekstrem",
+          "Udbytte på 5,0% og indtjeningsvækst på 10,7%"
         ],
         "bear": [
-          "Stokastisk 82 og nærhed til toppen begrænser kortsigtet upside",
-          "Vejr- og storskader i Q4 er ukendte frem mod regnskabet"
+          "Kursen ligger ved øvre Bollinger-bånd (174,6), og volumen er kun 0,56x normalen",
+          "Omsætningsvækst på 2,6% begrænser det kortsigtede potentiale"
         ],
-        "summary": "Tryg er fortsat porteføljens defensive anker med en stabil optrend og højt udbytte. Pre-silent-nyhedsbrevet 17/12 har ikke udløst en negativ kursreaktion. +10% (ca. 190) er ambitiøst på kort sigt og kræver stærkt Q4 og højere udlodning.",
-        "key_risk": "Høje vinter- og storskader i Q4-regnskabet."
+        "summary": "Tryg er brudt op i en ny 52-ugers top og er fortsat porteføljens defensive anker. Udbruddet sker på lav volumen, så en kort pause er sandsynlig. +10% (ca. 192) er ambitiøst på kort sigt og kræver stærkt Q4 og højere udlodning.",
+        "key_risk": "Storskader eller vinterstorme i Q4 samt gevinsthjemtagning ved toppen; SMA50 ligger ved 165."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11353,43 +11352,20 @@
           "url": "https://view.news.eu.nasdaq.com/view?id=bd844b309577accd7e90195dada08a070&lang=da&src=listed"
         }
       ],
-      "technical": {
-        "screening_date": "2026-12-22",
-        "score": 44.2,
-        "rsi_proxy": 42.0,
-        "stoch_proxy": 19.7,
-        "bb_position": 13.8,
-        "sma50_vs_price": -1.2,
-        "sma200_vs_price": 11.75,
-        "macd_line": -1.4047,
-        "atr": 9.2714,
-        "momentum_divergence": 0.36,
-        "indicator_method": "yfinance_historical",
-        "signals": [
-          "MOMENTUM: -2.2% in 5 days",
-          "OVERSOLD: RSI proxy 42, Stoch proxy 20 — watch for reversal",
-          "UNDERVALUED: Fwd PE 17.5x vs sector norm 25x — 30% discount",
-          "STRONG EARNINGS GROWTH: +36% YoY — fundamental tailwind"
-        ],
-        "rationale": "COLO-B.CO: forward PE 17.5x represents a 30% discount to Healthcare sector norm (25x); +36% earnings growth underpins the fundamental case; price is -1.2% vs SMA50."
-      },
+      "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
-        "tier": "deep",
-        "verdict": "BULL",
+        "analysis_date": "2026-12-23",
+        "tier": "scan",
+        "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Forward P/E 17,5x er 30% under sektornormen, og direkte udbytte er 4,9%",
-          "Indtjeningsvækst på 36% og omsætningsvækst på 7%",
-          "Kurs 12% over SMA200, mens stokastisk 20 peger på et muligt rebound",
-          "Ny leder for Wound & Tissue Repair udnævnt 18/12 kan skabe fornyet fokus på divisionen"
+          "Indtjeningsvækst på 36%, udbytte på 4,9% og kurs 12% over SMA200"
         ],
         "bear": [
-          "Kursen er faldet under SMA50, og MACD er negativ",
-          "Reviderede 2030-ambitioner fra november skal først bevises i regnskaberne"
+          "Kursen ligger under SMA50 (476) med negativ MACD"
         ],
-        "summary": "Coloplast kombinerer rimelig værdiansættelse, højt udbytte og en intakt langsigtet optrend, men kortsigtet momentum er svagt. Et køb bør helst afvente, at SMA50 (ca. 476) genvindes. +10% kræver stærkt Q1 2026/27 med tydelig organisk vækst.",
-        "key_risk": "Skuffende organisk vækst i næste kvartal kan sende kursen tilbage mod SMA200 på ca. 421."
+        "summary": "Fornuftige fundamentale tal, men køb bør afvente en klar lukning over SMA50.",
+        "key_risk": "Brud under nedre Bollinger-bånd ved 464 vil åbne for yderligere fald mod SMA200 ved 421."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11476,18 +11452,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Kurs 6% over SMA50 og 61% over SMA200 med positiv MACD"
+          "Kursen ligger 5% over SMA50 og 61% over SMA200, og RSI er kølet af til 35"
         ],
         "bear": [
-          "Forward P/E 32x og lav volumen (0,45x) efter en meget stor stigning"
+          "Forward PE på 32,4x og fald på 3,1% på 20 dage"
         ],
-        "summary": "Stærk langsigtet optrend i konsolidering, hvor værdiansættelsen kræver fortsat fremgang.",
-        "key_risk": "Negative pipeline-nyheder kan udløse stor korrektion fra det høje niveau."
+        "summary": "Den langsigtede optrend er intakt, men momentum er svagt, og volumen er meget lav.",
+        "key_risk": "Brud under SMA50 ved 3.518 kan udløse større gevinsthjemtagning efter årets kraftige stigning."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11538,43 +11514,43 @@
         }
       ],
       "technical": {
-        "screening_date": "2026-12-22",
-        "score": 48.5,
-        "rsi_proxy": 75.1,
-        "stoch_proxy": 100.0,
-        "bb_position": 91.5,
-        "sma50_vs_price": 17.83,
-        "sma200_vs_price": 37.85,
-        "macd_line": 5.6499,
-        "atr": 3.2893,
-        "momentum_divergence": -14.98,
+        "screening_date": "2026-12-23",
+        "score": 52.8,
+        "rsi_proxy": 76.8,
+        "stoch_proxy": 91.8,
+        "bb_position": 93.6,
+        "sma50_vs_price": 18.71,
+        "sma200_vs_price": 39.37,
+        "macd_line": 5.9629,
+        "atr": 3.3964,
+        "momentum_divergence": -18.67,
         "indicator_method": "yfinance_historical",
         "signals": [
-          "NEAR 52W HIGH: 0.0% — breakout territory",
-          "MOMENTUM: +6.0% in 5 days — continued BUYING pressure",
-          "MOMENTUM DIVERGENCE: 5d/20d gap -15.0pp — emerging trend shift",
-          "OVERBOUGHT: RSI proxy 75, Stoch proxy 100 — stretched, potential pullback",
+          "NEAR 52W HIGH: -1.0% — breakout territory",
+          "MOMENTUM: +5.3% in 5 days — continued BUYING pressure",
+          "MOMENTUM DIVERGENCE: 5d/20d gap -18.7pp — strong trend change signal",
+          "OVERBOUGHT: RSI proxy 77, Stoch proxy 92 — stretched, potential pullback",
           "STRONG EARNINGS GROWTH: +383% YoY — fundamental tailwind"
         ],
-        "rationale": "GN.CO: a 6.0% five-day rally (20d: +21.0%) reveals strong directional pressure; stock is pressing against its 52-week high at 0.0% — breakout watch; forward PE 29.8x represents a 35% premium to Technology sector norm (22x); +383% earnings growth underpins the fundamental case; price is +17.8% vs SMA50."
+        "rationale": "GN.CO: a 5.3% five-day rally (20d: +23.9%) reveals strong directional pressure; stock is pressing against its 52-week high at -1.0% — breakout watch; forward PE 31.8x represents a 44% premium to Technology sector norm (22x); +383% earnings growth underpins the fundamental case; price is +18.7% vs SMA50."
       },
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Ny 52-ugers top ved 141 med +21% på 20 dage og +6% på 5 dage",
-          "Q3 viste marginfremgang og vellykkede produktlanceringer",
-          "Nyt aktietilbagekøbsprogram startet 1/12 understøtter kursen"
+          "Stærkt momentum: +5,3% på 5 dage og +23,9% på 20 dage, 1% fra 52-ugers top og 19% over SMA50",
+          "Q3-rapporten viste 2% organisk vækst, vellykkede produktlanceringer og marginudvidelse",
+          "Nyt tilbagekøbsprogram igangsat 1/12 giver løbende efterspørgsel"
         ],
         "bear": [
-          "RSI 75, stokastisk 100 og kurs 18% over SMA50 er strakt",
-          "Forward P/E 29,8x er dyrt ved kun 2% organisk vækst",
-          "Volumen på kun 0,7x normalen bekræfter ikke udbruddet"
+          "RSI 77 og kurs nær øvre Bollinger-bånd (144,8) peger på en overkøbt aktie",
+          "Forward PE på 31,8x er højt for et selskab med kun ca. 2% organisk vækst",
+          "Kursen ligger over 6 ATR over SMA50, så et tilbagefald kan blive hurtigt"
         ],
-        "summary": "Momentum er stærkt og understøttet af marginforbedring og tilbagekøb, men udbruddet sker på lav volumen og med overkøbte indikatorer. Risk/reward for nye køb er bedre efter en konsolidering. +10% kræver tegn på, at den organiske vækst accelererer ud over 2%.",
-        "key_risk": "Hurtig tilbagerulning mod SMA50 (ca. 120), hvis momentum vender ved den høje værdiansættelse."
+        "summary": "Trenden er stærk og understøttet af marginforbedring og tilbagekøb, men aktien er strakt og værdiansættelsen krævende. Nye køb har bedre risk/reward efter en konsolidering mod Bollinger-midten omkring 130. +10% (ca. 157) kræver tegn på, at den organiske vækst accelererer.",
+        "key_risk": "Tilbagefald fra overkøbt niveau; første tekniske støtte ligger omkring 130 og derefter SMA50 ved 120."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11631,24 +11607,43 @@
           "url": "https://view.news.eu.nasdaq.com/view?id=b3f67f6507371c68ed23f6d6b425e9eef&lang=da&src=listed"
         }
       ],
-      "technical": null,
+      "technical": {
+        "screening_date": "2026-12-23",
+        "score": 43.1,
+        "rsi_proxy": 93.9,
+        "stoch_proxy": 99.4,
+        "bb_position": 97.3,
+        "sma50_vs_price": 13.92,
+        "sma200_vs_price": 45.55,
+        "macd_line": 14.276,
+        "atr": 8.9429,
+        "momentum_divergence": -14.9,
+        "indicator_method": "yfinance_historical",
+        "signals": [
+          "NEAR 52W HIGH: -0.1% — breakout territory",
+          "MOMENTUM SURGE: +9.2% in 5 days — sharp directional move",
+          "MOMENTUM DIVERGENCE: 5d/20d gap -14.9pp — emerging trend shift",
+          "OVERBOUGHT: RSI proxy 94, Stoch proxy 99 — stretched, potential pullback"
+        ],
+        "rationale": "DEMANT.CO: a 9.2% five-day rally (20d: +24.1%) reveals strong directional pressure; stock is pressing against its 52-week high at -0.1% — breakout watch; price is +13.9% vs SMA50."
+      },
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Forventningerne til 2026 blev opjusteret 17/12",
-          "Stærk trend: +15% på 20 dage og kurs 12% over SMA50",
-          "Omsætningsvækst på 15%"
+          "Forventningerne til 2026 blev opjusteret 17/12, hvilket giver reel fundamental medvind",
+          "Momentum er meget stærkt: +9,2% på 5 dage og +24,1% på 20 dage, ved 52-ugers top",
+          "Omsætningsvækst på 14,8% og forward PE på 23,6x mod 35,9x trailing"
         ],
         "bear": [
-          "RSI 93 og stokastisk 94 er ekstremt overkøbt",
-          "Kurs 43% over SMA200 og forward P/E 23x indregner meget af det positive",
-          "Indtjeningsvæksten på 6% halter efter omsætningen"
+          "RSI på 94 er ekstremt overkøbt",
+          "Kursen ligger 14% over SMA50, og stigningen sker på kun 0,51x normal volumen",
+          "Indtjeningsvæksten på 6,4% halter efter omsætningen"
         ],
-        "summary": "Opjusteringen giver reel fundamental medvind, og aktien ligger under 1% fra 52-ugers top. Den ekstreme RSI gør nye køb uattraktive nu, men en eksisterende position kan holdes med stram stop. +10% (ca. 445) kræver, at 2027-guidance også overrasker positivt.",
-        "key_risk": "Skarp korrektion mod SMA50 (ca. 361) ved gevinsthjemtagning."
+        "summary": "Opjusteringen retfærdiggør en højere kurs, men en stor del synes indregnet efter stigningen på 24% på en måned. En eksisterende position kan holdes med stram stop, mens nye køb bør afvente en afkøling. +10% (ca. 454) kræver, at 2027-guidance også overrasker positivt.",
+        "key_risk": "Hurtig gevinsthjemtagning fra ekstremt overkøbt niveau; Bollinger-midten ligger ca. 11% lavere ved 367."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11700,18 +11695,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
         "confidence": 5,
         "bull": [
-          "Forward P/E 12,7x og kurs over både SMA50 og SMA200"
+          "Forward PE på 12,8x og kurs over både SMA50 (469) og SMA200 (455)"
         ],
         "bear": [
-          "Fald på 4% på 5 dage og kun 1% omsætningsvækst"
+          "Fald på 4,2% på 5 dage viser kortsigtet salgspres"
         ],
-        "summary": "Billig defensiv aktie i et tilbagefald, der endnu ikke har brudt SMA50.",
-        "key_risk": "Brud under SMA50 på ca. 467 vil svække trenden."
+        "summary": "Rimeligt prissat med intakt trendstøtte, men momentum peger nedad lige nu.",
+        "key_risk": "Brud under SMA50 ved 469 vil ødelægge det positive tekniske billede."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11770,18 +11765,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
-        "verdict": "BEAR",
-        "confidence": 5,
+        "verdict": "NEUTRAL",
+        "confidence": 4,
         "bull": [
-          "Forward P/E 11,6x og højt direkte udbytte på 8,3%"
+          "Stigning på 2,5% på 5 dage med forhøjet volumen (1,42x) og forward PE på 11,7x"
         ],
         "bear": [
-          "Kurs under både SMA50 og SMA200 og -5% på 20 dage"
+          "Kursen ligger under både SMA50 (120,4) og SMA200 (123,0), og indtjeningen falder let"
         ],
-        "summary": "Svag trend og universets laveste screener-score opvejer det høje udbytte.",
-        "key_risk": "For en negativ vurdering er risikoen, at udbyttet tiltrækker købere; ellers fortsat fald ved lavere renter."
+        "summary": "Volumen antyder begyndende købsinteresse, men trenden er fortsat negativ, indtil SMA50 generobres.",
+        "key_risk": "Rentefald kan presse indtjeningen og sende kursen tilbage mod 114."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11868,22 +11863,21 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
-        "verdict": "NEUTRAL",
+        "verdict": "BULL",
         "confidence": 5,
         "bull": [
-          "Forward P/E 10,7x og direkte udbytte på 4,8%",
-          "Ugentlige aktietilbagekøb fortsætter (senest meddelt 21/12)",
-          "Indtjeningsvækst på 18% og kurs 2% over SMA200"
+          "Kursen steg 1,6% og er tilbage over SMA50 (359,0) efter +3,0% på 5 dage",
+          "Forward PE på 10,8x, udbytte på 4,8% og indtjeningsvækst på 18%",
+          "Tilbagekøb fortsætter uge for uge, senest i uge 51"
         ],
         "bear": [
-          "Kursen ligger fortsat under SMA50 (358,9) med negativ MACD",
-          "Aktien er faldet 2% på både 5 og 20 dage",
-          "Lavere renter vil presse nettorenteindtægterne"
+          "MACD er fortsat negativ, og generobringen af SMA50 er ikke bekræftet endnu",
+          "Lavere renter kan presse nettorenteindtægterne"
         ],
-        "summary": "Danske Bank er fundamentalt billig med solid kapitalreturnering, og +0,7% i går viser begyndende stabilisering over SMA200. Et signal om vending kræver dog lukning over SMA50. +10% kræver stærkt årsregnskab og en attraktiv udlodningsplan.",
-        "key_risk": "Brud under SMA200 (ca. 348) samt faldende nettorenteindtægter."
+        "summary": "Danske Bank er fundamentalt billig, og lukningen over SMA50 er det vendingssignal, der manglede i går. Marginen er under 1%, så signalet skal bekræftes af de næste lukninger. +10% (ca. 398) kræver stærkt årsregnskab og en attraktiv udlodningsplan.",
+        "key_risk": "Fald tilbage under SMA50 og derefter SMA200 (349), udløst af rentefald eller højere nedskrivninger."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -11970,18 +11964,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "BEAR",
         "confidence": 5,
         "bull": [
-          "Forward P/E 14,1x og kurs midt i Bollinger-båndet tyder på begyndende stabilisering"
+          "Rebound på 4,2% på 5 dage fra et lavt niveau"
         ],
         "bear": [
-          "Kurs 9% under SMA50 og 7% under SMA200 med stærkt negativ MACD"
+          "Kursen ligger 8% under SMA50 og 7% under SMA200 med klart negativ MACD"
         ],
-        "summary": "Nedtrend uden bekræftet vending trods tegn på stabilisering.",
-        "key_risk": "For en negativ vurdering er risikoen et rebound; nedadtil ligger 52-ugers lav ca. 10% under kursen."
+        "summary": "Kortsigtet rebound i en etableret nedtrend, som endnu ikke er brudt.",
+        "key_risk": "Fornyet salg mod nedre Bollinger-bånd ved 459, hvis minekundernes investeringer svækkes."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12068,18 +12062,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
         "confidence": 4,
         "bull": [
-          "Rebound på 6,8% på 5 dage og forward P/E 13,4x"
+          "Rebound på 6,2% på 5 dage med forward PE på 13,6x"
         ],
         "bear": [
-          "Kurs 9% under SMA50 og 12% under SMA200 med negativ MACD"
+          "Kursen ligger fortsat 8% under SMA50 og 10% under SMA200 med negativ MACD"
         ],
-        "summary": "Kortsigtet rebound i en fortsat etableret nedtrend.",
-        "key_risk": "Reboundet dør ud, og kursen tester 52-ugers lav ca. 10% nede."
+        "summary": "Reboundet er lovende, men sker inden for en nedtrend og på lav volumen.",
+        "key_risk": "Reboundet kan ebbe ud under SMA50 ved 180 og sende kursen tilbage mod 52-ugers lav."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12159,18 +12153,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
-        "verdict": "NEUTRAL",
+        "verdict": "BULL",
         "confidence": 5,
         "bull": [
-          "Kurs 6% over SMA50 og 26% over SMA200 med positiv MACD og 16% omsætningsvækst"
+          "Kursen ligger 6% over SMA50 og 26% over SMA200, mens RSI på 39 giver plads opad"
         ],
         "bear": [
-          "Forward P/E 23,4x og volumen på kun 0,55x"
+          "Forward PE på 23,5x kræver fortsat høj vækst"
         ],
-        "summary": "Intakt optrend i rolig konsolidering uden klart købssignal.",
-        "key_risk": "Brud under SMA50 på ca. 86 vil svække optrenden."
+        "summary": "Intakt optrend med omsætningsvækst på 16% og afkølet RSI giver et fornuftigt, men ikke entydigt, setup.",
+        "key_risk": "Brud under SMA50 ved 87 vil svække trenden."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12220,20 +12214,42 @@
           "url": "https://view.news.eu.nasdaq.com/view?id=bfab837748554d387e1196f0badc90f3b&lang=en&src=listed"
         }
       ],
-      "technical": null,
+      "technical": {
+        "screening_date": "2026-12-23",
+        "score": 45.1,
+        "rsi_proxy": 59.6,
+        "stoch_proxy": 100.0,
+        "bb_position": 105.6,
+        "sma50_vs_price": 3.73,
+        "sma200_vs_price": 13.74,
+        "macd_line": 3.9604,
+        "atr": 8.1429,
+        "momentum_divergence": -3.4,
+        "indicator_method": "yfinance_historical",
+        "signals": [
+          "NEAR 52W HIGH: -2.4% — breakout territory",
+          "MOMENTUM: +5.2% in 5 days — continued BUYING pressure",
+          "OVERBOUGHT: RSI proxy 60, Stoch proxy 100 — stretched, potential pullback",
+          "STRONG EARNINGS GROWTH: +36% YoY — fundamental tailwind"
+        ],
+        "rationale": "NSIS-B.CO: a 5.2% five-day rally (20d: +8.6%) reveals strong directional pressure; stock is pressing against its 52-week high at -2.4% — breakout watch; forward PE 26.3x represents a 64% premium to Basic Materials sector norm (16x); +36% earnings growth underpins the fundamental case; price is +3.7% vs SMA50."
+      },
       "analysis": {
-        "analysis_date": "2026-12-22",
-        "tier": "scan",
+        "analysis_date": "2026-12-23",
+        "tier": "deep",
         "verdict": "BULL",
-        "confidence": 5,
+        "confidence": 6,
         "bull": [
-          "Kurs over SMA50 og SMA200 og +7% på 20 dage, 3,5% fra 52-ugers top"
+          "Kursen er steget 5,2% på 5 dage og er brudt over øvre Bollinger-bånd (471), 2,4% fra 52-ugers top",
+          "Indtjeningsvækst på 36% og omsætningsvækst på 7%",
+          "Optrenden er intakt over både SMA50 (456) og SMA200 (416), og RSI på 60 er ikke ekstrem"
         ],
         "bear": [
-          "Bollinger-position 97 og volumen på 0,5x giver svag bekræftelse ved forward P/E 26x"
+          "Forward PE på 26,3x er en klar præmie til materialesektoren",
+          "Volumen på 0,77x gennemsnittet bekræfter ikke udbruddet"
         ],
-        "summary": "Sund optrend tæt på toppen, men kortsigtet strakt på lav volumen.",
-        "key_risk": "Høj værdiansættelse gør aktien sårbar over for vækstskuffelser."
+        "summary": "Novonesis kombinerer solid vækst med et begyndende udbrud mod 52-ugers top og har plads i RSI. Den lave volumen op til jul gør udbruddet mindre sikkert, så en lukning over toppen omkring 485 vil være en vigtig bekræftelse. +10% (ca. 520) kræver stærk 2027-guidance.",
+        "key_risk": "Falsk udbrud på tynd julevolumen med tilbagefald mod SMA50 omkring 456; høj værdiansættelse øger faldhøjden."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12283,42 +12299,20 @@
           "url": "https://view.news.eu.nasdaq.com/view?id=ba8bfd38f41b0aae5662fa77d8c647b43&lang=en&src=listed"
         }
       ],
-      "technical": {
-        "screening_date": "2026-12-22",
-        "score": 44.8,
-        "rsi_proxy": 49.4,
-        "stoch_proxy": 33.1,
-        "bb_position": 39.0,
-        "sma50_vs_price": -10.49,
-        "sma200_vs_price": -12.2,
-        "macd_line": -6.3956,
-        "atr": 4.6857,
-        "momentum_divergence": 14.94,
-        "indicator_method": "yfinance_historical",
-        "signals": [
-          "NEAR 52W LOW: +3.2% above annual support — critical level",
-          "MOMENTUM: -3.8% in 5 days",
-          "MOMENTUM DIVERGENCE: 5d/20d gap +14.9pp — emerging trend shift",
-          "UNDERVALUED: Fwd PE 12.9x vs sector norm 18x — 28% discount"
-        ],
-        "rationale": "ROCK-B.CO: price sits just +3.2% above the 52-week low (165.96) — a key decision zone; forward PE 12.9x represents a 28% discount to Industrials sector norm (18x); -33% earnings decline warrants caution but may create a contrarian entry; price is -10.5% vs SMA50."
-      },
+      "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
-        "tier": "deep",
+        "analysis_date": "2026-12-23",
+        "tier": "scan",
         "verdict": "BEAR",
         "confidence": 6,
         "bull": [
-          "Forward P/E 12,9x er 28% under sektornormen",
-          "Kursen ligger kun 3% over 52-ugers lav (ca. 166), hvor en støtte kan holde"
+          "Forward PE på 12,8x og kurs kun 3% over 52-ugers lav kan tiltrække værdikøbere"
         ],
         "bear": [
-          "Selskabsmeddelelse 25/11 om højere energiomkostninger ramte EBIT-marginforventningen",
-          "Kurs 10% under SMA50 og 12% under SMA200, MACD klart negativ og -19% på 20 dage",
-          "Indtjeningen falder 33%"
+          "Kursen er faldet 19% på 20 dage og ligger 10% under SMA50"
         ],
-        "summary": "Rockwool er i en tydelig nedtrend efter meddelelsen om energiomkostninger, og kursen nærmer sig 52-ugers lav uden positiv katalysator. RSI på 49 er ikke oversolgt, så der er plads til yderligere fald. +10% kræver lavere energipriser eller tegn på bedring i byggeriet.",
-        "key_risk": "Brud under 52-ugers lav på ca. 166 kan udløse ny salgsbølge."
+        "summary": "Tydelig nedtrend uden teknisk vendingssignal, og RSI på 49 er ikke oversolgt.",
+        "key_risk": "Brud under 52-ugers lav omkring 166 kan udløse et nyt salgsben."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12405,23 +12399,22 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "BULL",
         "confidence": 6,
         "bull": [
+          "Optrenden er intakt: 5,6% over SMA50 og 27% over SMA200, 1,6% fra 52-ugers top",
           "Positive toplinjeresultater 11/12 for ny produktionsproces til mpox-/koppevaccinen",
-          "Løbende aktietilbagekøb på op til DKK 750 mio.",
-          "Kurs 5% over SMA50 og 27% over SMA200, positiv MACD",
-          "RSI er kølet af til 43, så aktien er ikke længere overkøbt"
+          "Tilbagekøbsprogram på op til 750 mio. kr. støtter kursen",
+          "RSI på 50 giver plads til yderligere stigning"
         ],
         "bear": [
-          "Omsætningen er næsten flad, og indtjeningen er faldet 61%",
-          "Indtjeningen afhænger af uforudsigelige offentlige ordrer",
-          "Lav volumen (0,6x) giver begrænset købskraft bag udbrud"
+          "Indtjeningen er faldet 61%, og omsætningen er stort set flad (+0,6%)",
+          "Omsætningen afhænger af uregelmæssige offentlige vaccineordrer"
         ],
-        "summary": "Optrenden er intakt, og aktien konsoliderer 2% under 52-ugers top med støtte fra tilbagekøb og positive forsøgsdata. Beholdningen kan holdes, mens faldende indtjening taler mod aggressive tilkøb. +10% (ca. 290) kræver nye større vaccineordrer eller godkendelse af den nye proces.",
-        "key_risk": "Svag 2027-guidance eller manglende regeringsordrer."
+        "summary": "Aktien konsoliderer lige under 52-ugers top med afkølet RSI, tilbagekøb og positive forsøgsdata i ryggen. Beholdningen kan holdes, mens den faldende indtjening taler mod aggressive tilkøb. +10% (ca. 292) kræver nye større ordrer eller myndighedsgodkendelse af den nye proces.",
+        "key_risk": "Svag 2027-guidance eller udeblevne offentlige ordrer; SMA50 ved 251 er den vigtigste støtte."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12508,18 +12501,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
         "confidence": 4,
         "bull": [
-          "Forward P/E 10,6x og kurs 6% over SMA200"
+          "Stigning på 3,2% på 5 dage og forward PE på 10,7x"
         ],
         "bear": [
-          "Kurs under SMA50, negativ MACD og faldende indtjening (-8%)"
+          "Kursen ligger marginalt under SMA50 (1.083) med negativ MACD"
         ],
-        "summary": "Billig bank uden kortsigtet momentum, trods +1,2% seneste dag.",
-        "key_risk": "Fortsat indtjeningsfald ved lavere renter."
+        "summary": "Billig bankaktie ved et teknisk vendepunkt, men faldende omsætning og indtjening dæmper potentialet.",
+        "key_risk": "Rentefald kan presse nettorenteindtægterne og sende kursen mod SMA200 ved 1.003."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12571,21 +12564,21 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "BULL",
         "confidence": 6,
         "bull": [
-          "Kurs under 1% fra 52-ugers top, 5% over SMA50 og 16% over SMA200",
-          "Forward P/E 13,8x med 27% indtjeningsvækst og 7% omsætningsvækst",
-          "Tilbagekøb har bragt egne aktier over 5% af kapitalen (30/11)"
+          "Stabil optrend 1% fra 52-ugers top, 4,6% over SMA50 og 16% over SMA200",
+          "Indtjeningsvækst på 27% og omsætningsvækst på 7,4%",
+          "Forward PE på 13,8x er rimelig, og selskabet ejer over 5% egne aktier efter tilbagekøb"
         ],
         "bear": [
-          "RSI 69 og stokastisk 89 nærmer sig overkøbt",
-          "Volumen på 0,9x giver ikke et tydeligt udbrudssignal"
+          "Kursen stod stille i går nær øvre Bollinger-bånd (322), som fungerer som kortsigtet modstand",
+          "Lave marginer gør indtjeningen følsom over for lønpres og kontrakttab"
         ],
-        "summary": "ISS har en stabil optrend med lav volatilitet, solid indtjeningsvækst og fortsat rimelig værdiansættelse. Aktien er tæt på et udbrud, men en kort pause er sandsynlig. +10% (ca. 352) kræver årsregnskab med fortsat organisk vækst og nyt tilbagekøb.",
-        "key_risk": "Tab af store kontrakter eller lønpres på marginerne."
+        "summary": "ISS har en stabil optrend med lav volatilitet, solid indtjeningsvækst og rimelig værdiansættelse. Aktien ligger lige under et udbrud, og RSI på 64 er ikke ekstrem. +10% (ca. 352) kræver et årsregnskab med fortsat organisk vækst og nyt tilbagekøb.",
+        "key_risk": "Tab af en stor kontrakt eller lønpres; teknisk vil brud under SMA50 ved 306 svække casen."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12672,18 +12665,18 @@
       ],
       "technical": null,
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "scan",
         "verdict": "NEUTRAL",
-        "confidence": 4,
+        "confidence": 5,
         "bull": [
-          "Kurs 14% over SMA200 og forward P/E 11,0x"
+          "Stigning på 4,2% på 5 dage har bragt kursen tilbage over SMA50, og forward PE er 11,1x"
         ],
         "bear": [
-          "Kurs lige under SMA50, negativ MACD og -4% på 20 dage"
+          "MACD er negativ, og kursen ligger kun 0,2% over SMA50"
         ],
-        "summary": "Langsigtet optrend, men sidelæns til svag på kort sigt.",
-        "key_risk": "Lavere renter og pres på nettorenteindtægterne."
+        "summary": "Teknikken er i bedring, men generobringen af SMA50 er marginal og sker på lav volumen.",
+        "key_risk": "Fald tilbage under SMA50 ved 719 og derefter mod nedre Bollinger-bånd ved 690."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     },
@@ -12727,65 +12720,66 @@
         }
       ],
       "technical": {
-        "screening_date": "2026-12-22",
-        "score": 43.0,
-        "rsi_proxy": 43.8,
-        "stoch_proxy": 21.4,
-        "bb_position": 5.5,
-        "sma50_vs_price": -6.83,
-        "sma200_vs_price": -7.97,
-        "macd_line": -0.5135,
-        "atr": 1.0143,
-        "momentum_divergence": 2.57,
+        "screening_date": "2026-12-23",
+        "score": 47.6,
+        "rsi_proxy": 36.7,
+        "stoch_proxy": 10.9,
+        "bb_position": -0.8,
+        "sma50_vs_price": -7.51,
+        "sma200_vs_price": -8.67,
+        "macd_line": -0.57,
+        "atr": 0.9357,
+        "momentum_divergence": -2.93,
         "indicator_method": "yfinance_historical",
         "signals": [
-          "VOLUME ELEVATED: 1.53x avg — above-normal interest",
-          "OVERSOLD: RSI proxy 44, Stoch proxy 21 — watch for reversal",
-          "DEEP VALUE: Fwd PE 9.5x vs sector norm 22x — 57% discount"
+          "MOMENTUM: -5.1% in 5 days — continued SELLING pressure",
+          "STOCHASTIC OVERSOLD: Stoch proxy 11 — price near annual support floor (RSI proxy 37)",
+          "DEEP VALUE: Fwd PE 9.4x vs sector norm 22x — 57% discount"
         ],
-        "rationale": "NNIT.CO: volume running at 1.5x the daily average signals institutional-scale activity; forward PE 9.5x represents a 57% discount to Technology sector norm (22x); price is -6.8% vs SMA50."
+        "rationale": "NNIT.CO: a 5.1% five-day selloff (20d: -2.1%) reveals strong directional pressure; forward PE 9.4x represents a 57% discount to Technology sector norm (22x); price is -7.5% vs SMA50."
       },
       "analysis": {
-        "analysis_date": "2026-12-22",
+        "analysis_date": "2026-12-23",
         "tier": "deep",
         "verdict": "BEAR",
-        "confidence": 5,
+        "confidence": 6,
         "bull": [
-          "Forward P/E 9,5x er 57% under sektornormen",
-          "Muligt frasalg af SCALES (meddelt 7/10) kan frigøre værdi"
+          "Forward PE på 9,4x er lavt mod sektorniveauet på 22x",
+          "Et muligt frasalg af SCALES kan frigøre værdi og styrke fokus",
+          "Stokastik på 11 og kurs ved nedre Bollinger-bånd kan give et kortsigtet teknisk rebound"
         ],
         "bear": [
-          "Omsætningen falder 7%",
-          "Kurs 7% under SMA50 og 8% under SMA200 med negativ MACD",
-          "Ingen nye selskabsnyheder siden Q3 5/11"
+          "Omsætningen falder 6,7%",
+          "Kursen er faldet 5,1% på 5 dage og ligger 7,5% under SMA50 og 8,7% under SMA200",
+          "Ingen nyheder om SCALES-processen siden 7/10"
         ],
-        "summary": "NNIT er billig på papiret, men faldende omsætning og en nedtrend under begge glidende gennemsnit peger mod en værdifælde. Den mulige katalysator er en aftale om SCALES, men tidspunktet er ukendt. +10% kræver et salg til en attraktiv pris eller tilbagevenden til vækst.",
-        "key_risk": "Frasalget af SCALES trækker ud eller falder bort; på oversiden kan en aftale omvendt give et pludseligt hop."
+        "summary": "NNIT er billig på papiret, men faldende omsætning og en forværret nedtrend peger mod en værdifælde. Et salg af SCALES er den tydeligste katalysator, men tidspunkt og pris er ukendte. +10% (ca. 40) kræver en attraktiv aftale eller tilbagevenden til vækst.",
+        "key_risk": "SCALES-frasalget trækker ud eller sker til lav pris, mens omsætningen fortsat falder; 52-ugers lav ligger ca. 10% lavere."
       },
       "prices_age": "2026-12-22T20:24:56.320293+00:00"
     }
   ],
   "latest_decisions": {
-    "date": "2026-12-22",
-    "market_summary": "Blandet C25-billede: defensive og industrielle navne som Tryg og ISS ligger nær 52-ugers top, mens Novo Nordisk og Pandora har mistet SMA50 på kortsigtet salgspres. Ingen stop-loss er udløst på seneste priser (lukning 21/12), så alle otte positioner holdes. Ingen nye køb: kun ca. 204 DKK er til rådighed over kontantreserven, og ingen kandidat retfærdiggør at sælge en eksisterende position.",
+    "date": "2026-12-23",
+    "market_summary": "Bred bedring i porteføljen ved seneste lukning (22/12): Danske Bank, Novo Nordisk og Pandora har alle generobret SMA50, og Tryg er i ny 52-ugers top, men volumen er lav op til jul. Ingen stop-loss er udløst, så alle otte positioner holdes, og stops strammes på Tryg, Demant, Bavarian Nordic og Danske Bank. Ingen nye køb: kun ca. 204 DKK er til rådighed over kontantreserven, og Novonesis (bedste kandidat) mangler en bekræftende lukning over ca. 485, før en rotation er berettiget.",
     "decisions": [
       {
         "symbol": "CARL-B.CO",
         "name": "Carlsberg",
         "action": "HOLD",
         "shares": 0,
-        "price": 1013.0,
-        "confidence": 58,
-        "reasoning": "Faldt 1,6% til 1.013 uden nyheder, men ligger stadig 2% over SMA50 med positiv MACD, så thesis holder. Stop fastholdes på 1.000, selv om det er under 1 ATR væk, for at beskytte gevinsten.",
+        "price": 1021.5,
+        "confidence": 59,
+        "reasoning": "Steg 0,8% til 1.021,5 og ligger 2,6% over SMA50 med positiv MACD, så thesis er intakt. Stop på 1.000 (1,4x ATR) fastholdes for at beskytte gevinsten; 5,7% til kursmålet.",
         "bull": [
-          "Kurs 2% over SMA50 og 13% over SMA200 med positiv MACD",
-          "Forward P/E 14,4x og 13% indtjeningsvækst er en rimelig pris for en defensiv aktie",
-          "Kun 3% under 52-ugers top med udbytte på 2,8%"
+          "Kursen steg 0,8% og ligger 2,6% over SMA50 og 13% over SMA200",
+          "Forward PE på 14,5x og indtjeningsvækst på 13%",
+          "Defensiv profil med udbytte på 2,8%"
         ],
         "bear": [
-          "Fald på 1,6% seneste handelsdag bringer kursen (1.013) tæt på 1.000-niveauet og porteføljens stop",
           "Omsætningsvæksten er kun 2,6%",
-          "Ingen selskabsnyheder siden periodemeddelelsen 29/10"
+          "Kursen er faldet 1,5% på 5 dage, og momentum er aftaget",
+          "Ingen kendt selskabskatalysator før årsregnskabet"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12796,7 +12790,7 @@
           "thesis": "Defensiv momentum-position med rimelig værdiansættelse; hold mod 1080 med strammet stop.",
           "price_target": 1080,
           "stop_loss": 1000,
-          "expected_return_pct": 6.6,
+          "expected_return_pct": 5.7,
           "timeframe": "1-2 måneder",
           "exit_conditions": "Sælg under 1000, nær 1080, ved momentumbrud under SMA50 eller negative Rusland-/volumennyheder."
         }
@@ -12806,19 +12800,18 @@
         "name": "Bavarian Nordic",
         "action": "HOLD",
         "shares": 0,
-        "price": 263.4,
-        "confidence": 65,
-        "reasoning": "Konsoliderer 2% under 52-ugers top med støtte fra tilbagekøb og positive forsøgsdata; RSI er kølet af til 43. Stop 252 (ca. 2,3x ATR) bevares og sikrer gevinst.",
+        "price": 265.2,
+        "confidence": 66,
+        "reasoning": "Konsoliderer 1,6% under 52-ugers top med RSI 50, tilbagekøb og positive forsøgsdata i ryggen. Stop løftes fra 252 til 255 (ca. 2x ATR); den faldende indtjening taler mod tilkøb.",
         "bull": [
+          "Optrenden er intakt: 5,6% over SMA50 og 27% over SMA200, 1,6% fra 52-ugers top",
           "Positive toplinjeresultater 11/12 for ny produktionsproces til mpox-/koppevaccinen",
-          "Løbende aktietilbagekøb på op til DKK 750 mio.",
-          "Kurs 5% over SMA50 og 27% over SMA200, positiv MACD",
-          "RSI er kølet af til 43, så aktien er ikke længere overkøbt"
+          "Tilbagekøbsprogram på op til 750 mio. kr. støtter kursen",
+          "RSI på 50 giver plads til yderligere stigning"
         ],
         "bear": [
-          "Omsætningen er næsten flad, og indtjeningen er faldet 61%",
-          "Indtjeningen afhænger af uforudsigelige offentlige ordrer",
-          "Lav volumen (0,6x) giver begrænset købskraft bag udbrud"
+          "Indtjeningen er faldet 61%, og omsætningen er stort set flad (+0,6%)",
+          "Omsætningen afhænger af uregelmæssige offentlige vaccineordrer"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12828,10 +12821,10 @@
           ],
           "thesis": "Momentum-fortsættelse efter stærkt Q3, buyback og positive produktionsdata; brud over 52-ugers high åbner for 285.",
           "price_target": 285,
-          "stop_loss": 252,
-          "expected_return_pct": 8.2,
+          "stop_loss": 255,
+          "expected_return_pct": 7.5,
           "timeframe": "1-3 måneder",
-          "exit_conditions": "Sælg under 252, nær 285, ved momentumbrud (RSI-divergens + brud under SMA50) eller negativ 2027-guidance."
+          "exit_conditions": "Sælg under 255, nær 285, ved momentumbrud (RSI-divergens + brud under SMA50) eller negativ 2027-guidance."
         }
       },
       {
@@ -12839,17 +12832,17 @@
         "name": "Tryg",
         "action": "HOLD",
         "shares": 0,
-        "price": 172.4,
-        "confidence": 66,
-        "reasoning": "Stabil optrend under 1% fra 52-ugers top, og pre-silent-nyhedsbrevet 17/12 gav ingen negativ reaktion. Stop løftes fra 165,5 til 167 (ca. 2,5x ATR), så positionen ikke længere kan ende i tab på stop-niveauet.",
+        "price": 174.4,
+        "confidence": 65,
+        "reasoning": "Ny 52-ugers top på 174,4 bekræfter trenden. Der var kun 2% til det gamle kursmål 178, så målet løftes til 184 på udbruddet, mod at stoppet strammes fra 167 til 170 (2x ATR). Lav volumen (0,56x) gør en pause sandsynlig.",
         "bull": [
-          "Kurs 5% over SMA50 og 13% over SMA200, under 1% fra 52-ugers top",
-          "Direkte udbytte på 5,0% og indtjeningsvækst på 11%",
-          "Lav volatilitet (ATR 1,2% af kursen) og RSI 59 uden overkøb"
+          "Ny 52-ugers top efter +1,2% i går og +3,6% på 5 dage",
+          "Stabil optrend 5,9% over SMA50 og 14% over SMA200, og RSI på 61 er ikke ekstrem",
+          "Udbytte på 5,0% og indtjeningsvækst på 10,7%"
         ],
         "bear": [
-          "Stokastisk 82 og nærhed til toppen begrænser kortsigtet upside",
-          "Vejr- og storskader i Q4 er ukendte frem mod regnskabet"
+          "Kursen ligger ved øvre Bollinger-bånd (174,6), og volumen er kun 0,56x normalen",
+          "Omsætningsvækst på 2,6% begrænser det kortsigtede potentiale"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12857,12 +12850,12 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Defensiv kvalitetsforsikring i stabil optrend; brud over 52-ugers top giver fortsættelse mod 178.",
-          "price_target": 178,
-          "stop_loss": 167,
-          "expected_return_pct": 3.2,
+          "thesis": "Defensiv kvalitetsforsikring i stabil optrend; udbrud til ny 52-ugers top giver fortsættelse mod 184 frem mod Q4-rapporten 22/1.",
+          "price_target": 184,
+          "stop_loss": 170,
+          "expected_return_pct": 5.5,
           "timeframe": "1-2 måneder",
-          "exit_conditions": "Sælg under 167, nær 178 eller ved storskade/negativ revision i Q4-rapporten 22/1."
+          "exit_conditions": "Sælg under 170, nær 184 eller ved storskade/negativ revision i Q4-rapporten 22/1."
         }
       },
       {
@@ -12870,18 +12863,18 @@
         "name": "Pandora",
         "action": "HOLD",
         "shares": 0,
-        "price": 888.2,
-        "confidence": 48,
-        "reasoning": "Svækket: -7% på 5 dage og 0,8% under SMA50 uden selskabsnyheder. Bruddet er endnu ikke tydeligt, og stokastisk 4 taler for et muligt rebound, så stop 870 får lov at afgøre det; stoppet sænkes ikke.",
+        "price": 903.2,
+        "confidence": 50,
+        "reasoning": "Steg 1,7% til 903,2 og har generobret SMA50 (896,8), som var betingelsen for fortsat at holde. Marginen er under 1% på lav volumen, så stop 870 bevares, og et nyt varigt brud under SMA50 udløser salg.",
         "bull": [
-          "Q3 viste 6% organisk vækst, og guidance blev indsnævret mod den øvre ende",
-          "Kurs 22% over SMA200, så den langsigtede optrend er intakt",
-          "Stokastisk 4 og kurs under nedre Bollinger-bånd peger på kortsigtet oversalg"
+          "Kursen steg 1,7% og er tilbage lige over SMA50 (896,8)",
+          "Q3 gav 6% organisk vækst, og guidance blev indsnævret mod den øvre ende",
+          "Langsigtet optrend er intakt med kursen 24% over SMA200"
         ],
         "bear": [
-          "Fald på 7% på 5 dage og 2,6% seneste dag har sendt kursen under SMA50 (895)",
-          "Forward P/E 19x er højere end trailing 13x, hvilket indikerer ventet lavere indtjening",
-          "Julehandlen er en binær risiko, og stop-niveauet 870 er under 1 ATR (29,9) væk"
+          "Forward PE på 19,4x mod 13,3x trailing tyder på forventning om lavere indtjening",
+          "Aktien er faldet 2,4% på 5 dage, og ATR på ca. 29 kr. viser høj volatilitet",
+          "Følsom over for forbrugertillid, metalpriser og julesalg"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12892,9 +12885,9 @@
           "thesis": "Kvalitets-smykkeselskab i langsigtet optrend; rebound fra oversolgt niveau og genvinding af SMA50 ind i julehandlen og Q4-rapporten.",
           "price_target": 1010,
           "stop_loss": 870,
-          "expected_return_pct": 13.7,
+          "expected_return_pct": 11.8,
           "timeframe": "1-3 måneder",
-          "exit_conditions": "Sælg under 870, nær 1010, ved svag julehandels-update eller hvis SMA50 (ca. 895) ikke genvindes inden for få handelsdage."
+          "exit_conditions": "Sælg under 870, nær 1010, ved svag julehandels-update eller ved nyt varigt brud under SMA50 (ca. 897)."
         }
       },
       {
@@ -12902,19 +12895,19 @@
         "name": "Novo Nordisk",
         "action": "HOLD",
         "shares": 0,
-        "price": 269.6,
-        "confidence": 52,
-        "reasoning": "Kursen har mistet både SMA50 og SMA200 efter 'sell the news', men FDA-godkendelserne, løftet guidance og forward P/E 11,9x holder den fundamentale thesis i live. Oversolgt (RSI 33), så et salg her er dårligt timet; stop 262 respekteres uden lempelse, og der købes ikke op.",
+        "price": 273.45,
+        "confidence": 54,
+        "reasoning": "Steg 1,4% til 273,45 og er lige tilbage over SMA50. To FDA-godkendelser og forward P/E 12x støtter thesis, men kursen er stadig under SMA200 (277), så der købes ikke op, og stop 262 bevares.",
         "bull": [
-          "FDA-godkendelse af Glemway (CagriSema) 17/12 og højere dosis oral Ozempic 3/12 styrker pipeline og 2027-vækstcase",
-          "Forward P/E 11,9x mod sektornorm 25x og 4,3% direkte udbytte giver værdiansættelsesstøtte",
-          "Helårsforventningerne blev løftet 4/11 med Q3 justeret driftsresultat +27% i faste kurser",
-          "Teknisk oversolgt: RSI 33, stokastisk 8 og kurs under nedre Bollinger-bånd"
+          "FDA godkendte Glemway (CagriSema) 17/12, og Ozempic-pillen fik godkendt en højere dosis 3/12",
+          "Q3 gav opjusterede forventninger og 27% højere justeret driftsresultat ved faste kurser",
+          "Forward PE på 12,0x og udbytte på 4,3% giver værdistøtte",
+          "Kursen steg 1,4% og er netop tilbage over SMA50 (272,6)"
         ],
         "bear": [
-          "Kursen (269,6) er nu faldet under både SMA50 (272,2) og SMA200 (277,1) — 'sell the news' efter godkendelsen",
-          "Forventet indtjening er under pres: forward P/E er højere end trailing, og indtjeningsvæksten er -16%",
-          "Fortsat fald mod 262 (ca. 1 ATR væk) vil bekræfte et trendbrud"
+          "Aktien er ikke steget på 5 dage trods FDA-godkendelsen, et tegn på skepsis i markedet",
+          "Kursen ligger fortsat under SMA200 (277,2) og 33% under 52-ugers top",
+          "Rapporteret indtjeningsvækst er negativ (-15,8%)"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12925,7 +12918,7 @@
           "thesis": "Trendvending i undervurderet GLP-1-leder: re-rating mod 310 når vækstmomentum genprisses efter nye godkendelser.",
           "price_target": 310,
           "stop_loss": 262,
-          "expected_return_pct": 15.0,
+          "expected_return_pct": 13.4,
           "timeframe": "2-4 måneder",
           "exit_conditions": "Sælg under 262, nær 310, ved negative GLP-1-prisnyheder i USA eller svag 2027-guidance 3/2."
         }
@@ -12935,18 +12928,18 @@
         "name": "Demant",
         "action": "HOLD",
         "shares": 0,
-        "price": 404.2,
+        "price": 412.6,
         "confidence": 58,
-        "reasoning": "Opjusteringen 17/12 driver fortsat trenden, men RSI 93 er ekstremt overkøbt. Hold for estimat-drift med stop løftet til 387 (2x ATR).",
+        "reasoning": "Opjusteringen 17/12 driver fortsat kursen (+9% på 5 dage), men RSI 94 er ekstremt overkøbt. Lader gevinsten løbe med stop løftet fra 387 til 395 (2x ATR, omtrent købskursen).",
         "bull": [
-          "Forventningerne til 2026 blev opjusteret 17/12",
-          "Stærk trend: +15% på 20 dage og kurs 12% over SMA50",
-          "Omsætningsvækst på 15%"
+          "Forventningerne til 2026 blev opjusteret 17/12, hvilket giver reel fundamental medvind",
+          "Momentum er meget stærkt: +9,2% på 5 dage og +24,1% på 20 dage, ved 52-ugers top",
+          "Omsætningsvækst på 14,8% og forward PE på 23,6x mod 35,9x trailing"
         ],
         "bear": [
-          "RSI 93 og stokastisk 94 er ekstremt overkøbt",
-          "Kurs 43% over SMA200 og forward P/E 23x indregner meget af det positive",
-          "Indtjeningsvæksten på 6% halter efter omsætningen"
+          "RSI på 94 er ekstremt overkøbt",
+          "Kursen ligger 14% over SMA50, og stigningen sker på kun 0,51x normal volumen",
+          "Indtjeningsvæksten på 6,4% halter efter omsætningen"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12954,12 +12947,12 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Post-opjusterings-drift: analytikere løfter estimater efter 2026-opjusteringen, hvilket driver re-rating mod 440 frem mod årsregnskabet 2/2.",
+          "thesis": "Post-opjusterings-drift: løftede estimater efter 2026-opjusteringen driver re-rating mod 440 frem mod årsregnskabet i februar.",
           "price_target": 440,
-          "stop_loss": 387,
-          "expected_return_pct": 8.9,
+          "stop_loss": 395,
+          "expected_return_pct": 6.6,
           "timeframe": "1-2 måneder",
-          "exit_conditions": "Sælg under 387, nær 440, eller ved svag 2027-guidance 2/2."
+          "exit_conditions": "Sælg under 395, nær 440, eller ved svag 2027-guidance i årsregnskabet i februar."
         }
       },
       {
@@ -12967,18 +12960,17 @@
         "name": "Danske Bank",
         "action": "HOLD",
         "shares": 0,
-        "price": 356.0,
-        "confidence": 54,
-        "reasoning": "Begyndende stabilisering over SMA200 med ugentlige tilbagekøb og forward P/E 10,7x; vending kræver dog lukning over SMA50 (358,9). Stop 336 bevares.",
+        "price": 361.8,
+        "confidence": 58,
+        "reasoning": "Steg 1,6% til 361,8 og lukkede over SMA50 (359,0), det vendingssignal der manglede i går. Stop løftes fra 336 til 342, fortsat under SMA200 (ca. 349); MACD er stadig negativ, så intet tilkøb.",
         "bull": [
-          "Forward P/E 10,7x og direkte udbytte på 4,8%",
-          "Ugentlige aktietilbagekøb fortsætter (senest meddelt 21/12)",
-          "Indtjeningsvækst på 18% og kurs 2% over SMA200"
+          "Kursen steg 1,6% og er tilbage over SMA50 (359,0) efter +3,0% på 5 dage",
+          "Forward PE på 10,8x, udbytte på 4,8% og indtjeningsvækst på 18%",
+          "Tilbagekøb fortsætter uge for uge, senest i uge 51"
         ],
         "bear": [
-          "Kursen ligger fortsat under SMA50 (358,9) med negativ MACD",
-          "Aktien er faldet 2% på både 5 og 20 dage",
-          "Lavere renter vil presse nettorenteindtægterne"
+          "MACD er fortsat negativ, og generobringen af SMA50 er ikke bekræftet endnu",
+          "Lavere renter kan presse nettorenteindtægterne"
         ],
         "investment_plan": {
           "term": "medium",
@@ -12986,12 +12978,12 @@
             "technical",
             "fundamental"
           ],
-          "thesis": "Mean-reversion i undervurderet bank med tilbagekøb: rebound fra SMA200-støtte tilbage over SMA50 mod 385 frem mod årsregnskabet 4/2.",
+          "thesis": "Mean-reversion i undervurderet bank med tilbagekøb: generobret SMA50 åbner for 385 frem mod årsregnskabet 4/2.",
           "price_target": 385,
-          "stop_loss": 336,
-          "expected_return_pct": 8.1,
+          "stop_loss": 342,
+          "expected_return_pct": 6.4,
           "timeframe": "1-2 måneder",
-          "exit_conditions": "Sælg under 336 (brud på SMA200), nær 385, eller ved svag 2027-guidance/rentemarginalnedjustering 4/2."
+          "exit_conditions": "Sælg under 342 (brud på SMA200), nær 385, eller ved svag 2027-guidance/rentemarginalnedjustering 4/2."
         }
       },
       {
@@ -13001,15 +12993,15 @@
         "shares": 0,
         "price": 319.8,
         "confidence": 62,
-        "reasoning": "Købt i går og allerede +1,4%; optrend, 27% indtjeningsvækst og forward P/E 13,8x understøtter thesis. RSI 69 taler mod tilkøb; stop løftes til 305 (3x ATR).",
+        "reasoning": "Uændret 319,8 lige under 52-ugers top; 27% indtjeningsvækst og forward P/E 13,8x understøtter thesis. Stop 305 (3x ATR) bevares, og en større position afventer ledig kapital.",
         "bull": [
-          "Kurs under 1% fra 52-ugers top, 5% over SMA50 og 16% over SMA200",
-          "Forward P/E 13,8x med 27% indtjeningsvækst og 7% omsætningsvækst",
-          "Tilbagekøb har bragt egne aktier over 5% af kapitalen (30/11)"
+          "Stabil optrend 1% fra 52-ugers top, 4,6% over SMA50 og 16% over SMA200",
+          "Indtjeningsvækst på 27% og omsætningsvækst på 7,4%",
+          "Forward PE på 13,8x er rimelig, og selskabet ejer over 5% egne aktier efter tilbagekøb"
         ],
         "bear": [
-          "RSI 69 og stokastisk 89 nærmer sig overkøbt",
-          "Volumen på 0,9x giver ikke et tydeligt udbrudssignal"
+          "Kursen stod stille i går nær øvre Bollinger-bånd (322), som fungerer som kortsigtet modstand",
+          "Lave marginer gør indtjeningen følsom over for lønpres og kontrakttab"
         ],
         "investment_plan": {
           "term": "medium",
@@ -13704,6 +13696,10 @@
         {
           "date": "2026-12-22",
           "portfolio_value": 114336.05
+        },
+        {
+          "date": "2026-12-23",
+          "portfolio_value": 114336.05
         }
       ]
     },
@@ -14383,16 +14379,20 @@
         {
           "date": "2026-12-22",
           "portfolio_value": 111699.39
+        },
+        {
+          "date": "2026-12-23",
+          "portfolio_value": 111699.39
         }
       ]
     }
   ],
   "sector_exposure_pct": {
-    "Consumer Defensive": 18.3,
-    "Healthcare": 41.0,
+    "Consumer Defensive": 18.2,
+    "Healthcare": 41.1,
     "Financial Services": 23.6,
-    "Consumer Cyclical": 13.6,
-    "Industrials": 3.5
+    "Consumer Cyclical": 13.7,
+    "Industrials": 3.4
   },
   "last_executed_decisions": "2026-12-23"
 }
