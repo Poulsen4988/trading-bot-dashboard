@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "files_reviewed": 25,
+  "files_cleaned": 2,
+  "total_items_removed": 2,
+  "per_file": [
+    {
+      "path": "knowledge/GMAB_xcse.json",
+      "removed_count": 1,
+      "kept_count": 9,
+      "removed_items": [
+        {
+          "title": "Selskabsvedtægter for Genmab A/S",
+          "date": "2026-12-16",
+          "reason": "low_value"
+        }
+      ]
+    },
+    {
+      "path": "knowledge/DSV_xcse.json",
+      "removed_count": 1,
+      "kept_count": 10,
+      "removed_items": [
+        {
+          "title": "DSV, 1187 - MAJOR SHAREHOLDER ANNOUNCEMENT",
+          "date": "2026-12-18",
+          "reason": "low_value"
+        }
+      ]
+    }
+  ],
+  "summary": "kb_review fandt 48 kandidater i 17 filer, alle low_value (summary er kun en kategori-label). Ingen duplikater og ingen stale items. Fjernet: Genmabs rutinemæssige vedtægtsmeddelelse og DSV's storaktionærmeddelelse med helt generisk titel uden navngiven aktionær (samme meddelelse blev også fjernet 2026-12-20 og er siden genhentet af nyhedshentningen). Materielle titler (regnskaber, prognoseændringer, ledelsesskift, M&A, FDA-godkendelser, kliniske data, projekter, finanskalendere) blev bevaret."
+}
